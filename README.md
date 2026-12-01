@@ -16,7 +16,7 @@ Interactive dashboard analysing the online consultation (OC) platform market in 
 
   All four use `research/scripts/oc_timefix.py`, which corrects OC submission times recorded in UTC during British Summer Time and leaves out practices whose call times are recorded in UTC.
 - **[Workforce & Appointments](https://amcunningham.github.io/gp-oc-dashboard/workforce_appts.html)** — Staffing, appointment modes, GP workload per session, lead times, DNA rates (6,018 practices)
-- **[Satisfaction](https://amcunningham.github.io/gp-oc-dashboard/satisfaction.html)** — Patient experience by OC intensity, with deprivation stratification and regression (6,018 practices)
+- **[Satisfaction](https://amcunningham.github.io/gp-oc-dashboard/satisfaction.html)** — Patient experience (GP Patient Survey 2026) by OC tertile (Feb 2026), with deprivation stratification, regression, and a 2025→2026 change analysis (5,793 practices). To reproduce, from the repo root: `python research/scripts/satisfaction_2026.py --gpps "data/GPPS_2026_Practice_data_(weighted)_(csv)_PUBLIC.csv"` (outputs in `research/data/satisfaction_2026/`; without `--gpps` it reuses the committed extract of the survey file)
 
 ## Data
 
