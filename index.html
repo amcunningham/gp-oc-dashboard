@@ -121,7 +121,7 @@
             <div class="kpi"><div class="kpi-label">Suppliers tracked</div><div class="kpi-value" id="kpi-suppliers"></div><div class="kpi-sub">Active in Feb 2026</div></div>
         </div>
         <div class="callout">
-            <strong>Key finding:</strong> Accurx dominates the English OC market with ~49% of practices. The market is highly concentrated (HHI 2,954). Practices in the most deprived areas generate around 20% fewer OC submissions per 1,000 registered patients, consistent with the Inverse Care Law. Anima (trading as Continuum Health Ltd) is the fastest-growing supplier, now at 320 practices (+121% in 19 months).
+            <strong>Key finding:</strong> Accurx has the largest share of the English OC market, with ~49% of practices. The market is highly concentrated (HHI 2,954). Practices in the most deprived areas generate around 20% fewer OC submissions per 1,000 registered patients, consistent with the Inverse Care Law. Anima (trading as Continuum Health Ltd) is the fastest-growing supplier, now at 320 practices (+121% in 19 months).
         </div>
         <div class="chart-grid">
             <div class="chart-card"><h3>Market share by practice count</h3><div class="subtitle">% of practices with known OC supplier, over time</div><canvas id="chart-overview-share"></canvas></div>
@@ -134,7 +134,7 @@
     <div id="tab-lookup" class="tab-content">
         <h2 class="section-title">Practice Lookup</h2>
         <div class="callout">
-            Search for any English GP practice by name, postcode, town or ODS code to see a concise pen portrait based on NHS England OC statistics, the GP Patient Survey 2024/2025, IMD 2025 deprivation, and the NHS Digital age register.
+            Search for any English GP practice by name, postcode, town or ODS code to see a concise profile based on NHS England OC statistics, the GP Patient Survey 2024/2025, IMD 2025 deprivation, and the NHS Digital age register.
         </div>
         <div style="margin: 16px 0">
             <input id="lookup-input" type="text" placeholder="Start typing a practice name, postcode or ODS code..." style="width:100%;max-width:600px;padding:12px 14px;font-size:1.05em;border:2px solid #ccc;border-radius:6px;box-sizing:border-box" autocomplete="off" />
@@ -158,7 +158,7 @@
         <div class="table-card"><h3>When did each supplier enter the data?</h3><div id="table-timeline"></div></div>
         <h2 class="section-title">Market Concentration</h2>
         <div class="callout">
-            The Herfindahl–Hirschman Index (HHI) measures concentration on a 0–10,000 scale. Above 2,500 = highly concentrated. <strong>By practice count, HHI = <span id="hhi-pc-text"></span>. By submission volume, HHI = <span id="hhi-vol-text"></span>.</strong> Both highly concentrated, driven by Accurx's ~49% share.        </div>
+            The Herfindahl–Hirschman Index (HHI) measures concentration on a 0–10,000 scale. Above 2,500 = highly concentrated. <strong>By practice count, HHI = <span id="hhi-pc-text"></span>. By submission volume, HHI = <span id="hhi-vol-text"></span>.</strong> Both highly concentrated, mainly because of Accurx's ~49% share.        </div>
     </div>
 
     <!-- VOLUME -->
@@ -193,7 +193,7 @@
     <div id="tab-utilisation" class="tab-content">
         <h2 class="section-title">Submissions per 1,000 Registered Patients by Supplier</h2>
         <div class="callout">
-            <strong>Normalising for list size</strong> reveals large differences in OC activity between suppliers. Klinik practices average 248 submissions per 1,000 patients per month — nearly 4&times; the rate of eConsult practices (63 per 1,000). This may reflect differences in product design (how easily patients can submit), practice workflows, or patient population characteristics. The gap between weighted and median rates for some suppliers (e.g. Accurx: weighted 137 vs median 79) suggests a skewed distribution with some very high-volume practices pulling the average up.
+            <strong>Normalising for list size</strong> reveals large differences in OC activity between suppliers. Klinik practices average 248 submissions per 1,000 patients per month — nearly 4&times; the rate of eConsult practices (63 per 1,000). This may reflect differences in product design (how easily patients can submit), practice workflows, or patient population characteristics. The gap between weighted and median rates for some suppliers (e.g. Accurx: weighted 137 vs median 79) suggests a skewed distribution with some very high-volume practices raising the average.
         </div>
         <div class="kpi-row">
             <div class="kpi"><div class="kpi-label">Highest rate</div><div class="kpi-value">248</div><div class="kpi-sub">Klinik — per 1,000 patients/month</div></div>
@@ -206,7 +206,7 @@
         </div>
         <div class="table-card"><h3>Submission rates by supplier, February 2026</h3><div id="table-rate1k"></div></div>
         <div class="callout warn">
-            <strong>Interpretation caution:</strong> These rates are per month. Klinik's 248 per 1,000/month extrapolates to ~3,000 per 1,000 per year — roughly 3 OC submissions per registered patient per year. Differences between suppliers may partly reflect how each system defines a "submission" (e.g. whether admin requests, repeat prescriptions, or automated messages count). They may also reflect genuine differences in patient engagement driven by product design and ease of use.
+            <strong>Interpretation caution:</strong> These rates are per month. Klinik's 248 per 1,000/month extrapolates to ~3,000 per 1,000 per year — roughly 3 OC submissions per registered patient per year. Differences between suppliers may partly reflect how each system defines a "submission" (e.g. whether admin requests, repeat prescriptions, or automated messages count). They may also reflect genuine differences in patient engagement resulting from product design and ease of use.
         </div>
     </div>
 
@@ -231,7 +231,7 @@
         </div>
         <div class="table-card"><h3>OC utilisation by practice size band, February 2026</h3><div id="table-size-bands"></div></div>
         <div class="callout warn">
-            <strong>Context:</strong> The smallest practices (&lt;2,000 patients, n=91) have a median of just 2 OC submissions per month and a median utilisation rate of 2.9 per 1,000. This likely reflects that small practices have little need for digital triage &mdash; with a small list, reception staff and GPs know their patients personally and can manage access through direct relationships. The &ldquo;digital front door&rdquo; solves a problem of scale that these practices simply don&rsquo;t have. The strong size&ndash;utilisation gradient across all bands suggests OC adoption is driven as much by practice scale as by any product or policy factor.
+            <strong>Context:</strong> The smallest practices (&lt;2,000 patients, n=91) have a median of just 2 OC submissions per month and a median utilisation rate of 2.9 per 1,000. This likely reflects that small practices have little need for digital triage &mdash; with a small list, reception staff and GPs know their patients personally and can manage access through direct relationships. Online consultation addresses a problem of scale that these practices do not have. The strong size&ndash;utilisation gradient across all bands suggests practice size is as strongly associated with OC adoption as any product or policy factor.
         </div>
     </div>
 
@@ -262,13 +262,13 @@
         </tbody></table>
         </div>
         <div class="callout warn">
-            <strong>It's a curve, not a line.</strong> The Pearson correlation between % aged 65+ and OC rate is essentially zero (r = +0.01), but the quintile breakdown reveals a clear inverted-U pattern. The highest OC use is in Q3 &mdash; practices with around 16&ndash;20% over-65s, close to the England average. These &ldquo;average age&rdquo; practices appear to have the right mix of digitally-confident working-age patients and chronic-disease workload to drive online contact.
+            <strong>It's a curve, not a line.</strong> The Pearson correlation between % aged 65+ and OC rate is essentially zero (r = +0.01), but the quintile breakdown reveals a clear inverted-U pattern. The highest OC use is in Q3 &mdash; practices with around 16&ndash;20% over-65s, close to the England average. These &ldquo;average age&rdquo; practices appear to have the right mix of digitally-confident working-age patients and chronic-disease workload to generate the most online contact.
             <br><br>
             <strong>The oldest lists use OC the least.</strong> Q5 practices (where more than a quarter of patients are over 65) have a median rate of just 54.6 per 1,000 &mdash; about 30% below Q3 and the lowest of any quintile. This fits the intuition that older patients are less likely to use online routes, and that practices with elderly lists keep phone and face-to-face channels more prominent. Despite the October 2025 mandate requiring OC systems to be open during core hours, demand-side digital exclusion remains a real constraint for older populations.
             <br><br>
-            <strong>Younger lists also use OC less than Q3, but only modestly.</strong> Q1 practices (typically university, inner-city or young-family lists) sit a little below Q3, possibly because younger, healthier populations consult less in absolute terms regardless of channel. Wonford Green Surgery in Exeter is a good example: with ~10% over-65s it's firmly in Q1, and its 53.8 per 1,000 rate is below the Q1 median of 77.
+            <strong>Younger lists also use OC less than Q3, but only modestly.</strong> Q1 practices (typically university, inner-city or young-family lists) are a little below Q3, possibly because younger, healthier populations consult less in absolute terms regardless of channel. Wonford Green Surgery in Exeter is a good example: with ~10% over-65s it's in Q1, and its 53.8 per 1,000 rate is below the Q1 median of 77.
             <br><br>
-            <strong>Caveat:</strong> age alone is a weak predictor. Deprivation, urban/rural setting, list size and supplier choice all swamp it &mdash; a multivariable model would be needed to disentangle them properly. The flat means (vs more variable medians) reflect a long tail of high-volume practices in every quintile.
+            <strong>Caveat:</strong> age alone is a weak predictor. Deprivation, urban/rural setting, list size and supplier choice all have larger associations with OC use &mdash; a multivariable model would be needed to disentangle them properly. The similar means (vs more variable medians) reflect a long tail of high-volume practices in every quintile.
         </div>
     </div>
 
@@ -279,7 +279,7 @@
             <strong>Does the OC platform affect patient experience?</strong> The GP Patient Survey 2025 (Ipsos, published July 2025) asks patients about their overall experience, ease of contacting the practice via the website, and how they last made contact. By linking practice-level survey results to OC supplier data, we can see whether patients at practices using different platforms report different experiences. Only sole-supplier practices are included to avoid ambiguity.
         </div>
         <div class="callout warn">
-            <strong>Correlation, not causation:</strong> Differences between suppliers almost certainly reflect the characteristics of practices that choose each supplier (urban/rural, list size, deprivation, staffing) rather than the OC platform itself. Klinik and EvergreenLife practices, for example, have notably higher rates of patients contacting via website &mdash; likely because these platforms are designed around a &ldquo;total triage&rdquo; model that routes most contacts through the website.
+            <strong>Correlation, not causation:</strong> Differences between suppliers almost certainly reflect the characteristics of practices that choose each supplier (urban/rural, list size, deprivation, staffing) rather than the OC platform itself. Klinik and EvergreenLife practices, for example, have notably higher rates of patients contacting via website &mdash; likely because these platforms are designed around a &ldquo;total triage&rdquo; model that directs most contacts through the website.
         </div>
         <div class="kpi-row">
             <div class="kpi"><div class="kpi-label">National median</div><div class="kpi-value">78%</div><div class="kpi-sub">Overall experience &ldquo;good&rdquo;</div></div>
@@ -309,7 +309,7 @@
         </div>
         <div class="table-card"><h3>GP Patient Survey: 2024 vs 2025 median scores by OC supplier</h3><div id="table-trend"></div></div>
         <div class="callout">
-            <strong>Standout:</strong> Klinik practices saw web contact jump from 28% to 39% (+10.7pp) — patients are increasingly routing through the website rather than phoning. Anima also saw a notable shift (+5.1pp to 11.9% web). Rapid Health is the only supplier whose practices saw overall satisfaction <em>decline</em> (&minus;1.3pp), though from a relatively low base. Most suppliers saw improvements broadly in line with the national trend.
+            <strong>Standout:</strong> Klinik practices saw web contact rise from 28% to 39% (+10.7pp) — more patients are contacting the practice through the website rather than phoning. Anima also saw a notable shift (+5.1pp to 11.9% web). Rapid Health is the only supplier whose practices saw overall satisfaction <em>decline</em> (&minus;1.3pp), though from a relatively low base. Most suppliers saw improvements broadly in line with the national trend.
         </div>
 
 
@@ -325,7 +325,7 @@
         </div>
 
 <div class="callout">
-            <strong>Key patterns:</strong> Klinik stands out with 39% of patients contacting via the website (vs 6% nationally) and only 38% by phone (vs 71%). EvergreenLife is similar: 21% web, 47% phone. These &ldquo;total triage&rdquo; platforms genuinely shift contact channels. Footfall practices have the highest satisfaction scores (81% good), but this likely reflects practice characteristics rather than the software. Anima and Rapid Health practices score lower on overall experience (71&ndash;73%), which may partly reflect adoption in more pressured urban practices.
+            <strong>Key patterns:</strong> Klinik has the highest share, with 39% of patients contacting via the website (vs 6% nationally) and only 38% by phone (vs 71%). EvergreenLife is similar: 21% web, 47% phone. In practices using these “total triage” platforms, more contact is online and less is by phone. Footfall practices have the highest satisfaction scores (81% good), but this likely reflects practice characteristics rather than the software. Anima and Rapid Health practices score lower on overall experience (71&ndash;73%), which may partly reflect adoption in more pressured urban practices.
         </div>
     </div>
 
@@ -333,7 +333,7 @@
     <div id="tab-ratedist" class="tab-content">
         <h2 class="section-title">Distribution of Utilisation Rates by Supplier</h2>
         <div class="callout">
-            <strong>Do practices cluster at similar utilisation, or spread widely?</strong> This tab splits sole-supplier practices into bands of OC submissions per 1,000 registered patients (February 2026) and shows the distribution for each supplier. The highest band, 300+ per 1,000, is striking: it means roughly one online submission every three patients in a single month. This rate is only realistic under a &ldquo;total triage&rdquo; model where nearly all contact routes through the OC system.
+            <strong>Do practices cluster at similar utilisation, or spread widely?</strong> This tab splits sole-supplier practices into bands of OC submissions per 1,000 registered patients (February 2026) and shows the distribution for each supplier. The highest band, 300+ per 1,000, is striking: it means roughly one online submission every three patients in a single month. This rate is only realistic under a &ldquo;total triage&rdquo; model where nearly all contact goes through the OC system.
         </div>
         <div class="kpi-row">
             <div class="kpi"><div class="kpi-label">EvergreenLife &ge;300/1k</div><div class="kpi-value">33%</div><div class="kpi-sub">Highest total-triage share</div></div>
@@ -348,7 +348,7 @@
 
         <h3 style="margin-top:32px">Rate distribution by practice list size</h3>
         <div class="callout">
-            <strong>Does practice size determine the chance of total triage?</strong> The same rate bands, this time split by practice list size instead of supplier. Multi-supplier practices are included here because the question is about the practice, not the product. The gradient is stark: the proportion running at 300+/1k rises from 0% in the smallest band to nearly 10% in the largest.
+            <strong>Does practice size determine the chance of total triage?</strong> The same rate bands, this time split by practice list size instead of supplier. Multi-supplier practices are included here because the question is about the practice, not the product. The difference is large: the proportion running at 300+/1k rises from 0% in the smallest band to nearly 10% in the largest.
         </div>
         <div class="chart-grid">
             <div class="chart-card full-width"><h3>Distribution of utilisation rates by practice list size</h3><div class="subtitle">100% stacked. Feb 2026. All practices with a known list and submissions &gt; 0.</div><canvas id="chart-rbs"></canvas></div>
@@ -379,23 +379,23 @@
         </table>
         </div>
         <div class="callout">
-            <strong>Almost none of these practices were &ldquo;always high&rdquo;.</strong> Only Brace Street was operating at total-triage intensity in August 2024. Three (Alton, Aylesbury, Dr Dewan) jumped to total-triage volumes within weeks of the <strong>October 2025 mandate</strong>. Three Mid &amp; South Essex practices (Sharma, Kent Elms, North Avenue) ramped earlier in spring/summer 2025, suggesting an ICB-level push ahead of the deadline. Only Park View has a ramp pre-dating spring 2025.
+            <strong>Almost none of these practices were &ldquo;always high&rdquo;.</strong> Only Brace Street was operating at total-triage intensity in August 2024. Three (Alton, Aylesbury, Dr Dewan) reached total-triage volumes within weeks of the <strong>October 2025 mandate</strong>. Three Mid &amp; South Essex practices (Sharma, Kent Elms, North Avenue) increased earlier, in spring/summer 2025, suggesting an ICB-level initiative before the deadline. Only Park View had an increase that started before spring 2025.
             <br><br>
-            <strong>Deprivation is striking.</strong> Five of nine sit in IMD quintile 5 (most deprived), and four of those cluster in a single ICB &mdash; the Black Country. Only one (Alton) is in Q1. So the small high-utilisers are not a random scatter: they are disproportionately small, deprived, urban Accurx practices, four of them concentrated in one ICB.
+            <strong>Deprivation is striking.</strong> Five of nine are in IMD quintile 5 (most deprived), and four of those cluster in a single ICB &mdash; the Black Country. Only one (Alton) is in Q1. So the small high-utilisers are not randomly distributed: they are disproportionately small, deprived, urban Accurx practices, four of them concentrated in one ICB.
             <br><br>
-            <strong>The open question.</strong> How are these practices, serving some of the most deprived populations in England, coping with running every contact through an online front door? Is total triage a relief valve that lets a small team manage demand they otherwise couldn't &mdash; or is it adding a digital-access barrier on top of populations already facing the steepest health inequalities? The data here can't answer that. It can only point to where the question needs to be asked. These nine practices are an obvious starting point for qualitative follow-up.
+            <strong>The open question.</strong> How are these practices, serving some of the most deprived populations in England, managing when every contact goes through online consultation? Does total triage let a small team manage demand they otherwise couldn't, or does it make access harder for populations that already face the largest health inequalities? The data here can't answer that. It can only show which practices to ask. These nine practices are an obvious starting point for qualitative follow-up.
         </div>
 
         <div class="callout">
-            <strong>What do they have in common?</strong> Accurx is the dominant supplier (7 of 9 sole-Accurx). Geographically the list is striking: the Black Country, Mid &amp; South Essex, Birmingham and Staffordshire ICBs feature heavily &mdash; all among the more pressured urban areas in England. Several are named after a single GP (Dr Sharma, Dr Malik, Dr Dewan, Dr Mahbub), suggesting they may be single-hander or very small partnership practices where a dedicated clinician has fully committed to an online-first workflow. These are interesting candidates for qualitative follow-up: is this a successful adaptation to capacity constraints, a response to complex demographics, or something else entirely?
+            <strong>What do they have in common?</strong> Accurx is the most common supplier (7 of 9 sole-Accurx). Geographically the list is striking: the Black Country, Mid &amp; South Essex, Birmingham and Staffordshire ICBs appear often &mdash; all among the more pressured urban areas in England. Several are named after a single GP (Dr Sharma, Dr Malik, Dr Dewan, Dr Mahbub), suggesting they may be single-hander or very small partnership practices where one clinician has chosen to run access mainly online. These are interesting candidates for qualitative follow-up: is this a successful adaptation to capacity constraints, a response to complex demographics, or something else entirely?
         </div>
 
         <div class="callout warn">
-            <strong>Interpretation &mdash; two very different strategies.</strong> EvergreenLife (askmyGP) and Klinik both have a third to a quarter of their practices operating at 300+ submissions per 1,000 patients per month. That is consistent with these platforms being designed as total-triage systems where patients almost always enter the practice through the OC front door, and it matches what we see in GPPS: Klinik and EvergreenLife practices report much higher rates of patients contacting the practice via the website (39% and 21% respectively, vs a 6% national average).
+            <strong>Interpretation &mdash; two very different strategies.</strong> EvergreenLife (askmyGP) and Klinik both have a third to a quarter of their practices operating at 300+ submissions per 1,000 patients per month. That is consistent with these platforms being designed as total-triage systems where patients almost always contact the practice through OC, and it matches what we see in GPPS: Klinik and EvergreenLife practices report much higher rates of patients contacting the practice via the website (39% and 21% respectively, vs a 6% national average).
             <br><br>
-            At the other extreme, <strong>eConsult essentially never runs at 300+/1k</strong> &mdash; only 1 of 943 sole-eConsult practices does so, and only 2 go above 200/1k. This fits the model of eConsult as a demand-management tool bolted on top of traditional phone triage rather than a complete front door, and is consistent with its historical positioning.
+            At the other extreme, <strong>eConsult essentially never runs at 300+/1k</strong> &mdash; only 1 of 943 sole-eConsult practices does so, and only 2 go above 200/1k. This fits the model of eConsult as a demand-management tool added to traditional phone triage rather than the main route of contact, and is consistent with its historical positioning.
             <br><br>
-            <strong>Accurx, TPP and Footfall</strong> sit in the middle at 6&ndash;7% of sole practices above 300/1k, suggesting they can be configured either way depending on practice preference. <strong>Anima</strong> sits slightly higher at 10%, with a long right tail reflecting its growing adoption by practices wanting a more complete digital front door. <strong>Rapid Health</strong> practices cluster tightly around 150&ndash;200/1k &mdash; a characteristic of a triage-led but not fully online model.
+            <strong>Accurx, TPP and Footfall</strong> are in the middle at 6&ndash;7% of sole practices above 300/1k, suggesting they can be configured either way depending on practice preference. <strong>Anima</strong> is slightly higher at 10%, with a long right tail, which may reflect growing adoption by practices that want most contact to go through OC. <strong>Rapid Health</strong> practices cluster tightly around 150&ndash;200/1k &mdash; a characteristic of a triage-led but not fully online model.
             <br><br>
             <strong>Caveat:</strong> this is only February 2026 and only sole-supplier practices. Multi-supplier practices are excluded to avoid ambiguity. A very high rate can also reflect local signposting (e.g. PCN-level same-day hubs routing through one practice), not just practice policy. The &ldquo;300+&rdquo; threshold is a pragmatic proxy for total triage, not a formal definition.
         </div>
@@ -405,11 +405,11 @@
     <div id="tab-icb" class="tab-content">
         <h2 class="section-title">ICB-Level Change</h2>
         <div class="callout">
-            <strong>The shift from August 2024 to February 2026 is system-wide.</strong> The England mean rose from 62 to 135 OC submissions per 1,000 registered patients per month — roughly a doubling. But the picture varies enormously by ICB. Some ICBs were already running at total-triage intensity in 2024 and have grown more modestly. Others started near zero and have grown four- or fivefold. A handful now have more than a quarter of their practices operating above the 300/1k threshold.
+            <strong>The shift from August 2024 to February 2026 is seen across England.</strong> The England mean rose from 62 to 135 OC submissions per 1,000 registered patients per month — roughly a doubling. But the change varies enormously by ICB. Some ICBs were already running at total-triage intensity in 2024 and have grown more modestly. Others started near zero and have grown four- or fivefold. A handful now have more than a quarter of their practices operating above the 300/1k threshold.
         </div>
         <div class="chart-card full-width"><h3>OC submissions per 1,000 registered patients by ICB</h3><div class="subtitle">Sort by clicking headers. Aug 2024 vs Feb 2026.</div><div id="table-icb-wrap"></div></div>
         <div class="callout warn">
-            <strong>Three different rankings tell three different stories.</strong> By <em>highest current rate</em>, Surrey Heartlands (239/1k), Bedfordshire/Luton/Milton Keynes (214) and Lincolnshire (198) lead. By <em>fold change</em> since August 2024, the steepest movers are Shropshire (4.9×), Norfolk &amp; Waveney (4.8×), Derby &amp; Derbyshire (4.7×) and Sussex (4.5×) — all started from a low base. By <em>proportion of practices at 300+/1k</em>, Suffolk &amp; North East Essex (27.8%), Lincolnshire (27.2%) and Surrey Heartlands (26.5%) are the most saturated. Mid &amp; South Essex and the Black Country are notable movers but not the most extreme on any single measure.
+            <strong>The three rankings give different results.</strong> By <em>highest current rate</em>, Surrey Heartlands (239/1k), Bedfordshire/Luton/Milton Keynes (214) and Lincolnshire (198) lead. By <em>fold change</em> since August 2024, the largest increases are in Shropshire (4.9×), Norfolk &amp; Waveney (4.8×), Derby &amp; Derbyshire (4.7×) and Sussex (4.5×) — all started from a low base. By <em>proportion of practices at 300+/1k</em>, Suffolk &amp; North East Essex (27.8%), Lincolnshire (27.2%) and Surrey Heartlands (26.5%) have the highest share of practices above the threshold. Mid &amp; South Essex and the Black Country show notable increases but not the most extreme on any single measure.
         </div>
         <div class="chart-card full-width"><h3>Practices within an ICB</h3><div class="subtitle">Choose an ICB to see all its practices, sortable by rate, list size, supplier, deprivation or patient survey score. Rows highlighted in amber are practices at &ge;300 OC submissions per 1,000 patients per month — the total-triage proxy threshold.</div>
             <div style="margin:10px 0"><label for="icb-select" style="font-weight:600;margin-right:8px">ICB:</label><select id="icb-select" style="padding:6px 10px;font-size:1em;min-width:300px"></select> <span id="icb-prac-count" style="margin-left:12px;color:#666"></span></div>
@@ -421,7 +421,7 @@
     <div id="tab-timeofday" class="tab-content">
         <h2 class="section-title">When are submissions arriving?</h2>
         <div class="callout">
-            NHS England publishes a separate "Day and Time" CSV alongside the main monthly file, recording every practice's submissions broken down by weekday and submission time. We've used these files for all available months (Aug 2024 – Feb 2026, with May 2025 missing) to look at how the morning rush has changed and which practices and suppliers see the peakiest surges.
+            NHS England publishes a separate "Day and Time" CSV alongside the main monthly file, recording every practice's submissions broken down by weekday and submission time. We've used these files for all available months (Aug 2024 – Feb 2026, with May 2025 missing) to look at how the morning rush has changed and which practices and suppliers have the largest morning peaks.
         </div>
         <div class="callout warn">
             <strong>Important note on bucketing.</strong> NHS England changed the schema for this dataset in December 2025. Older files use eight 2-hour buckets (00–06, 06–08, <strong>08–10</strong>, 10–12, 12–14, 14–16, 16–18, 18–24); the newer per-date files use hourly buckets. To compare months on a like-for-like basis we collapse the newer hourly buckets back into the original 2-hour bins. So when this page says "8–10am share" it means the same thing in every month — the proportion of all submissions arriving in the two-hour 08:00–09:59 window.
@@ -436,7 +436,7 @@
         </div>
 
         <div class="grid grid-2">
-            <div class="chart-card full-width"><h3>8–10am share by supplier</h3><div class="subtitle">Each practice's % of February 2026 submissions arriving 8–10am, summarised by supplier. Median = the typical practice's 8–10am share. Weighted mean weights each practice by its total submission volume, so it is equivalent to taking every submission in the supplier's footprint and asking what proportion arrived 8–10am. The two can differ when larger and smaller practices behave differently. Sole-supplier practices only, with ≥50 submissions and list size ≥1,000.</div><canvas id="chart-tod-supplier"></canvas></div>
+            <div class="chart-card full-width"><h3>8–10am share by supplier</h3><div class="subtitle">Each practice's % of February 2026 submissions arriving 8–10am, summarised by supplier. Median = the typical practice's 8–10am share. Weighted mean weights each practice by its total submission volume, so it is equivalent to taking every submission from the supplier's practices and asking what proportion arrived 8–10am. The two can differ when larger and smaller practices behave differently. Sole-supplier practices only, with ≥50 submissions and list size ≥1,000.</div><canvas id="chart-tod-supplier"></canvas></div>
         </div>
 
         <div class="grid grid-2">
@@ -456,10 +456,10 @@
         </div>
 
         <div class="callout">
-            <strong>What stands out.</strong> The 8–10am rush is <em>not</em> over. Comparing winter to winter (the only fair read given the strong seasonality), the peak pre-mandate month was December 2024 at 43.7%; the latest post-mandate winter months sit at 38–40%. That is a real but modest reduction of around 4–5 percentage points. About two in five submissions still arrive in the first two hours of the day. Across all 5,469 practices in scope, the typical practice has 32.7% of its February 2026 submissions arrive 8–10am (median). The supplier matters far more than list size or deprivation: Silicon Practice (Footfall) practices have a median 8–10am share of just 22.6%, while Evergreen Life practices sit at 42.6% — a 20-point spread. Total-triage practices (≥300 submissions per 1,000 patients/month) do have a peakier morning than the rest on a typical-practice basis (median 36.7% vs 32.4%). Their weighted mean is almost the same as their median (37.0%), meaning TT practices are fairly homogeneous — most sit close to the middle. The non-TT group is more spread out: its median is 32.4% but its weighted mean is 38.7%, so a long tail of higher-volume non-TT practices with sharper 8–10am peaks pulls the overall submission-weighted figure well above the typical practice.
+            <strong>What stands out.</strong> The 8–10am rush is <em>not</em> over. Comparing winter to winter (the only fair comparison given the strong seasonality), the peak pre-mandate month was December 2024 at 43.7%; the latest post-mandate winter months are at 38–40%. That is a real but modest reduction of around 4–5 percentage points. About two in five submissions still arrive in the first two hours of the day. Across all 5,469 practices in scope, the typical practice has 32.7% of its February 2026 submissions arrive 8–10am (median). The supplier matters far more than list size or deprivation: Silicon Practice (Footfall) practices have a median 8–10am share of just 22.6%, while Evergreen Life practices are at 42.6% — a 20-point spread. Total-triage practices (≥300 submissions per 1,000 patients/month) do have a larger morning peak than the rest on a typical-practice basis (median 36.7% vs 32.4%). Their weighted mean is almost the same as their median (37.0%), meaning TT practices are fairly homogeneous — most are close to the median. The non-TT group is more spread out: its median is 32.4% but its weighted mean is 38.7%, so higher-volume non-TT practices with larger 8–10am peaks raise the submission-weighted figure well above the typical practice.
         </div>
         <div class="callout">
-            <strong>And the weekend.</strong> Monday is by far the busiest day (27.5% of all February 2026 submissions), followed by Tuesday (19.6%) and a gentle taper through the rest of the working week. Saturday and Sunday combined account for just 1.0% of all submissions. But this is really a story about what practices leave switched on: Silicon Practice (Footfall) is the only supplier where the typical practice takes a meaningful weekend share (median 6.5% on Saturday + Sunday). For every other supplier in the dataset the median is 0.0%, meaning more than half of practices using those tools accept no weekend submissions at all.        </div>
+            <strong>And the weekend.</strong> Monday is by far the busiest day (27.5% of all February 2026 submissions), followed by Tuesday (19.6%) and a gradual decline through the rest of the working week. Saturday and Sunday combined account for just 1.0% of all submissions. This mainly reflects whether practices accept submissions at weekends: Silicon Practice (Footfall) is the only supplier where the typical practice takes a meaningful weekend share (median 6.5% on Saturday + Sunday). For every other supplier in the dataset the median is 0.0%, meaning more than half of practices using those tools accept no weekend submissions at all.        </div>
     </div>
 
     <!-- RAMP COHORT -->
@@ -526,7 +526,7 @@
     <div id="tab-data" class="tab-content">
         <h2 class="section-title">About this site</h2>
         <div class="callout">
-            <strong>What this is:</strong> An interactive dashboard analysing the online consultation (OC) platform market in English general practice, plus a searchable lookup of all ~6,100 active GP practices with a concise data-driven pen portrait of each. It reuses publicly available NHS data to make patterns in OC adoption, utilisation and patient experience easier to see.
+            <strong>What this is:</strong> An interactive dashboard analysing the online consultation (OC) platform market in English general practice, plus a searchable lookup of all ~6,100 active GP practices with a concise data-based profile of each. It reuses publicly available NHS data to make patterns in OC adoption, utilisation and patient experience easier to see.
         </div>
         <div class="callout">
             <strong>Author:</strong> Anne Marie Cunningham, GP. Built with assistance from Claude (Anthropic). The analysis and any errors are mine.

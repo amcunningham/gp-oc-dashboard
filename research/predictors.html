@@ -42,13 +42,13 @@
     2026. Those GPAD fields have now been recalculated for <b>April 2025–March 2026</b>, aligning the
     exposure window to the survey. All numbers on this page are from the corrected data.</p>
     <p><b>Withdrawn claim.</b> The previously reported positive association between appointment volume
-    and patient experience does not survive the correction. In the combined all-practices model
+    and patient experience is not present in the corrected data. In the combined all-practices model
     (n≈5,912), the coefficients for <i>appointments per 1,000 patients per month</i> move from +0.32,
     +0.27, +0.70 (old, Apr-24–Mar-25 exposures) to −0.05, −0.13, +0.31 for overall experience (Q32),
     most recent contact (Q16) and phone ease (Q1) respectively, and none is statistically distinguishable
     from zero (p = 0.77, 0.43, 0.16). Higher appointment volume does <b>not</b> independently predict
     better patient experience once the aligned exposures are used. Other coefficients shifted by 0.05–0.20
-    percentage points; the overall pattern (deflection, continuity, size, deprivation, admin-staffing,
+    percentage points; the overall pattern (told to contact again, continuity, size, deprivation, admin-staffing,
     training-practice) is unchanged.</p>
     <p>Kept unchanged: raw workforce FTE (still March 2025), <code>oc_rate_12m</code> (separate April
     2024–March 2025 OC-submissions measure), GPPS outcomes, IMD, clinical and prescribing fields.
@@ -201,12 +201,12 @@
   <h2 id="reading">Reading these tables</h2>
   <div class="card">
     <p>The largest coefficient in every model belongs to patients reporting they were told to contact the
-    practice again another day (Q12). This measure is strongly tied to capacity — deprivation, unanswered
+    practice again another day (Q12). This measure is strongly associated with capacity — deprivation, unanswered
     calls and GP numbers predict a fifth of it (final section) — so a high figure partly reflects demand
     exceeding the appointments available, which is not quickly fixable. It is not fully determined by
     capacity, though:</p>
     <table>
-    <tr><th>Reported deflection (Q12), 2026</th><th class="num">Lowest tenth</th><th class="num">Median</th><th class="num">Highest tenth</th><th class="num">n</th></tr>
+    <tr><th>Told to contact again (Q12), 2026</th><th class="num">Lowest tenth</th><th class="num">Median</th><th class="num">Highest tenth</th><th class="num">n</th></tr>
     <tr><td>All practices</td><td class="num">1.2%</td><td class="num">5.8%</td><td class="num">15.0%</td><td class="num">5,942</td></tr>
     <tr><td>Fifth of practices with fewest fully-qualified GPs per patient</td><td class="num">2.2%</td><td class="num">7.6%</td><td class="num">16.8%</td><td class="num">1,187</td></tr>
     <tr><td>Fewest GPs and most deprived fifth on both</td><td class="num">3.5%</td><td class="num">9.4%</td><td class="num">19.5%</td><td class="num">328</td></tr>
@@ -214,24 +214,23 @@
     <p>Practices under the same measured pressure differ several-fold: a tenth of even the most pressured
     keep the figure at or below 3.4% — beneath the national median — while a tenth exceed 19%. What
     separates them is not measurable in these data; the survey does not record what patients are offered
-    when no slot is left. The largest positive coefficient belongs to patients getting to see the clinician
+    when no appointment is available. The largest positive coefficient belongs to patients getting to see the clinician
     they prefer (Q7), which is substantially a matter of how appointments are allocated. Among the purely
     operational measures, answering the phone reliably matters most, and calls ending in the phone menus
-    carry a separate unfavourable association. The Monday–Wednesday answering gap and contacts per
-    appointment look important alone but stop mattering once the overall answer rate and calls per patient
+    have a separate unfavourable association. The Monday–Wednesday answering gap and contacts per
+    appointment have large coefficients alone but not once the overall answer rate and calls per patient
     are in the model.</p>
-    <p><b>Deprivation works largely through being turned away.</b> Alone, deprivation carries one of the
+    <p><b>Much of the deprivation association is explained by patients being told to contact the practice again.</b> Alone, deprivation carries one of the
     biggest disadvantages in the table (&minus;2.27 / &minus;2.44). With the patient-reported measures in
-    the model it shrinks to a fraction (&minus;0.54 / &minus;0.77): practices in deprived areas score worse
+    the model it falls to (&minus;0.54 / &minus;0.77): practices in deprived areas score worse
     substantially because more of their patients report being told to come back another day.</p>
-    <p><b>The size disadvantage decomposes almost entirely.</b> Alone, larger practices score much lower
-    (&minus;2.33 / &minus;3.35). With continuity, deflection and the phone measures accounted for, a small
-    fraction remains (&minus;0.46 / &minus;0.97). Most of what looked like a cost of being large is the loss
-    of continuity, more patients turned away, and fewer calls answered — all of which are things practices
+    <p><b>The size association is almost entirely explained by other measures.</b> Alone, larger practices score much lower
+    (&minus;2.33 / &minus;3.35). With continuity, being told to contact again and the phone measures accounted for, a small
+    fraction remains (&minus;0.46 / &minus;0.97). Most of the lower score in large practices is explained by lower continuity, more patients told to contact the practice again, and fewer calls answered — all of which are things practices
     do, not things they are.</p>
     <p><b>Who the GPs are matters, not just how many — and the types relate to experience in different
-    ways.</b> Partners carry the largest staffing association with every outcome when looked at alone, but
-    most of it operates through continuity: control for whether patients get their preferred clinician and
+    ways.</b> Partners have the largest staffing association with every outcome when looked at alone, but
+    most of it is explained by continuity: control for whether patients get their preferred clinician and
     the partner coefficient falls from +1.68 to +0.55 on overall experience, while the salaried-GP
     coefficient changes much less (+1.42 to +0.96). The composition model of continuity itself makes the
     mechanism explicit:</p>
@@ -248,7 +247,7 @@
     rotate, are associated with lower continuity — yet training practices as organisations are
     continuity-positive (+2.16) despite that, and score 1.9–3.4 points higher than their staffing and
     circumstances predict on every experience outcome. The likeliest
-    reading is that training accreditation marks organisational quality the other variables cannot see; the
+    reading is that training status indicates aspects of organisational quality that the other variables do not measure; the
     same association was reported from the 2012 survey by
     <a href="https://bjgp.org/content/64/620/e168">Ahluwalia and colleagues (BJGP 2014)</a>, when 29% of
     practices trained. Our designation is cruder: hosting at least a quarter of a full-time registrar in the
@@ -256,11 +255,9 @@
     <p><b>Regular locum GPs show no relationship with any outcome</b>, favourable or unfavourable, in any
     specification — with two caveats that limit what this can mean: only one practice in ten carries more
     than a quarter-FTE of regular locum cover, and ad-hoc locums are excluded from practice-level workforce
-    data entirely (NHS England reports them only in national annexes), so heavy sessional locum use is
-    invisible to every practice-level analysis, ours included.</p>
+    data entirely (NHS England reports them only in national annexes), so heavy sessional locum use is not captured by any practice-level analysis, ours included.</p>
     <p><b>The same-day share might seem counterintuitive.</b> Alone it looks slightly unfavourable; with the
-    patient-reported measures held constant it turns slightly favourable (+0.52 / +0.61). Booking models
-    built around same-day access tend to cost continuity and turn more people away when the day fills; once
+    patient-reported measures held constant it turns slightly favourable (+0.52 / +0.61). Booking models based on same-day access tend to have lower continuity and to tell more people to contact again once the day's appointments are gone; once
     those costs are accounted for separately, the configuration itself is not the problem.</p>
     <p><b>Admin staffing might seem counterintuitive.</b> Alone, more admin staff goes with higher scores
     (+1.00). The combined model asks a narrower question: of two practices the same on everything else
@@ -270,8 +267,7 @@
     the model leaves the result unchanged. It is not reception quality: patients at practices with more
     admin staff rate their reception teams as <i>more</i> helpful, not less (Q4), and allowing for that
     barely moves it. So we do not know what this remaining association reflects — possibly workload we don't
-    measure, differences in which roles get counted as admin, or the difficulty of dividing credit among
-    staffing numbers that rise and fall together. It should not be read as admin staff lowering scores — and
+    measure, differences in which roles get counted as admin, or the difficulty of separating the effects of staffing numbers that are closely correlated. It should not be read as admin staff lowering scores — and
     equally, the table gives no support for expecting more admin staff alone to raise them. Nor does admin
     staffing predict how well the phones are answered:</p>
     <table>
@@ -280,15 +276,15 @@
     <tr><td>Median queue-answer rate, May 2026</td>
       <td class="num">84.2%</td><td class="num">82.4%</td><td class="num">81.7%</td><td class="num">81.0%</td><td class="num">81.9%</td></tr>
     </table>
-    <p>The pattern is flat, and stays flat comparing practices of similar size. Admin headcount includes
+    <p>There is no clear difference across the fifths, including among practices of similar size. Admin headcount includes
     many roles besides answering phones, so total admin staffing is a poor guide to how well a practice's
     phones are answered.</p>
     <div class="cav">
       <b>Cautions.</b> These are practice-level associations, not causes, and not predictions for any one
       practice. The patient-reported measures (Q6, Q7, Q12) come from the same survey respondents as the
-      outcomes, so part of their strength reflects the same voices answering both questions; the operational
+      outcomes, so part of the association arises because the same respondents answered both questions; the operational
       and workforce measures do not share this problem. Contacts per appointment, calls per 1,000 and
-      appointments per 1,000 share ingredients and should be read as a family rather than separately.
+      appointments per 1,000 share ingredients and should be read together rather than separately.
       GP composition is from the March 2025 census detailed practice file: partners = senior partners +
       partner/providers; salaried includes GPs salaried by other organisations and retainers; regular locums
       cover vacancy/absence/other and EXCLUDE ad-hoc locums, which NHS England does not publish at practice
@@ -330,11 +326,10 @@
     <tr><td>Admin &times; online volume</td><td class="num ns">&minus;0.19</td><td class="num ns">&minus;0.12</td><td class="num ns">+0.02</td></tr>
     <tr><td>R&sup2; / practices</td><td class="num">0.531</td><td class="num">0.604</td><td class="num">0.594 (n=5,912)</td></tr>
     </table>
-    <p>The main conclusions replicate in the full population at almost identical size — deflection,
+    <p>The main conclusions replicate in the full population at almost identical size — being told to contact again,
     continuity, the GP-composition pattern, the training-practice result, the locum null, the admin result
     and the same-day result are not artefacts of which practices have phone data. Practice size is more
-    unfavourable here than in the tables above: large practices answer fewer of their calls, and with no
-    phone variable in this model to carry that fact, it shows up attached to size instead. Reading the two
+    unfavourable here than in the tables above: large practices answer fewer of their calls, and with no phone variable in this model, that association is included in the size coefficient instead. Reading the two
     together: being large goes with lower scores because patients less often see their preferred clinician,
     are more often told to come back, and fewer calls get answered — and little else.</p>
   </div>
@@ -345,7 +340,7 @@
     <p>The R&sup2; of any model containing the patient-reported measures (0.539–0.665) is roughly double
     that of the purely external model (0.277–0.475). Before trusting those higher figures, it is worth
     asking how much of them is patients describing real operations, and how much is the same respondents
-    answering related questions in the same mood. Two checks help.</p>
+    giving consistently positive or negative answers to related questions. Two checks help.</p>
     <p><b>First: the phone data alone, predicting each patient-reported phone question.</b></p>
     <table>
     <tr><th>Outcome (GPPS 2026)</th>
@@ -357,11 +352,9 @@
     <p>Patients' reports of getting through and the phone systems agree closely about which practices are
     which — the phone data alone predicts over a third of the variation in reported phone ease. That is
     convergent validity in both directions: it supports the telephony data and the survey at once.
-    Reports of being unable to contact the practice at all are too rare at practice level to carry a signal
+    Reports of being unable to contact the practice at all are too rare at practice level to analyse reliably
     (the median practice records 0.0%).</p>
-    <p><b>Second: everything external, predicting reported deflection.</b> Deflection is only weakly
-    phone-shaped; it answers to capacity and deprivation as well, consistent with it describing what happens
-    at the desk — which no operational dataset records.</p>
+    <p><b>Second: everything external, predicting reports of being told to contact again.</b> This measure is only weakly related to the phone measures; it is also associated with capacity and deprivation, consistent with it describing what happens at reception — which no operational dataset records.</p>
     <table>
     <tr><th colspan="2">Told to contact again (Q12) predicted from external data only
       (single combined model, n=4,682, R&sup2;=0.199; points per standard deviation)</th></tr>
@@ -382,17 +375,16 @@
     <p class="cav">The morning-heavy IVR measure leaves out about 100 practices whose phone systems record call
     times in UTC during British Summer Time, so their calls appear an hour early in the May data (updated
     November 2026).</p>
-    <p><b>In summary:</b> the patient-reported measures carry real operational information — they are not
+    <p><b>In summary:</b> the patient-reported measures contain real operational information — they are not
     simply the same respondents restating their overall opinion — but they do share respondents with the
-    outcome questions, so some of their
-    strength is shared mood, in a proportion these data cannot pin down. The purely external models are the
+    outcome questions, so some of the association reflects a general tendency of respondents to answer positively or negatively, to an extent these data cannot measure. The purely external models are the
     more demanding benchmark, and the phone measures remain the strongest independently measured predictors
     of what patients report.</p>
     <p>This is also why reported phone ease appears in these pages as an <i>outcome</i> (its own table
     above) and never as a predictor: it re-measures the same thing the phone systems measure, and a model
-    containing both inverts the operational coefficients into noise — answering the phone comes out
+    containing both makes the operational coefficients unreliable and reverses their sign — answering the phone comes out
     unfavourable, which is absurd. Q12 and Q7 are usable as predictors because they describe events no
-    operational dataset records: being turned away at the desk, and getting the preferred clinician.</p>
+    operational dataset records: being told at reception to contact again, and getting the preferred clinician.</p>
   </div>
   </details>
 </div>

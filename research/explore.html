@@ -52,8 +52,8 @@
         <p style="margin:.2rem 0"><strong>Monthly trends, March 2023 – May 2026</strong> — appointment volumes,
         same-day vs booked-ahead mix, waiting bands, and online consultation use, for every practice, every month.</p>
         <p style="margin:.2rem 0"><strong>A practice profile snapshot</strong> — staffing, population, patient
-        experience, quality and prescribing measures. These are anchored to the year ending March 2025, because the
-        patient survey they centre on was fielded in early 2025; the matching appointment measures cover the same
+        experience, quality and prescribing measures. These relate to the year ending March 2025, because the
+        patient survey they are based on was fielded in early 2025; the matching appointment measures cover the same
         year so that like is compared with like. The July 2026 patient-survey wave (fieldwork Jan–Mar 2026) is
         included as <code>_2026</code> columns — including, for the first time, the share of patients told to
         contact their practice again another day. Survey results back to 2012 and registered list sizes back
@@ -64,7 +64,7 @@
           <li><a href="https://digital.nhs.uk/data-and-information/publications/statistical/submissions-via-online-consultation-systems-in-general-practice">Online Consultation Submissions</a> — OC use, suppliers, and time-of-day of submissions</li>
           <li><a href="https://digital.nhs.uk/data-and-information/publications/statistical/cloud-based-telephony">Cloud Based Telephony</a> — call volumes and the 8–10am phone rush</li>
           <li><a href="https://gp-patient.co.uk/">GP Patient Survey 2025</a> — satisfaction, continuity, experienced access, respondent demographics</li>
-          <li><a href="https://www.england.nhs.uk/fft/friends-and-family-test-data/">Friends &amp; Family Test (GP)</a> — monthly % would-recommend per practice, Jul 2022 onward (timeliness signal between annual surveys)</li>
+          <li><a href="https://www.england.nhs.uk/fft/friends-and-family-test-data/">Friends &amp; Family Test (GP)</a> — monthly % would-recommend per practice, Jul 2022 onward (a more timely measure between annual surveys)</li>
           <li><a href="https://digital.nhs.uk/data-and-information/publications/statistical/general-and-personal-medical-services">General Practice Workforce</a> — GP/nurse/other FTEs, registered population age</li>
           <li><a href="https://digital.nhs.uk/data-and-information/publications/statistical/nhs-payments-to-general-practice">NHS Payments to General Practice</a> — rurality, dispensing status</li>
           <li><a href="https://fingertips.phe.org.uk/">OHID Fingertips</a> — IMD deprivation, QOF points and diabetes prevalence, cancer detection/referral measures (NDRS)</li>
@@ -167,8 +167,7 @@ FROM waits GROUP BY 1 ORDER BY 1;</textarea>
   <div class="card caveat">
     <strong>Read before interpreting:</strong> this is open, practice-level data — it describes practices,
     not patients, and shows associations, not causes. Survey measures come from the GP Patient Survey:
-    weighted samples of roughly 100 responses per practice, so small differences between practices are
-    within noise. The appointment data (GPAD) is official statistics in development, and practices record
+    weighted samples of roughly 100 responses per practice, so small differences between practices are within the margin of error. The appointment data (GPAD) is official statistics in development, and practices record
     their appointments differently. Nothing here is a rating, ranking or endorsement of any practice.
     Fuller caveats and methods are on the project's
     <a href="https://github.com/amcunningham/gp-oc-dashboard/tree/main/research">GitHub page</a>.
