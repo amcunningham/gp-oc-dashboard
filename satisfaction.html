@@ -38,6 +38,13 @@ td:first-child, th:first-child { text-align: left; }
 .site-nav a { color: rgba(255,255,255,0.65); text-decoration: none; padding: 10px 16px; transition: color 0.15s, background 0.15s; }
 .site-nav a:hover { color: #fff; background: rgba(255,255,255,0.08); }
 .site-nav a.current { color: #fff; background: rgba(255,255,255,0.12); font-weight: 600; }
+
+@media (max-width: 600px) {
+  body { padding: 16px; }
+  .site-nav { flex-wrap: wrap; padding: 0 8px; }
+  .site-nav a { padding: 10px 10px; }
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
 </style>
 </head><body>
 <nav class="site-nav">
