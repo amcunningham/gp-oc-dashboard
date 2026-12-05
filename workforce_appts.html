@@ -70,7 +70,7 @@ td:first-child, th:first-child { text-align: left; }
 <p class="note">Monthly snapshot &middot; Feb 2026 GP Workforce Census</p>
 <canvas id="wfFTE"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> Almost identical staffing across all three groups. GP FTE per 1k ranges from 0.58 (Low OC) to 0.61 (High OC). Nurses, DPC, and admin are similarly flat. OC adoption has not led to measurably different staffing levels.
+<strong>Reading:</strong> Almost identical staffing across all three groups. GP FTE per 1k ranges from 0.58 (Low OC) to 0.61 (High OC). Nurse, DPC and admin staffing are also similar across the groups. OC adoption has not led to measurably different staffing levels.
 </div>
 </div>
 <div class="card">
@@ -96,7 +96,7 @@ td:first-child, th:first-child { text-align: left; }
 </tbody>
 </table>
 <div class="blurb">
-<strong>GP excl T&amp;L</strong> = fully qualified GPs excluding trainees and locums. <strong>DPC</strong> = direct patient care (pharmacists, physiotherapists, physician associates, etc.). Workforce is essentially flat across tertiles. The main difference is practice size: high-OC practices serve 59% more patients.
+<strong>GP excl T&amp;L</strong> = fully qualified GPs excluding trainees and locums. <strong>DPC</strong> = direct patient care (pharmacists, physiotherapists, physician associates, etc.). Staffing is essentially the same across tertiles. The main difference is practice size: high-OC practices serve 59% more patients.
 </div>
 </div>
 
@@ -112,7 +112,7 @@ td:first-child, th:first-child { text-align: left; }
 <div id="modeRateWrap"><canvas id="apptTotal" style="max-height:360px;"></canvas></div>
 <div id="modePctWrap" style="display:none;"><canvas id="apptModePct"></canvas></div>
 <div class="blurb" id="modeBlurbRate">
-<strong>Reading:</strong> High-OC practices record <strong>507 appointments per 1k</strong> vs 453 for low-OC &mdash; 55 more per 1k (12% higher). Face-to-face is lower in high OC (285 vs 316/1k). Telephone is higher (127 vs 102/1k). Video/Online is nearly four times higher (76 vs 20/1k) &mdash; though in practice most of this is text-based OC processing rather than video consultations. But 55 extra recorded appointments is a fraction of the input: high-OC practices process ~240 more OC submissions per 1k/month than low-OC. Most of the effort of reviewing and responding to those submissions does not show up here.
+<strong>Reading:</strong> High-OC practices record <strong>507 appointments per 1k</strong> vs 453 for low-OC &mdash; 55 more per 1k (12% higher). Face-to-face is lower in high OC (285 vs 316/1k). Telephone is higher (127 vs 102/1k). Video/Online is nearly four times higher (76 vs 20/1k) &mdash; though in practice most of this is text-based OC processing rather than video consultations. But 55 extra recorded appointments is small compared with the extra OC submissions: high-OC practices process ~240 more OC submissions per 1k/month than low-OC. Most of the effort of reviewing and responding to those submissions does not show up here.
 </div>
 <div class="blurb" id="modeBlurbPct" style="display:none;">
 <strong>Reading:</strong> Face-to-face share is 70% in Low OC but 56% in High. Video/online is four times higher (15% vs 4%). Telephone is stable at 22&ndash;26%. Home visits are similar (~1%).
@@ -133,7 +133,7 @@ td:first-child, th:first-child { text-align: left; }
 <p class="note">Monthly totals &middot; each category has three bars (Low / Mid / High OC). Darker shade = GP, lighter shade = Other Practice Staff. &middot; Feb 2026</p>
 <canvas id="apptCat" style="max-height:420px;"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> Clinical Triage nearly triples from 33/1k (Low) to 80/1k (High). GP triage work more than doubles (21&rarr;46/1k) and other staff triage nearly triples (12&rarr;34/1k). Meanwhile, GP routine consultations fall from 79 to 63/1k &mdash; so part of what was previously a GP consultation is now a GP triage contact. Acute consultations, planned clinics, and planned procedures are stable across tertiles and have similar staff splits. OC doesn&rsquo;t shift work from GPs to other staff &mdash; it adds a triage layer that loads both.
+<strong>Reading:</strong> Clinical Triage nearly triples from 33/1k (Low) to 80/1k (High). GP triage work more than doubles (21&rarr;46/1k) and other staff triage nearly triples (12&rarr;34/1k). Meanwhile, GP routine consultations fall from 79 to 63/1k &mdash; so part of what was previously a GP consultation is now a GP triage contact. Acute consultations, planned clinics, and planned procedures are stable across tertiles and have similar staff splits. OC doesn&rsquo;t move work from GPs to other staff &mdash; it adds triage work for both.
 </div>
 </div>
 
@@ -142,8 +142,8 @@ td:first-child, th:first-child { text-align: left; }
 
 <div class="card" style="background:#fffbeb; border:1px solid #fde68a;">
 <p style="font-size:12.5px; color:#92400e; margin:0; line-height:1.6;">
-<strong>Assumptions &amp; caveats:</strong> This metric is derived, not directly published. We take GP appointments per 1,000 patients (from AIGP) and divide by sessions per 1,000 patients, where 1 FTE = 9 sessions/week and Feb = 4 weeks = 36 sessions per FTE. We use GP FTE <em>excluding</em> trainees &amp; locums from the workforce census. This assumes all sessions are equal (they are not &mdash; some are shorter, some are admin-heavy) and that FTE translates neatly into patient-facing sessions (it does not &mdash; GPs also do paperwork, training, and management). The 2018 baseline uses national totals rather than practice-level data and cannot be split by tertile &mdash; OC barely existed in 2018, so a tertile comparison would not be meaningful. You could retrospectively identify the same practices, but many have merged, changed, or started OC at very different times, making the comparison unreliable.<br><br>
-<strong>Crucially, in mid- and high-OC practices, GPs also spend time processing online consultations.</strong> This work &mdash; reading forms, triaging, messaging patients back &mdash; may not always generate a recorded appointment but still consumes session time. The &ldquo;appointments per session&rdquo; metric therefore <em>understates</em> total GP workload in high-OC practices.
+<strong>Assumptions &amp; caveats:</strong> This metric is derived, not directly published. We take GP appointments per 1,000 patients (from AIGP) and divide by sessions per 1,000 patients, where 1 FTE = 9 sessions/week and Feb = 4 weeks = 36 sessions per FTE. We use GP FTE <em>excluding</em> trainees &amp; locums from the workforce census. This assumes all sessions are equal (they are not &mdash; some are shorter, some are admin-heavy) and that FTE corresponds directly to patient-facing sessions (it does not &mdash; GPs also do paperwork, training, and management). The 2018 baseline uses national totals rather than practice-level data and cannot be split by tertile &mdash; OC barely existed in 2018, so a tertile comparison would not be meaningful. You could retrospectively identify the same practices, but many have merged, changed, or started OC at very different times, making the comparison unreliable.<br><br>
+<strong>Crucially, in mid- and high-OC practices, GPs also spend time processing online consultations.</strong> This work &mdash; reading forms, triaging, messaging patients back &mdash; may not always generate a recorded appointment but still takes up session time. The &ldquo;appointments per session&rdquo; metric therefore <em>understates</em> total GP workload in high-OC practices.
 </p>
 </div>
 
@@ -152,7 +152,7 @@ td:first-child, th:first-child { text-align: left; }
 <p class="note">Monthly data (Feb) &middot; 1 FTE = 9 sessions/week = 36 sessions in Feb &middot; GP excl trainees &amp; locums &middot; Feb 2018 national baseline + Feb 2026 by OC tertile</p>
 <canvas id="gpSessMode" style="max-height:360px;"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> In 2018, a GP session was <strong>9.4 face-to-face</strong> and 2.2 telephone &mdash; almost entirely in the room or on the phone (11.8 total). By 2026, even low-OC practices have shifted: fewer face-to-face (8.8), more telephone (3.6), and a small video/online slice (0.6). High-OC practices have moved further: 7.0 face-to-face, 4.3 telephone, 2.3 online. The session has also got busier &mdash; 13.9 recorded appointments vs 11.8 in 2018. But in high-OC practices, GPs are also processing online consultations outside these recorded appointments.
+<strong>Reading:</strong> In 2018, a GP session was <strong>9.4 face-to-face</strong> and 2.2 telephone &mdash; almost entirely in the room or on the phone (11.8 total). By 2026, even low-OC practices have changed: fewer face-to-face (8.8), more telephone (3.6), and a small number of video/online appointments (0.6). High-OC practices have moved further: 7.0 face-to-face, 4.3 telephone, 2.3 online. There are also more recorded appointments per session &mdash; 13.9 vs 11.8 in 2018. But in high-OC practices, GPs are also processing online consultations outside these recorded appointments.
 </div>
 </div>
 
@@ -170,7 +170,7 @@ td:first-child, th:first-child { text-align: left; }
 </tbody>
 </table>
 <div class="blurb">
-<strong>Key point:</strong> The GP&rsquo;s session has got busier (+2 recorded appointments) and the channel mix has shifted dramatically. In 2018, 80% of a session was face-to-face. By 2026, even without OC it&rsquo;s down to 67%; with high OC it&rsquo;s 50%. The extra appointments per session are phone and online contacts &mdash; the face-to-face count has actually fallen. These figures count only recorded appointments; time spent reading and responding to OC submissions is additional unrecorded workload.<br>
+<strong>Key point:</strong> A GP session now includes about 2 more recorded appointments than in 2018, and the mix of appointment modes has changed considerably. In 2018, 80% of a session was face-to-face. By 2026, even without OC it&rsquo;s down to 67%; with high OC it&rsquo;s 50%. The extra appointments per session are phone and online contacts &mdash; the face-to-face count has actually fallen. These figures count only recorded appointments; time spent reading and responding to OC submissions is additional unrecorded workload.<br>
 <strong>Sources:</strong> Feb 2018 baseline from AIGP national totals + GP Workforce Census Mar 2018 (27,892 FTE excl registrars &amp; locums). Feb 2026 from practice-level data.
 </div>
 </div>
@@ -178,14 +178,14 @@ td:first-child, th:first-child { text-align: left; }
 <!-- ═══════════ TRIAGE MODE ═══════════ -->
 <h2>5. Exploring appointment mode</h2>
 
-<p style="font-size:13px; color:#374151; margin-bottom:16px;">Appointment mode (face-to-face, telephone, video/online) shows the largest variation between OC tertiles. Here we break it down by National Category to see where the shift is happening. The same caveats about category classification apply.</p>
+<p style="font-size:13px; color:#374151; margin-bottom:16px;">Appointment mode (face-to-face, telephone, video/online) shows the largest variation between OC tertiles. Here we break it down by National Category to see which categories account for the difference. The same caveats about category classification apply.</p>
 
 <div class="card">
 <h3>Triage appointments by mode &middot; per 1,000 patients</h3>
 <p class="note">Monthly totals &middot; Feb 2026</p>
 <canvas id="triageMode" style="max-height:340px;"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> In Low-OC practices, triage is mainly by telephone (19/1k, 57%). In High-OC practices, triage is dominated by Video/Online (41/1k, 51%). Total Video/Online appointments across all categories are 76/1k for High OC &mdash; so <strong>triage alone accounts for over half</strong> of all online appointments. The &ldquo;digital shift&rdquo; in the appointment data is largely a triage phenomenon.
+<strong>Reading:</strong> In Low-OC practices, triage is mainly by telephone (19/1k, 57%). In High-OC practices, the largest share of triage is Video/Online (41/1k, 51%). Total Video/Online appointments across all categories are 76/1k for High OC &mdash; so <strong>triage alone accounts for over half</strong> of all online appointments. Most of the extra online appointments in the data are triage appointments.
 </div>
 </div>
 
@@ -194,7 +194,7 @@ td:first-child, th:first-child { text-align: left; }
 <p class="note">Monthly totals &middot; Feb 2026</p>
 <canvas id="routineMode" style="max-height:340px;"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> Routine consultations barely shift mode. Face-to-face dominates at 66&ndash;74% regardless of OC level. Video/Online is 2&ndash;3/1k &mdash; trivial. Telephone is modestly higher in high OC practices (37 vs 35/1k). The actual consultations still happen face-to-face; the digital channel is used for the triage step that precedes them.
+<strong>Reading:</strong> The mode of routine consultations hardly changes. Face-to-face makes up 66&ndash;74% regardless of OC level. Video/Online is 2&ndash;3/1k &mdash; very small. Telephone is modestly higher in high OC practices (37 vs 35/1k). The actual consultations still happen face-to-face; online contact is used for the triage that comes before them.
 </div>
 </div>
 
@@ -226,14 +226,14 @@ td:first-child, th:first-child { text-align: left; }
 <div style="margin-top:32px; border-top:2px solid #e5e7eb; padding-top:16px;">
 <button id="footnoteToggle" onclick="toggleFootnote()" style="background:none; border:1px solid #d1d5db; padding:6px 16px; border-radius:6px; cursor:pointer; font-size:13px; color:#6b7280; width:100%; text-align:left;">Show clinical system detail &#9660;</button>
 <div id="footnoteBody" style="display:none;">
-<h2>Appendix: The triage count is driven by the clinical system</h2>
+<h2>Appendix: The triage count depends on the clinical system</h2>
 
 <div class="card">
 <h3>Triage appointments per 1,000 patients &middot; EMIS vs TPP &times; OC tertile</h3>
 <p class="note">Clinical system from GPAD supplier field &middot; Feb 2026</p>
 <canvas id="sysTriageTertile" style="max-height:360px;"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> TPP (SystmOne) practices record more triage at <em>every</em> OC level: 37/1k (Low) vs 31/1k on EMIS, and 108/1k (High) vs 61/1k on EMIS. The clinical system roughly doubles the triage count at high OC levels. The gap between systems is wider at higher OC levels &mdash; suggesting the way SystmOne records OC processing amplifies the triage count more than EMIS does.
+<strong>Reading:</strong> TPP (SystmOne) practices record more triage at <em>every</em> OC level: 37/1k (Low) vs 31/1k on EMIS, and 108/1k (High) vs 61/1k on EMIS. The clinical system roughly doubles the triage count at high OC levels. The gap between systems is wider at higher OC levels &mdash; suggesting the way SystmOne records OC processing increases the recorded triage count more than EMIS does.
 </div>
 </div>
 
@@ -242,7 +242,7 @@ td:first-child, th:first-child { text-align: left; }
 <p class="note">Feb 2026</p>
 <canvas id="sysTotalTertile" style="max-height:360px;"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> TPP practices record substantially more appointments overall at every OC level (490&ndash;562/1k vs 425&ndash;465/1k on EMIS). The gap grows with OC adoption, driven by triage inflation. This means the earlier finding that &ldquo;high-OC practices record 12% more appointments&rdquo; is partly a clinical system artefact: TPP practices are over-represented in the high-OC tertile.
+<strong>Reading:</strong> TPP practices record substantially more appointments overall at every OC level (490&ndash;562/1k vs 425&ndash;465/1k on EMIS). The gap is larger at higher OC levels, mainly because more triage is recorded. This means the earlier finding that &ldquo;high-OC practices record 12% more appointments&rdquo; is partly a clinical system artefact: TPP practices are over-represented in the high-OC tertile.
 </div>
 </div>
 
@@ -255,7 +255,7 @@ td:first-child, th:first-child { text-align: left; }
 <p class="note">By OC supplier &middot; single-OC-supplier only &middot; n&ge;15</p>
 <canvas id="tppByOC"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> On TPP, most OC suppliers produce similar triage (51&ndash;57/1k). The outlier is <strong>TPP&rsquo;s own integrated OC</strong> at 165/1k &mdash; three times higher. This is the workflow where SystmOne&rsquo;s OC and appointment book are fully integrated, auto-generating a triage entry for each submission. Continuum is also higher (99/1k).
+<strong>Reading:</strong> On TPP, most OC suppliers have similar recorded triage (51&ndash;57/1k). The outlier is <strong>TPP&rsquo;s own integrated OC</strong> at 165/1k &mdash; three times higher. This is the workflow where SystmOne&rsquo;s OC and appointment book are fully integrated, auto-generating a triage entry for each submission. Continuum is also higher (99/1k).
 </div>
 </div>
 <div class="card">
@@ -295,10 +295,10 @@ td:first-child, th:first-child { text-align: left; }
 <h2>8. Summary</h2>
 
 <div class="highlight">
-<strong>Workforce:</strong> Essentially identical across OC tertiles. GP, nurse, DPC, and admin staffing per 1,000 patients shows no meaningful variation. The main structural difference is practice size: high-OC practices are 59% larger (median 10.9k vs 6.8k).<br><br>
+<strong>Workforce:</strong> Essentially identical across OC tertiles. GP, nurse, DPC, and admin staffing per 1,000 patients shows no meaningful variation. The main difference is practice size: high-OC practices are 59% larger (median 10.9k vs 6.8k).<br><br>
 <strong>Appointments:</strong> High-OC practices record 507 appointments per 1k vs 453 for low-OC. Face-to-face appointments are lower (285 vs 316/1k) and telephone higher (127 vs 102/1k). The &ldquo;video/online&rdquo; category nearly quadruples (20&rarr;76/1k) &mdash; but this is largely text-based OC processing rather than video consultations. Routine consultations fall; acute, planned clinics, and planned procedures are stable. Wait times are marginally shorter (46% same-day vs 42%). DNA rates are similar.<br><br>
-<strong>OC processing effort:</strong> High-OC practices process ~12.9 OC submissions per 1k patients per working day, compared with 0.8 in low-OC. The effort of reviewing and responding to those submissions &mdash; reading forms, triaging, messaging patients back &mdash; is extremely unlikely to be fully captured in the appointment data. The recorded appointments show the output; the input effort is largely invisible.<br><br>
-<strong>The clinical system effect</strong> (see <a href="javascript:void(0)" onclick="toggleFootnote();window.scrollTo({top:document.getElementById('footnoteToggle').offsetTop-20,behavior:'smooth'})" style="color:#1e40af;">appendix</a>): TPP (SystmOne) practices record 50&ndash;80% more triage than EMIS practices at the same OC level. We don&rsquo;t fully understand why. <em>If you use SystmOne and have a view on what drives this, we&rsquo;d welcome your feedback.</em><br><br>
+<strong>OC processing effort:</strong> High-OC practices process ~12.9 OC submissions per 1k patients per working day, compared with 0.8 in low-OC. The effort of reviewing and responding to those submissions &mdash; reading forms, triaging, messaging patients back &mdash; is extremely unlikely to be fully captured in the appointment data. The appointment data records the appointments that result; most of the work of handling submissions is not recorded.<br><br>
+<strong>The clinical system effect</strong> (see <a href="javascript:void(0)" onclick="toggleFootnote();window.scrollTo({top:document.getElementById('footnoteToggle').offsetTop-20,behavior:'smooth'})" style="color:#1e40af;">appendix</a>): TPP (SystmOne) practices record 50&ndash;80% more triage than EMIS practices at the same OC level. We don&rsquo;t fully understand why. <em>If you use SystmOne and have a view on what causes this, we&rsquo;d welcome your feedback.</em><br><br>
 <strong>Implication:</strong> The argument for OC-driven triage is not that it reduces total clinical workload &mdash; it is that it ensures the right clinician sees each patient, and that GPs do only the work that requires a GP. The appointment data cannot tell us whether that is happening. What we can see is that in medium- and high-OC practices, there is significant work associated with managing OC that is not recorded in the appointment data. Whether that unmeasured effort is offset by more efficient use of GP time remains an open question.
 </div>
 

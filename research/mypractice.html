@@ -70,7 +70,7 @@
   <div class="card">
     <input type="text" id="q" placeholder="ODS code, name or postcode">
     <button id="go">Look up</button>
-    <div class="status" id="dbstatus">Loading data engine…</div>
+    <div class="status" id="dbstatus">Loading data…</div>
     <div class="err" id="error"></div>
   </div>
 
@@ -101,7 +101,7 @@
     <h2>Reading this page</h2>
     <div class="card cav" id="caveats">
       These are associations, not guarantees: practices that improved a measure were not always rewarded, and
-      your circumstances may differ. Survey estimates for small practices are noisy (flagged where the sample
+      your circumstances may differ. Survey estimates for small practices are imprecise (flagged where the sample
       is under 50 responses). "Calls ended within the IVR" blends automated self-service, redirection to other
       channels, and callers giving up in the menus — published data cannot distinguish them. Phone measures
       cover only practices whose telephony supplier submits to the national collection (85.4% of open
@@ -462,7 +462,7 @@ async function run() {
         hasCell ? `, the <span class="note">◆</span> is the average for practices like yours` : ""}, and the
       dot is you.</p>
       ${distLine(cLo, cHi, cd.p10, cd.p90, cd.med, hasCell ? cell.c : null, myCont0,
-        "Where your practice sits among all practices on patients seeing their preferred clinician")}
+        "How your practice compares with all practices on patients seeing their preferred clinician")}
       </details>
       ${q7Small ? `<p class="ev">Your Q7 figure comes from at most about ${f0(q7n26)} patients (only those
       who said they have a preferred clinician are asked it), so on sampling alone it could be around
@@ -600,11 +600,11 @@ async function run() {
       <p><b>Calls answered from the queue.</b> You answered ${f1(b.ans_queue)}%${hasSz ? `; the typical
       practice of your size answered ${f1(sz.sa)}%` : ""}.</p>
       ${distLine(ansLo, 100, nat.a10, nat.a90, nat.mq, hasSz ? sz.sa : null, b.ans_queue,
-        "Where your queue-answer rate sits among all practices")}
+        "How your queue-answer rate compares with all practices")}
       <p><b>Calls ended within the IVR.</b> ${f1(b.ivr_share)}% of your calls ended in the menus before
       reaching the queue${hasSz ? `; typical for practices your size is ${f1(sz.si)}%` : ""}.</p>
       ${distLine(0, ivrHi, nat.i10, nat.i90, nat.mi, hasSz ? sz.si : null, b.ivr_share,
-        "Where your share of calls ended within the IVR sits among all practices")}
+        "How your share of calls ended within the IVR compares with all practices")}
       ${cw && cw.pct_u2_total != null ? `<table>
       <tr><th>How quickly calls are answered — newest data, June 2026</th><th class="num">Your practice</th><th class="num">Typical practice</th></tr>
       <tr><td>Answered calls picked up within 2 minutes</td><td class="num big">${f1(100*Number(cw.pct_u2_total))}%</td>

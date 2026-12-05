@@ -80,7 +80,7 @@ td:first-child, th:first-child { text-align: left; }
 
 <div class="card">
 <div class="blurb" style="margin:0 -24px -20px; border-top:none; border-radius:10px;">
-<strong>Reading:</strong> Overall experience is good for 80.7% of patients in Low OC practices and 75.2% in High OC: a 5.5 percentage point gap (6.5 points in GPPS 2025). Poor experience is 8.6% in Low OC and 11.5% in High. This does not mean OC <em>causes</em> lower satisfaction. Section 7 shows that most of this gap was already there before practices increased their OC use.
+<strong>Reading:</strong> Overall experience is good for 80.7% of patients in Low OC practices and 75.2% in High OC: a 5.5 percentage point gap (6.5 points in GPPS 2025). Poor experience is 8.6% in Low OC and 11.5% in High. This does not mean OC <em>causes</em> lower satisfaction. Section 7 shows that most of this gap existed before practices increased their OC use.
 </div>
 </div>
 
@@ -191,7 +191,7 @@ td:first-child, th:first-child { text-align: left; }
 
 <div class="card">
 <div class="blurb" style="margin:0 -24px -20px; border-top:none; border-radius:10px;">
-<strong>Deprivation:</strong> Low-OC practices are slightly <em>more</em> deprived (mean IMD 25.5) than high-OC practices (22.0). Deprivation does not explain the satisfaction gap; it runs the other way. <strong>List size</strong> is a stronger confounder: high-OC practices are much larger (12,596 vs 8,017 patients), and larger practices independently predict lower satisfaction.
+<strong>Deprivation:</strong> Low-OC practices are slightly <em>more</em> deprived (mean IMD 25.5) than high-OC practices (22.0). Lower deprivation predicts higher satisfaction, so deprivation does not explain the lower satisfaction in high-OC practices. <strong>List size</strong> is a stronger confounder: high-OC practices are much larger (12,596 vs 8,017 patients), and larger practices independently predict lower satisfaction.
 </div>
 </div>
 
@@ -210,7 +210,7 @@ td:first-child, th:first-child { text-align: left; }
 
 <div class="card">
 <div class="blurb" style="margin:0 -24px -20px; border-top:none; border-radius:10px;">
-<strong>Age:</strong> The age profile is almost identical across tertiles (18.0&ndash;18.6% aged 65 and over). Older populations rate their practice more highly (r&nbsp;=&nbsp;0.28), so age matters for satisfaction generally, but not for the difference between these groups. <strong>Region:</strong> Low OC is concentrated in the Midlands (22%) and North East &amp; Yorkshire (21%); High OC leans towards the East of England (15%) and South East (15%). Regional differences in both OC adoption and satisfaction could contribute.
+<strong>Age:</strong> The age profile is almost identical across tertiles (18.0&ndash;18.6% aged 65 and over). Older populations rate their practice more highly (r&nbsp;=&nbsp;0.28), so age matters for satisfaction generally, but not for the difference between these groups. <strong>Region:</strong> Low OC is concentrated in the Midlands (22%) and North East &amp; Yorkshire (21%); High OC has more practices in the East of England (15%) and South East (15%). Regional differences in both OC adoption and satisfaction could contribute.
 </div>
 </div>
 
@@ -228,7 +228,7 @@ td:first-child, th:first-child { text-align: left; }
 <p class="note">Linear regression on 5,786 practices (continuous variables, not tertile groups) &middot; R&sup2; = 0.15</p>
 <canvas id="confRegression" style="max-height:280px;"></canvas>
 <div class="blurb">
-<strong>Reading:</strong> OC rate, deprivation, list size and age profile together explain 15% of the variation in satisfaction. Most of what drives satisfaction lies elsewhere (staffing, continuity, premises, culture). But we can decompose the 5.5 percentage-point gap between the Low and High OC groups:
+<strong>Reading:</strong> OC rate, deprivation, list size and age profile together explain 15% of the variation in satisfaction. Most of the variation in satisfaction is explained by factors not included here (staffing, continuity, premises, culture). But we can decompose the 5.5 percentage-point gap between the Low and High OC groups:
 </div>
 <table style="width:100%; border-collapse:collapse; font-size:13px; margin:12px 0;">
 <thead>
@@ -292,14 +292,14 @@ td:first-child, th:first-child { text-align: left; }
 </tbody>
 </table>
 <div class="blurb">
-<strong>Key point:</strong> In this cross-sectional model, OC rate accounts for 3.8 of the 5.5 percentage points and list size for another 1.2. Deprivation works in the <em>opposite</em> direction: the high-OC group is less deprived, which should predict higher satisfaction. Who these practices serve does not explain the gap. But a cross-sectional model cannot say which came first, and section 7 suggests the gap mostly came before the OC.<br><br>
-<strong>R&sup2; in context:</strong> These four variables explain only 15% of the variation between individual practices. Any single practice&rsquo;s satisfaction is shaped mostly by local factors. When we average across nearly 2,000 practices per tertile, that noise cancels out and the systematic differences show clearly.<br><br>
+<strong>Key point:</strong> In this cross-sectional model, OC rate accounts for 3.8 of the 5.5 percentage points and list size for another 1.2. The high-OC group is less deprived, and lower deprivation predicts higher satisfaction, so deprivation reduces the predicted gap by 0.6 points. Who these practices serve does not explain the gap. A cross-sectional model cannot show whether lower satisfaction or higher OC use came first. Section 7 shows that most of the gap existed before practices increased their OC use.<br><br>
+<strong>R&sup2; in context:</strong> These four variables explain only 15% of the variation between individual practices. Any single practice&rsquo;s satisfaction is shaped mostly by local factors. Averages across nearly 2,000 practices per tertile are much less affected by these local differences, so differences between the tertiles can still be estimated precisely.<br><br>
 <strong>Method note:</strong> The regression is fitted on 5,786 individual practices (all |t|&nbsp;&gt;&nbsp;12, all p&nbsp;&lt;&nbsp;10<sup>&minus;36</sup>). Each coefficient is multiplied by the difference in group means to decompose the tertile gap (a Blinder&ndash;Oaxaca-style decomposition). For example, the OC coefficient is &minus;0.311 per submission per 1,000 patients per working day; the high-OC group averages 12.1 more; so OC rate accounts for 12.1&nbsp;&times;&nbsp;0.311&nbsp;=&nbsp;3.8 percentage points.
 </div>
 </div>
 
 <!-- ═══════════════════════════════════════════ -->
-<h2>7. Did the gap come before the OC?</h2>
+<h2>7. Was the gap present before OC use increased?</h2>
 
 <p style="font-size:13px; color:#374151; margin-bottom:16px;">GPPS 2025 (fieldwork January&ndash;March 2025) and the <a href="https://digital.nhs.uk/data-and-information/publications/statistical/submissions-via-online-consultation-systems-in-general-practice">NHS England OC data</a> for January 2025 let us look back a year. We can ask whether practices that increased OC use saw their satisfaction fall, or whether they already had lower satisfaction before they increased it.</p>
 
@@ -349,7 +349,7 @@ td:first-child, th:first-child { text-align: left; }
 </tbody>
 </table>
 <div class="blurb">
-<strong>Reading:</strong> The 750 practices whose OC use rose most steeply were already 6.0 points below the stable group in GPPS 2025, when their OC rate was <em>lower</em> (2.1 vs 3.4). Over the following year their satisfaction rose by about as much as everyone else&rsquo;s (+1.6 vs +1.2). There is no sign here that ramping up OC pulled satisfaction down. The gap was there first.<br><br>
+<strong>Reading:</strong> The 750 practices whose OC use rose most steeply were already 6.0 points below the stable group in GPPS 2025, when their OC rate was <em>lower</em> (2.1 vs 3.4). Over the following year their satisfaction rose by about as much as everyone else&rsquo;s (+1.6 vs +1.2). These figures give no evidence that increasing OC use reduced satisfaction. The lower satisfaction in these practices was present before their OC use increased.<br><br>
 <strong>Adjusted models:</strong> Satisfaction change was regressed on OC change, the 2025 OC rate, IMD, list size and age. Each extra submission per 1,000 patients per day went with a <em>slightly better</em> change in satisfaction (+0.08pp, 95% CI 0.01 to 0.14). Also adjusting for 2025 satisfaction flips the sign (&minus;0.09pp, 95% CI &minus;0.15 to &minus;0.03), because low-scoring practices tend to improve anyway (regression to the mean). Either way the effect is small: about &plusmn;1 point for a rise of 10 submissions per 1,000 per day, against a 5.5-point gap between Low and High OC.
 </div>
 </div>
@@ -428,7 +428,7 @@ td:first-child, th:first-child { text-align: left; }
 </tbody>
 </table>
 <div class="blurb">
-<strong>Reading:</strong> Q1 to Q4 cluster at 74&ndash;76%. Q5, the practices that were already heavy OC users a year earlier, stand out at 78.2%, about 3 points above the rest of the high-OC group. That difference holds after adjusting for list size, deprivation and age (+2.9pp vs the &ldquo;not in data&rdquo; group, p&nbsp;&lt;&nbsp;0.001). ANOVA across groups: F&nbsp;=&nbsp;6.5, p&nbsp;&lt;&nbsp;0.001.<br><br>
+<strong>Reading:</strong> Q1 to Q4 cluster at 74&ndash;76%. Q5, the practices that were already heavy OC users a year earlier, score 78.2%, about 3 points above the rest of the high-OC group. That difference holds after adjusting for list size, deprivation and age (+2.9pp vs the &ldquo;not in data&rdquo; group, p&nbsp;&lt;&nbsp;0.001). ANOVA across groups: F&nbsp;=&nbsp;6.5, p&nbsp;&lt;&nbsp;0.001.<br><br>
 <strong>Interpretation:</strong> This repeats the pattern seen with GPPS 2025: practices with the longest, most intensive OC history do best within the high-OC group. That fits a transition effect, with disruption easing over time, but it could equally reflect organisational competence: practices that adopted early and fully may simply be better run. Even Q5 is 2.5 points below the Low OC reference, and it averages much larger lists (13,617 vs 8,017).<br><br>
 <strong>About the &ldquo;not in data&rdquo; group:</strong> The January 2025 OC publication contains no zero rows. A practice missing from it was not reported, usually because its OC supplier was not yet in the publication. These practices cannot be assumed to have had no OC. (The earlier version of this page treated such practices as &ldquo;zero OC&rdquo;.)
 </div>
@@ -472,7 +472,7 @@ td:first-child, th:first-child { text-align: left; }
 </tbody>
 </table>
 <div class="blurb">
-<strong>Reading:</strong> The current OC rate lines up with current satisfaction better than last year&rsquo;s rate does. In model C, both the 2025 level (b&nbsp;=&nbsp;&minus;0.24) and the change since (b&nbsp;=&nbsp;&minus;0.45) are negative. Read alongside the change table above, this is most likely selection: practices with lower satisfaction were the ones that went on to increase OC most, so the current rate sorts practices by a gap that already existed. It is not evidence that the increase itself lowered satisfaction.<br><br>
+<strong>Reading:</strong> The February 2026 OC rate explains more of the variation in 2026 satisfaction than the January 2025 rate does. In model C, both the 2025 level (b&nbsp;=&nbsp;&minus;0.24) and the change since (b&nbsp;=&nbsp;&minus;0.45) are negative. Read alongside the change table above, this is most likely selection: practices with lower satisfaction were the ones that went on to increase OC most, so practices with high current OC rates are mostly practices that already had lower satisfaction. It is not evidence that the increase itself lowered satisfaction.<br><br>
 <strong>Method note:</strong> OC rates are submissions per 1,000 registered patients per working day (Jan 2025: 22 working days; Feb 2026: 20), using the Apr 2025&ndash;Mar 2026 average list size for both months. GPPS 2025 and 2026 overall experience use the same question (Q32).
 </div>
 </div>
@@ -482,8 +482,8 @@ td:first-child, th:first-child { text-align: left; }
 
 <div class="highlight">
 <strong>Patients in high-OC practices report worse experience on most measures.</strong> In GPPS 2026, overall satisfaction is 5.5 percentage points lower in the High OC tertile, phone access is harder, the last contact was rated worse, and fewer patients learn the next step there and then (45% vs 73%), though most still hear the same day. The website is the exception: it is rated easier to use in high-OC practices.<br><br>
-<strong>Who the practices serve doesn&rsquo;t explain it.</strong> High-OC practices are less deprived (IMD 22.0 vs 25.5) and have the same age profile, which should predict <em>higher</em> satisfaction. List size, the one confounder pulling the same way, accounts for 1.2 points. The gradient persists within every deprivation quintile.<br><br>
-<strong>But the gap mostly came before the OC.</strong> Practices whose OC use rose most between January 2025 and February 2026 were already 6 points lower in GPPS 2025, when their OC use was below average. Over the year their satisfaction rose about as much as other practices&rsquo;. This points to selection: practices with access problems are the ones that turn to OC, rather than OC causing worse experience. Within the high-OC group, the longest-established heavy users score best.<br><br>
+<strong>Who the practices serve doesn&rsquo;t explain it.</strong> High-OC practices are less deprived (IMD 22.0 vs 25.5) and have the same age profile, which should predict <em>higher</em> satisfaction. List size is the only one of these factors associated with lower satisfaction in high-OC practices; it accounts for 1.2 points of the gap. High-OC practices have lower satisfaction than low-OC practices in every deprivation quintile.<br><br>
+<strong>But most of the gap existed before practices increased their OC use.</strong> Practices whose OC use rose most between January 2025 and February 2026 were already 6 points lower in GPPS 2025, when their OC use was below average. Over the year their satisfaction rose about as much as other practices&rsquo;. This points to selection: practices with access problems are more likely to increase their OC use, rather than OC use causing worse experience. Within the high-OC group, the longest-established heavy users score best.<br><br>
 <strong>Caution:</strong> These are practice-level associations from routine data. One year of change is a short window, and practices that adopt OC may change other things at the same time. At minimum, high OC adoption has not yet closed the satisfaction gap, but this evidence does not support the claim that it caused it.
 </div>
 
