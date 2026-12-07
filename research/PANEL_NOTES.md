@@ -1643,3 +1643,10 @@ practices with no GMT baseline when their 6-8am share exceeds both their 8-10am 
 `utc_shift` now covers 99 practices. Model E: n 4,682, R2 0.199, coefficients move by at most 0.01
 (practice size becomes non-significant at +0.17). OC Hours page (Sep 2026): 4 practices leave the groups
 (24/7 clinical 146 -> 145); no headline figure changes.
+
+## CBT day-and-time, October 2024 (added 7 Dec 2026)
+`panel/cbt_daytime_2024-10.parquet` built from the historic release "V2 Cloud Based Telephony - October 2024"
+(By Day and Time zip, all regions). Same columns as the 2025-10 onward panel files: CBT001→inbound,
+CBT002→ivr_ended, CBT003→answered, CBT004–007 kept as published. Check: G81088 inbound for the month
+= 17,399, matching `cbt_volumes_panel.csv`. December 2024 – March 2025 are still needed for the Wealden
+Ridge baseline (South East file Y59 is enough).
