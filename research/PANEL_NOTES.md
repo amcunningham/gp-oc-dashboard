@@ -1644,9 +1644,10 @@ practices with no GMT baseline when their 6-8am share exceeds both their 8-10am 
 (practice size becomes non-significant at +0.17). OC Hours page (Sep 2026): 4 practices leave the groups
 (24/7 clinical 146 -> 145); no headline figure changes.
 
-## CBT day-and-time, October 2024 (added 7 Dec 2026)
-`panel/cbt_daytime_2024-10.parquet` built from the historic release "V2 Cloud Based Telephony - October 2024"
-(By Day and Time zip, all regions). Same columns as the 2025-10 onward panel files: CBT001→inbound,
-CBT002→ivr_ended, CBT003→answered, CBT004–007 kept as published. Check: G81088 inbound for the month
-= 17,399, matching `cbt_volumes_panel.csv`. December 2024 – March 2025 are still needed for the Wealden
-Ridge baseline (South East file Y59 is enough).
+## CBT day-and-time, October 2024 – September 2025 (added 7–8 Dec 2026)
+`panel/cbt_daytime_2024-10.parquet` … `cbt_daytime_2025-09.parquet` built from the historic monthly releases
+("V2" / "V2 Fixed" Cloud Based Telephony zips; By Day and Time, all regions). The panel now runs
+continuously from October 2024. Same columns as the 2025-10 onward panel files: CBT001→inbound,
+CBT002→ivr_ended, CBT003→answered, CBT004–007 kept as published. Check: G81088 monthly inbound in every
+file matches `cbt_volumes_panel.csv` exactly. Wealden Ridge weekday tables in `wealden_ridge/` use
+queued ≈ inbound − ivr_ended, weekdays only, 31 March excluded (as in NHS England's release).

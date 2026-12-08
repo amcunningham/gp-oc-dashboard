@@ -9,3 +9,9 @@ https://digital.nhs.uk/supplementary-information/2026/volume-of-calls-that-queue
 
 Neither version gives a day-of-week breakdown. For that, use the national
 "Cloud Based Telephony By Day and Time" files in `../panel/` (G81088 is in region Y59).
+
+## Weekday tables (from the national panel, 8 Dec 2026)
+- `wealden_queued_by_weekday.csv` — mean calls queued per weekday (inbound − IVR-ended) for Dec 2024–Mar 2025,
+  Apr–Nov 2025 and Dec 2025–Mar 2026, with % change between the two Dec–Mar periods.
+- `wealden_queued_0800_0959_by_weekday.csv` — the same for the 08:00–09:59 band.
+All weekdays together fall 26.3%, close to the 26.6% in NHS England's release.
