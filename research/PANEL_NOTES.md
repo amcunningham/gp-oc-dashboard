@@ -1651,3 +1651,5 @@ continuously from October 2024. Same columns as the 2025-10 onward panel files: 
 CBT002→ivr_ended, CBT003→answered, CBT004–007 kept as published. Check: G81088 monthly inbound in every
 file matches `cbt_volumes_panel.csv` exactly. Wealden Ridge weekday tables in `wealden_ridge/` use
 queued ≈ inbound − ivr_ended, weekdays only, 31 March excluded (as in NHS England's release).
+July–October 2026 added 8 Dec 2026 from the monthly "By Day and Time" zips (Sep 2026 from `cbt_daytime_sep26.zip`);
+the panel now runs October 2024 – October 2026 without gaps.

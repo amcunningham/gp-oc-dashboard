@@ -15,3 +15,5 @@ Neither version gives a day-of-week breakdown. For that, use the national
   Apr–Nov 2025 and Dec 2025–Mar 2026, with % change between the two Dec–Mar periods.
 - `wealden_queued_0800_0959_by_weekday.csv` — the same for the 08:00–09:59 band.
 All weekdays together fall 26.3%, close to the 26.6% in NHS England's release.
+- `wealden_monthly_weekday_series.csv` and `wealden_calls_timeline.png` — monthly weekday series, Oct 2024 – Oct 2026
+  (inbound, queued, queued 08:00–09:59, IVR-ended share, answered as % of queued), with the chart used in the evidence note.
