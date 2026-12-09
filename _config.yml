@@ -12,6 +12,8 @@ exclude:
   - research/scripts
   - research/pipeline
   - research/worker
+  # Monday report working outputs; the published page is monday.html at the root
+  - research/monday
   - start_explorer.bat
   # research/data files over 1MB that no page references
   - "research/data/cbt_daytime_mar26.parquet"
@@ -26,6 +28,18 @@ exclude:
   - "research/data/ncdes_practice_month.parquet"
   - "research/data/nhs_app_mi.csv"
   - "research/data/oc_hours_sep26/practice_groups.csv"
+  - "research/data/panel/cbt_daytime_2024-10.parquet"
+  - "research/data/panel/cbt_daytime_2024-11.parquet"
+  - "research/data/panel/cbt_daytime_2024-12.parquet"
+  - "research/data/panel/cbt_daytime_2025-01.parquet"
+  - "research/data/panel/cbt_daytime_2025-02.parquet"
+  - "research/data/panel/cbt_daytime_2025-03.parquet"
+  - "research/data/panel/cbt_daytime_2025-04.parquet"
+  - "research/data/panel/cbt_daytime_2025-05.parquet"
+  - "research/data/panel/cbt_daytime_2025-06.parquet"
+  - "research/data/panel/cbt_daytime_2025-07.parquet"
+  - "research/data/panel/cbt_daytime_2025-08.parquet"
+  - "research/data/panel/cbt_daytime_2025-09.parquet"
   - "research/data/panel/cbt_daytime_2025-10.parquet"
   - "research/data/panel/cbt_daytime_2025-11.parquet"
   - "research/data/panel/cbt_daytime_2025-12.parquet"
@@ -35,6 +49,10 @@ exclude:
   - "research/data/panel/cbt_daytime_2026-04.parquet"
   - "research/data/panel/cbt_daytime_2026-05.parquet"
   - "research/data/panel/cbt_daytime_2026-06.parquet"
+  - "research/data/panel/cbt_daytime_2026-07.parquet"
+  - "research/data/panel/cbt_daytime_2026-08.parquet"
+  - "research/data/panel/cbt_daytime_2026-09.parquet"
+  - "research/data/panel/cbt_daytime_2026-10.parquet"
   - "research/data/panel/oc_daytime_2025-12.parquet"
   - "research/data/panel/oc_daytime_2026-01.parquet"
   - "research/data/panel/oc_daytime_2026-02.parquet"

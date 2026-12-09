@@ -1,0 +1,406 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.mr { max-width: 980px; margin: 0 auto; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.mr h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2rem; line-height: 1.2; margin: 0 0 var(--cds-gap-sm); }
+.mr h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-xs); }
+.mr p, .mr li { line-height: 1.55; max-width: 70ch; }
+.mr .lede { font-size: 1.1rem; }
+.mr .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.mr .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--cds-gap-md); margin: var(--cds-gap-lg) 0; }
+.mr .tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.mr .tile .lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.mr .tile .big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2.2rem; line-height: 1.1; margin: 4px 0; font-variant-numeric: tabular-nums; }
+.mr .tile .sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.mr .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); margin: var(--cds-gap-md) 0; }
+.mr .chart { position: relative; min-height: 260px; }
+.mr .chart svg { display: block; width: 100%; overflow: visible; }
+.mr .chart text { font-size: 12px; fill: var(--cds-text-secondary); font-family: var(--font-anthropic-sans); }
+.mr .chart .grid line { stroke: var(--cds-chart-grid); }
+.mr .chart .grid path, .mr .chart .axis path { display: none; }
+.mr .chart .axis line { stroke: var(--cds-chart-axis); }
+.mr .chart .ref { stroke: var(--cds-chart-reference); stroke-dasharray: 4 3; }
+.mr .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: var(--cds-gap-sm); }
+.mr .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; background: var(--sw); vertical-align: -1px; }
+.mr .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 6px; padding: 6px 8px; font-size: 12px; white-space: nowrap; z-index: 5; }
+.mr .tip .t { color: var(--cds-text-secondary); }
+.mr .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-md); }
+.mr .tw { overflow-x: auto; }
+.mr table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.mr th, .mr td { padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); text-align: right; }
+.mr th:first-child, .mr td:first-child { text-align: left; }
+.mr th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
+.mr details { margin: var(--cds-gap-xl) 0; }
+.mr summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+</style>
+
+<div class="mr">
+<h1 id="title">How much busier are Mondays in English general practice?</h1>
+<p class="lede" id="lede">On an ordinary Monday, practices receive <b data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=inbound&amp;dow=Mon" data-fmt="pct">—</b> more phone calls and <b data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=oc_total&amp;dow=Mon" data-fmt="pct">—</b> more online consultation requests than on an average Tuesday-to-Friday. They answer only <b data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=answered&amp;dow=Mon" data-fmt="pct">—</b> more calls, so a smaller share of Monday callers get through.</p>
+<p class="muted">National data for England: every practice that reports to NHS England's cloud-based telephony collection (from about 2,800 practices a month in October 2024 to 5,000 in October 2026) and online consultation collection (about 6,000 practices, December 2025 to June 2026 and September 2026). "Average Tuesday-to-Friday" means the mean of the Tuesday, Wednesday, Thursday and Friday of the same week. Weeks with a bank holiday, and the Christmas fortnight, are left out.</p>
+
+<div class="tiles" id="tiles">
+  <div class="tile" id="tile-calls"><div class="lab">Phone calls made</div>
+    <div class="big" data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=inbound&amp;dow=Mon" data-fmt="pct">—</div>
+    <div class="sub">About <span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=inbound&amp;dow=Mon" data-fmt="m">—</span> calls on an average Monday (Oct 2025–Sep 2026)</div></div>
+  <div class="tile" id="tile-ans"><div class="lab">Phone calls answered</div>
+    <div class="big" data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=answered&amp;dow=Mon" data-fmt="pct">—</div>
+    <div class="sub">About <span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=answered&amp;dow=Mon" data-fmt="m">—</span> answered on an average Monday</div></div>
+  <div class="tile" id="tile-oc"><div class="lab">Online consultation requests</div>
+    <div class="big" data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=oc_total&amp;dow=Mon" data-fmt="pct">—</div>
+    <div class="sub"><span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=oc_total&amp;dow=Mon" data-fmt="k">—</span> on an average Monday (Oct 2025–Sep 2026)</div></div>
+  <div class="tile" id="tile-all"><div class="lab">All contacts (calls + online)</div>
+    <div class="big" data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=calls_oc&amp;dow=Mon" data-fmt="pct">—</div>
+    <div class="sub">Above the Tuesday–Friday average</div></div>
+</div>
+
+<h2 id="h-week">Every channel peaks on Monday and eases off through the week</h2>
+<p>Each bar is that day's volume as a percentage of the same week's Tuesday-to-Friday average (100 = an average Tuesday–Friday day). Tuesday is the second-busiest day, at <span data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=inbound&amp;dow=Tue" data-fmt="pct">—</span> for calls; Friday is the quietest, at <span data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=inbound&amp;dow=Fri" data-fmt="pct">—</span>.</p>
+<div class="card">
+  <div class="legend"><span data-sw="0">Calls made</span><span data-sw="1">Calls answered</span><span data-sw="2">Online consultations</span></div>
+  <div class="chart" id="chart-week" data-draw="week" data-source="dow_index" role="img" aria-label="Day-of-week index for calls made, calls answered and online consultations, Monday to Friday"></div>
+</div>
+
+<h2 id="h-tod">The Monday surge is an early-morning surge, and that is when answering suffers most</h2>
+<p>Between 8am and 10am a Monday brings <span data-draw="num" data-source="tod_calls" data-field="ratio" data-where="band=08:00-09:59" data-fmt="x">—</span> the calls of a Tuesday–Friday morning, and only <span data-draw="num" data-source="tod_calls" data-field="ans_rate_mon" data-where="band=08:00-09:59" data-fmt="pct1">—</span> of them are answered, against <span data-draw="num" data-source="tod_calls" data-field="ans_rate_tf" data-where="band=08:00-09:59" data-fmt="pct1">—</span> on other days. By the afternoon the Monday excess has shrunk to <span data-draw="num" data-source="tod_calls" data-field="ratio" data-where="band=14:00-15:59" data-fmt="x">—</span> and the answer rate has almost caught up.</p>
+<div class="two">
+  <div class="card"><b>Calls per day, by time of day</b>
+    <div class="legend"><span data-sw="0">Monday</span><span data-sw="3">Tuesday–Friday average</span></div>
+    <div class="chart" id="chart-tod-calls" data-draw="todcalls" data-source="tod_calls" role="img" aria-label="Calls per day in each two-hour band, Monday versus the Tuesday to Friday average"></div></div>
+  <div class="card"><b>Share of calls answered, by time of day</b>
+    <div class="legend"><span data-sw="0">Monday</span><span data-sw="3">Tuesday–Friday average</span></div>
+    <div class="chart" id="chart-tod-ans" data-draw="todans" data-source="tod_calls" role="img" aria-label="Percentage of calls answered in each two-hour band, Monday versus Tuesday to Friday"></div></div>
+</div>
+<div class="card"><b>Online consultation requests per day, by hour</b>
+  <div class="legend"><span data-sw="0">Monday</span><span data-sw="3">Tuesday–Friday average</span></div>
+  <div class="chart" id="chart-tod-oc" data-draw="todoc" data-source="tod_oc" role="img" aria-label="Online consultation submissions per day in each hour, Monday versus Tuesday to Friday"></div>
+  <p class="muted">Time-of-day charts use November 2025 to February 2026 only, when clocks were on GMT, because some telephony and online consultation suppliers record times in UTC during British Summer Time.</p></div>
+
+<h2 id="h-out">More Monday callers end up waiting, giving up or asking for a callback</h2>
+<p>Across the whole Monday, <span data-draw="num" data-source="call_outcomes" data-field="answered_pct" data-where="dow=Mon" data-fmt="pct1">—</span> of calls are answered, against <span data-draw="num" data-source="call_outcomes" data-field="answered_pct" data-where="dow=Fri" data-fmt="pct1">—</span> on a Friday. Calls ended in the queue run <span data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=abandoned&amp;dow=Mon" data-fmt="pct">—</span> above the Tuesday–Friday average, and callback requests <span data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=callback&amp;dow=Mon" data-fmt="pct">—</span>. Some of the extra Monday calls are the same people ringing again, so calls made overstate the number of patients trying to get through, and calls answered is the closer measure of the work handled.</p>
+<div class="card tw">
+  <table id="tbl-outcomes" data-source="call_outcomes" data-row-key="dow">
+    <thead><tr><th data-field="dow">Day</th><th data-field="answered_pct">Answered</th><th data-field="ivr_pct">Ended in phone menu</th><th data-field="abandoned_pct">Ended in queue</th><th data-field="callback_pct">Callback requested</th></tr></thead>
+    <tbody data-draw="outcomes"></tbody>
+  </table>
+  <p class="muted">Share of all inbound calls. Categories are NHS England's and are not exclusive: a call that requests a callback may also be counted elsewhere.</p>
+</div>
+
+<h2 id="h-inbox">Online requests build up over the weekend</h2>
+<p>Requests that arrive after 6pm on the previous working day, overnight or over the weekend are waiting when the practice opens. On a Monday that is <span data-draw="num" data-source="oc_inbox" data-field="vs_tue_fri" data-where="dow=Mon" data-fmt="x">—</span> the number waiting on a Tuesday–Friday morning, before the day's own requests arrive.</p>
+<div class="card">
+  <div class="chart" id="chart-inbox" data-draw="inbox" data-source="oc_inbox" role="img" aria-label="Online consultation requests waiting at 8am, by weekday"></div>
+  <p class="muted">National total of requests submitted from 18:00 on the previous working day to 08:00, averaged over ordinary weeks. Many practices switch online access off out of hours, so this is a floor on weekend demand, not a measure of it.</p>
+</div>
+
+<h2 id="h-month">The Monday peak is the same in every month we can measure</h2>
+<p>Over two years of call data, the Monday excess stays within a narrow band every month, and online consultations within another. It is a fixed feature of the week, not a winter effect. Older data, collected in a different format, show the same pattern for online consultations in 2024 (June 2024: <span data-draw="num" data-source="history" data-field="pct_above" data-where="month=2024-06" data-fmt="pct">—</span>).</p>
+<div class="card">
+  <div class="legend"><span data-sw="0">Calls made</span><span data-sw="1">Calls answered</span><span data-sw="2">Online consultations</span><span data-sw="3">Calls + online</span></div>
+  <div class="chart" id="chart-month" data-draw="month" data-source="monthly_index" role="img" aria-label="Monday excess by month for calls made, calls answered, online consultations and all contacts"></div>
+  <p class="muted">Online consultation day-level data are available here only for December 2025 to June 2026 and September 2026, so those lines are shorter. Telephony coverage grew over the period, but each week is compared with itself, so the index is not affected by practices joining.</p>
+</div>
+<div class="card tw">
+  <table id="tbl-history" data-source="history" data-row-key="month,source">
+    <thead><tr><th data-field="month">Month</th><th data-field="source">Source</th><th data-field="pct_above">Monday above Tue–Fri</th><th data-field="note">Note</th></tr></thead>
+    <tbody data-draw="history"></tbody>
+  </table>
+  <p class="muted">These older files give month totals by weekday only, so bank-holiday weeks cannot be removed; the day after a bank holiday raises the Tuesday–Friday average and lowers the Monday excess. They are not directly comparable with the weekly figures above.</p>
+</div>
+
+<h2 id="h-bh">After a bank holiday, the first working day is busier than an ordinary Monday</h2>
+<p>The Tuesday after a bank-holiday Monday takes the Monday role, and usually exceeds it. This fits the idea that the peak is pent-up demand from days the practice was closed, rather than something about Mondays as such.</p>
+<div class="card tw">
+  <table id="tbl-bh" data-source="after_bank_holiday" data-row-key="date">
+    <thead><tr><th data-field="what">Day</th><th data-field="inbound">Calls made</th><th data-field="answered">Calls answered</th><th data-field="oc_total">Online consultations</th></tr></thead>
+    <tbody data-draw="bh"></tbody>
+  </table>
+  <p class="muted">Each figure is that day's volume against the mean of the other ordinary working days in the same week (an ordinary Monday on this scale is about <span data-draw="num" data-source="dow_index" data-field="mean" data-where="measure=inbound&amp;dow=Mon" data-fmt="x">—</span> for calls).</p>
+</div>
+
+<h2 id="h-prac">Almost every practice has a Monday peak</h2>
+<p>Across <span data-draw="num" data-source="practice_summary" data-field="practices" data-where="measure=calls" data-fmt="int">—</span> practices with enough call data, the median practice gets <span data-draw="num" data-source="practice_summary" data-field="median" data-where="measure=calls" data-fmt="x">—</span> its Tuesday–Friday call volume on a Monday; most sit between <span data-draw="num" data-source="practice_summary" data-field="p10" data-where="measure=calls" data-fmt="x">—</span> and <span data-draw="num" data-source="practice_summary" data-field="p90" data-where="measure=calls" data-fmt="x">—</span> (10th to 90th centile). For online consultations the median is <span data-draw="num" data-source="practice_summary" data-field="median" data-where="measure=oc" data-fmt="x">—</span>. In <span data-draw="num" data-source="practice_summary" data-field="share_lower_monday" data-where="measure=calls" data-fmt="pct0">—</span> of practices a smaller share of calls is answered on Mondays (median gap <span data-draw="num" data-source="practice_summary" data-field="ans_gap_median" data-where="measure=calls" data-fmt="pp">—</span>).</p>
+<div class="card">
+  <div class="legend"><span data-sw="0">Calls made</span><span data-sw="2">Online consultations</span></div>
+  <div class="chart" id="chart-hist" data-draw="hist" data-source="practice_hist" role="img" aria-label="Distribution of practices by Monday-to-Tuesday-Friday ratio, calls and online consultations"></div>
+  <p class="muted">Number of practices by ratio of Monday volume to Tuesday–Friday average. Ratios below 0.9 or above 2.2 are counted in the end bars.</p>
+</div>
+
+<h2 id="h-groups">Larger practices answer a smaller share of calls on Mondays; heavier online use goes with a smaller Monday call peak</h2>
+<p>The size of the Monday call peak barely varies with list size or deprivation. What varies is how practices cope: the Monday drop in answering is about three times larger in the biggest fifth of practices than in the smallest. Practices that take a larger share of contacts online have a smaller Monday peak in calls, and their online requests carry the Monday peak instead. These are cross-sectional associations, not effects.</p>
+<div class="card">
+  <b>Monday change in share of calls answered, by list size (percentage points)</b>
+  <div class="chart" id="chart-gap" data-draw="gap" data-source="practice_groups" role="img" aria-label="Median Monday change in answer rate by list-size fifth"></div>
+</div>
+<div class="card tw">
+  <table id="tbl-groups" data-source="practice_groups" data-row-key="key">
+    <thead><tr><th data-field="by">Grouping (fifths of practices)</th><th data-field="range">Range</th><th data-field="n">Practices</th><th data-field="calls_mon_idx">Monday calls ÷ Tue–Fri</th><th data-field="ans_gap_pp">Monday answer-rate change (pp)</th><th data-field="oc_mon_idx">Monday online ÷ Tue–Fri</th><th data-field="oc_share">Online share of contacts</th></tr></thead>
+    <tbody data-draw="groups"></tbody>
+  </table>
+  <p class="muted">Medians within each fifth. IMD is the 2025 Index of Multiple Deprivation score weighted over each practice's registered patients (higher = more deprived). Online share = online consultation requests ÷ (requests + calls).</p>
+</div>
+
+<h2 id="h-appts">Appointments rise far less than demand on a Monday, and same-day booking carries the extra</h2>
+<p>In June 2026 England's practices delivered <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=All appointments" data-fmt="pct">—</span> more appointments on a Monday than on an average Tuesday–Friday, while calls made rose <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Calls made" data-fmt="pct">—</span>, calls answered <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Calls answered" data-fmt="pct">—</span> and online requests <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Online consultation requests" data-fmt="pct">—</span> in the same weeks. Appointments booked on the day rose <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Booked same day" data-fmt="pct">—</span> (GP same-day <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=GP, booked same day" data-fmt="pct">—</span>), while appointments booked one to seven days ahead fell (<span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Booked 1–7 days before" data-fmt="pct">—</span>), because few are booked over the weekend. Monday is flexed mainly by same-day GP work.</p>
+<div class="card">
+  <b>Monday compared with the Tuesday–Friday average, June 2026</b>
+  <div class="legend"><span data-sw="0">Demand (calls and online requests)</span><span data-sw="2">Appointments</span></div>
+  <div class="chart" id="chart-appts" data-draw="apptbars" data-source="appts_monday" role="img" aria-label="Percentage by which Monday exceeds the Tuesday to Friday average, for calls, online requests and appointment types, June 2026"></div>
+  <p class="muted">Bars show the mean of four complete weeks (1–26 June 2026, no bank holidays); the hover shows the lowest and highest week. Appointments are counted on the day they took place.</p>
+</div>
+<div class="card tw">
+  <table id="tbl-appt-shares" data-source="appts_shares" data-row-key="dow">
+    <thead><tr><th data-field="dow">Day</th><th data-field="same_day_pct">Booked same day</th><th data-field="gp_pct">With a GP</th><th data-field="f2f_pct">Face-to-face</th><th data-field="dna_pct">Did not attend</th></tr></thead>
+    <tbody data-draw="apptshares"></tbody>
+  </table>
+  <p class="muted">Share of all appointments on each weekday, England, June 2026.</p>
+</div>
+<p>Across <span data-draw="num" data-source="appts_area" data-field="areas" data-where="areas=103" data-fmt="int">—</span> sub-ICB areas, the Monday drop in the share of calls answered goes with the size of the area's Monday call peak (correlation <span data-draw="num" data-source="appts_area" data-field="r_calls_gap" data-where="areas=103" data-fmt="r">—</span>) but not with how far its same-day appointments rise on a Monday (<span data-draw="num" data-source="appts_area" data-field="r_sameday_gap" data-where="areas=103" data-fmt="r">—</span>). Areas do not answer better on Mondays because they put on more same-day appointments; the call peak itself dominates. Part of that link is built in, because unanswered callers ring again.</p>
+<p class="muted">Source: NHS England, Appointments in General Practice, daily file by sub-ICB area (October 2026 edition, June 2026 dates), summed to England. Appointments data covers almost all practices; call data covers practices on cloud-based telephony. One month only, so treat these as indicative.</p>
+
+<h2 id="h-means">What this means</h2>
+<ul>
+  <li>Monday is not just a busy day; it is a different kind of day. Demand by phone and online jumps by around half, but most of the extra lands in the first two hours, when answering is already at its weakest.</li>
+  <li>The answered-call figures suggest practices handle about a quarter more phone work on a Monday. The gap between that and the rise in calls made is patients who do not get through first time.</li>
+  <li>Appointments rise by roughly a seventh on a Monday, against about two-fifths more calls and three-fifths more online requests. Practices do flex, almost entirely through same-day GP appointments, but nowhere near in proportion to demand.</li>
+  <li>Because the first working day after any closure behaves the same way, the peak looks like accumulated need from days the practice was closed. Rotas, call-handler and clinician cover, and online access hours set for an average day will fall short on Mondays and after bank holidays.</li>
+  <li>Online consultation does not flatten the week: its own Monday peak is steeper than the phone peak. Practices with more online use have a gentler phone peak, which may mean some Monday demand moves channel rather than disappears.</li>
+</ul>
+
+<details id="method">
+  <summary>Method, data and limitations</summary>
+  <p><b>Data.</b> NHS England, Cloud Based Telephony by day and time (practice × date × two-hour band; calls made, ended in phone menu, answered, ended in queue, callback requested), October 2024 to October 2026. NHS England, Submissions via Online Consultation Systems by day and time (practice × date × hour; clinical, admin, total), December 2025 to June 2026 and September 2026. Older online consultation files (April to June 2024, January 2025) give month totals by weekday. Registered list from NHS England (July 2026); IMD 2025 from Fingertips indicator 94240.</p>
+  <p><b>Monday index.</b> For each week in which Monday to Friday were all ordinary working days (no bank holiday, not the day after one, not 20 December to 4 January), the national Monday total is divided by the mean of that week's Tuesday to Friday. Figures are the mean across weeks: 92 weeks for calls, 27 for online consultations. Practice-level indices pool each practice's ordinary weeks (at least 15 weeks and 30 calls a day for calls; 10 weeks and 5 requests a day for online consultations).</p>
+  <p><b>Limitations.</b> Calls made counts calls, not callers; redialling inflates the Monday figure, which is why answered calls are shown alongside. Only practices on cloud-based telephony report (about four in five). Some online consultation suppliers do not report, and many practices close online access out of hours, so weekend demand is undercounted. Daily appointment data are published by sub-ICB area, not by practice, and only June 2026 is analysed here; they count appointments delivered, not slots offered, so they cannot show when a day's appointments ran out. Practice comparisons are associations and are not adjusted for other differences between practices.</p>
+  <p><b>Code.</b> Call data for October 2024 to September 2025 and July to October 2026 come from the project's data/wealden-ridge-telephony branch. Each source in this report carries the Python that produced it: monday_build.py, monday_analysis.py, monday_history.py and monday_export.py in the project's research/scripts folder.</p>
+</details>
+</div>
+
+<script>
+(() => {
+  const F = {
+    pct: v => (v >= 0 ? "+" : "") + Math.round(v) + "%",
+    pct0: v => Math.round(v) + "%",
+    pct1: v => v.toFixed(1) + "%",
+    pp: v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(1) + " pp",
+    x: v => "×" + v.toFixed(2),
+    m: v => (v / 1e6).toFixed(2) + " million",
+    k: v => d3.format(",")(Math.round(v)),
+    int: v => d3.format(",")(v),
+    r: v => (v < 0 ? "−" : "") + Math.abs(v).toFixed(2),
+    idx: v => Math.round(v * 100),
+  };
+  window.MR = { F };
+  const parseWhere = w => w.split("&").map(p => p.split("=").map(decodeURIComponent));
+  MR.find = (src, where) => {
+    const d = dash.data(src); if (d.status !== "ok") return null;
+    const cond = parseWhere(where);
+    return d.data.find(r => cond.every(([k, v]) => String(r[k]) === v)) || null;
+  };
+  dash.draw("num", el => {
+    const r = MR.find(el.dataset.source, el.dataset.where);
+    const v = r ? r[el.dataset.field] : null;
+    el.textContent = v == null ? "—" : F[el.dataset.fmt](+v);
+  });
+  MR.color = i => dash.colors[i];
+  document.querySelectorAll(".mr [data-sw]").forEach(e => { e.style.setProperty("--sw", dash.colors[+e.dataset.sw]); });
+  MR.tip = (el) => {
+    let t = el.querySelector(".tip");
+    if (!t) { t = document.createElement("div"); t.className = "tip"; t.hidden = true; el.appendChild(t); }
+    return {
+      show(ev, lines) {
+        t.replaceChildren(...lines.map((l, i) => { const d = document.createElement("div"); if (i === 0) d.className = "t"; d.textContent = l; return d; }));
+        t.hidden = false;
+        const b = el.getBoundingClientRect(); let x = ev.clientX - b.left + 12, y = ev.clientY - b.top - 10;
+        if (x + t.offsetWidth > b.width) x = ev.clientX - b.left - t.offsetWidth - 12;
+        t.style.left = Math.max(0, x) + "px"; t.style.top = Math.max(0, y) + "px";
+      },
+      hide() { t.hidden = true; }
+    };
+  };
+  MR.bars = (el, { cats, series, yfmt, ref, tipfmt, h = 280, catLabel = c => c, yDomain }) => {
+    el.replaceChildren();
+    const W = el.clientWidth || 600, m = { t: 10, r: 8, b: 28, l: 48 };
+    const vals = series.flatMap(s => cats.map(c => s.get(c))).filter(v => v != null);
+    const y = d3.scaleLinear().domain(yDomain || [Math.min(0, d3.min(vals)) * 1.05, Math.max(0, d3.max(vals)) * 1.05]).nice().range([h - m.b, m.t]);
+    const x0 = d3.scaleBand().domain(cats).range([m.l, W - m.r]).paddingInner(0.2).paddingOuter(0.05);
+    const x1 = d3.scaleBand().domain(series.map((s, i) => i)).range([0, x0.bandwidth()]).padding(0.08);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${h}`).attr("height", h);
+    svg.append("g").attr("class", "grid").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(yfmt));
+    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${y(0)})`).call(d3.axisBottom(x0).tickSize(0).tickFormat(catLabel)).selectAll("text").attr("dy", "1em");
+    if (y(0) < h - m.b - 1) svg.select(".axis").selectAll("text").attr("transform", `translate(0,${h - m.b - y(0)})`);
+    if (ref != null) svg.append("line").attr("class", "ref").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y(ref)).attr("y2", y(ref));
+    const tip = MR.tip(el);
+    series.forEach((s, i) => {
+      svg.append("g").selectAll("rect").data(cats.filter(c => s.get(c) != null)).join("rect")
+        .attr("x", c => x0(c) + x1(i)).attr("width", x1.bandwidth())
+        .attr("y", c => Math.min(y(s.get(c)), y(0))).attr("height", c => Math.max(1, Math.abs(y(s.get(c)) - y(0))))
+        .attr("rx", 2).style("fill", s.color)
+        .on("pointermove", (ev, c) => tip.show(ev, [catLabel(c), `${s.label}: ${(tipfmt || yfmt)(s.get(c))}`]))
+        .on("pointerleave", () => tip.hide());
+    });
+  };
+  MR.lines = (el, { xs, series, yfmt, ref, h = 260, xLabel = x => x, tipfmt, yDomain, tickEvery = 1 }) => {
+    el.replaceChildren();
+    const W = el.clientWidth || 600, m = { t: 10, r: 12, b: 28, l: 48 };
+    const vals = series.flatMap(s => xs.map(x => s.get(x))).filter(v => v != null);
+    const y = d3.scaleLinear().domain(yDomain || [Math.min(0, d3.min(vals)), d3.max(vals) * 1.05]).nice().range([h - m.b, m.t]);
+    const x = d3.scalePoint().domain(xs).range([m.l + 10, W - m.r - 10]);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${h}`).attr("height", h);
+    svg.append("g").attr("class", "grid").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(yfmt));
+    const step = Math.max(tickEvery, Math.ceil(xs.length / Math.max(2, Math.floor((W - m.l) / 70))));
+    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(xs.filter((_, i) => i % step === 0)).tickFormat(xLabel).tickSize(3));
+    if (ref != null) svg.append("line").attr("class", "ref").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y(ref)).attr("y2", y(ref));
+    series.forEach(s => {
+      const pts = xs.map(v => [v, s.get(v)]);
+      svg.append("path").datum(pts).attr("fill", "none").style("stroke", s.color).attr("stroke-width", 2)
+        .attr("d", d3.line().defined(d => d[1] != null).x(d => x(d[0])).y(d => y(d[1])));
+      svg.append("g").selectAll("circle").data(pts.filter(d => d[1] != null)).join("circle")
+        .attr("cx", d => x(d[0])).attr("cy", d => y(d[1])).attr("r", 4).style("fill", s.color).style("stroke", "var(--color-panel)").attr("stroke-width", 2);
+    });
+    const tip = MR.tip(el);
+    const hit = svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", W - m.l - m.r).attr("height", h - m.t - m.b).attr("fill", "transparent");
+    const cross = svg.append("line").attr("class", "ref").attr("y1", m.t).attr("y2", h - m.b).style("opacity", 0);
+    hit.on("pointermove", ev => {
+      const [px] = d3.pointer(ev); const xv = xs.reduce((a, b) => Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a);
+      cross.attr("x1", x(xv)).attr("x2", x(xv)).style("opacity", 1);
+      tip.show(ev, [xLabel(xv), ...series.map(s => `${s.label}: ${s.get(xv) == null ? "no data" : (tipfmt || yfmt)(s.get(xv))}`)]);
+    }).on("pointerleave", () => { tip.hide(); cross.style("opacity", 0); });
+  };
+  MR.ok = (el, ...ids) => {
+    const st = ids.map(i => dash.data(i).status);
+    if (st.every(s => s === "ok")) return true;
+    el.replaceChildren(); const p = document.createElement("p"); p.className = "muted";
+    p.textContent = st.includes("error") ? "This chart's data failed to load." : "—"; el.appendChild(p); return false;
+  };
+})();
+</script>
+
+<script>
+(() => {
+  const DOW = ["Mon", "Tue", "Wed", "Thu", "Fri"];
+  const DOWL = { Mon: "Monday", Tue: "Tuesday", Wed: "Wednesday", Thu: "Thursday", Fri: "Friday" };
+  const get = (src, cond, f) => { const r = MR.find(src, cond); return r ? +r[f] : null; };
+
+  dash.draw("week", el => {
+    if (!MR.ok(el, "dow_index")) return;
+    const ser = [["inbound", "Calls made"], ["answered", "Calls answered"], ["oc_total", "Online consultations"]]
+      .map(([k, l], i) => ({ label: l, color: MR.color(i), get: d => get("dow_index", `measure=${k}&dow=${d}`, "mean") * 100 }));
+    MR.bars(el, { cats: DOW, series: ser, yfmt: v => Math.round(v), tipfmt: v => Math.round(v) + " (Tue–Fri = 100)", ref: 100, catLabel: d => DOWL[d] });
+  });
+
+  dash.draw("todcalls", el => {
+    if (!MR.ok(el, "tod_calls")) return;
+    const rows = dash.data("tod_calls").data; const xs = rows.map(r => r.band);
+    const by = Object.fromEntries(rows.map(r => [r.band, r]));
+    MR.bars(el, { cats: xs, catLabel: b => b.slice(0, 2) + "h", yfmt: d3.format(".2~s"), tipfmt: d3.format(",.0f"),
+      series: [{ label: "Monday", color: MR.color(0), get: b => +by[b].Mon }, { label: "Tue–Fri average", color: MR.color(3), get: b => +by[b].Tue_Fri }] });
+  });
+  dash.draw("todans", el => {
+    if (!MR.ok(el, "tod_calls")) return;
+    const rows = dash.data("tod_calls").data.filter(r => +r.Tue_Fri > 20000); const xs = rows.map(r => r.band);
+    const by = Object.fromEntries(rows.map(r => [r.band, r]));
+    MR.lines(el, { xs, xLabel: b => b.slice(0, 2) + "h", yfmt: v => v + "%", tipfmt: v => v.toFixed(1) + "%", yDomain: [30, 70],
+      series: [{ label: "Monday", color: MR.color(0), get: b => +by[b].ans_rate_mon }, { label: "Tue–Fri average", color: MR.color(3), get: b => +by[b].ans_rate_tf }] });
+  });
+  dash.draw("todoc", el => {
+    if (!MR.ok(el, "tod_oc")) return;
+    const rows = dash.data("tod_oc").data; const xs = rows.map(r => r.band);
+    const by = Object.fromEntries(rows.map(r => [r.band, r]));
+    MR.lines(el, { xs, xLabel: b => b.slice(0, 5), yfmt: d3.format(".2~s"), tipfmt: d3.format(",.0f"),
+      series: [{ label: "Monday", color: MR.color(0), get: b => +by[b].Mon }, { label: "Tue–Fri average", color: MR.color(3), get: b => +by[b].Tue_Fri }] });
+  });
+
+  dash.draw("outcomes", tb => {
+    const d = dash.data("call_outcomes"); tb.replaceChildren(); if (d.status !== "ok") return;
+    d.data.forEach(r => { const tr = tb.insertRow(); tr.dataset.key = r.dow;
+      [DOWL[r.dow], r.answered_pct, r.ivr_pct, r.abandoned_pct, r.callback_pct].forEach((v, i) => { tr.insertCell().textContent = i ? (+v).toFixed(1) + "%" : v; }); });
+  });
+
+  dash.draw("inbox", el => {
+    if (!MR.ok(el, "oc_inbox")) return;
+    MR.bars(el, { cats: DOW, catLabel: d => DOWL[d], yfmt: d3.format(".2~s"), tipfmt: d3.format(",.0f"), h: 220,
+      series: [{ label: "Requests waiting at 8am", color: MR.color(2), get: d => get("oc_inbox", `dow=${d}`, "oc_waiting") }] });
+  });
+
+  dash.draw("month", el => {
+    if (!MR.ok(el, "monthly_index")) return;
+    const xs = d3.utcMonths(new Date(Date.UTC(2024, 9, 1)), new Date(Date.UTC(2026, 10, 1))).map(d3.utcFormat("%Y-%m"));
+    const fm = d3.utcFormat("%b %y");
+    MR.lines(el, { xs, xLabel: m => fm(new Date(m + "-01T00:00:00Z")), yfmt: v => "+" + v + "%", tipfmt: v => "+" + v.toFixed(1) + "%", yDomain: [0, 70],
+      series: [["inbound", "Calls made"], ["answered", "Calls answered"], ["oc_total", "Online consultations"], ["calls_oc", "Calls + online"]]
+        .map(([k, l], i) => ({ label: l, color: MR.color(i), get: mth => get("monthly_index", `measure=${k}&month=${mth}`, "pct_above") })) });
+  });
+
+  dash.draw("history", tb => {
+    const d = dash.data("history"); tb.replaceChildren(); if (d.status !== "ok") return;
+    d.data.slice().sort((a, b) => a.month.localeCompare(b.month)).forEach(r => { const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(r.month) + "," + encodeURIComponent(r.source);
+      [r.month, r.source, MR.F.pct(+r.pct_above), r.note].forEach(v => { tr.insertCell().textContent = v; }); });
+  });
+
+  dash.draw("bh", tb => {
+    const d = dash.data("after_bank_holiday"); tb.replaceChildren(); if (d.status !== "ok") return;
+    d.data.forEach(r => { const tr = tb.insertRow(); tr.dataset.key = r.date;
+      const f = v => v == null ? "no data" : "×" + (+v).toFixed(2);
+      [r.what + " (" + d3.utcFormat("%-d %b %Y")(new Date(r.date + "T00:00:00Z")) + ")", f(r.inbound), f(r.answered), f(r.oc_total)].forEach(v => { tr.insertCell().textContent = v; }); });
+  });
+
+  dash.draw("hist", el => {
+    if (!MR.ok(el, "practice_hist")) return;
+    const rows = dash.data("practice_hist").data;
+    const xs = [...new Set(rows.map(r => (+r.bin_lo).toFixed(2)))];
+    const g = (meas, b) => { const r = rows.find(r => r.measure === meas && (+r.bin_lo).toFixed(2) === b); return r ? +r.practices : 0; };
+    MR.bars(el, { cats: xs, catLabel: b => (Math.round(+b * 100) % 10 === 0) ? "×" + (+b).toFixed(1) : "", yfmt: d3.format(",.0f"), h: 260,
+      tipfmt: v => d3.format(",")(v) + " practices",
+      series: [{ label: "Calls made", color: MR.color(0), get: b => g("Calls made", b) }, { label: "Online consultations", color: MR.color(2), get: b => g("Online consultations", b) }] });
+  });
+
+  dash.draw("gap", el => {
+    if (!MR.ok(el, "practice_groups")) return;
+    const rows = dash.data("practice_groups").data.filter(r => r.by === "list size quintile");
+    const lab = r => r.quintile == 1 ? "Up to " + d3.format(",")(r.hi) : r.quintile == 5 ? d3.format(",")(r.lo) + "+" : d3.format(",")(r.lo) + "–" + d3.format(",")(r.hi);
+    const cats = rows.map(r => String(r.quintile)); const by = Object.fromEntries(rows.map(r => [String(r.quintile), r]));
+    MR.bars(el, { cats, catLabel: q => lab(by[q]), yfmt: v => v + " pp", tipfmt: v => v.toFixed(1) + " pp", h: 220,
+      series: [{ label: "Median change in % answered, Monday vs Tue–Fri", color: "var(--cds-chart-status-critical)", get: q => +by[q].ans_gap_pp }] });
+  });
+
+  dash.draw("apptbars", el => {
+    if (!MR.ok(el, "appts_monday")) return;
+    el.replaceChildren();
+    const order = ["Calls made", "Online consultation requests", "Calls answered", "All appointments", "GP", "Other practice staff", "Face-to-face", "Telephone", "Booked same day", "GP, booked same day", "Booked 1–7 days before", "Booked 8+ days before", "Did not attend"];
+    const rows = order.map(k => dash.data("appts_monday").data.find(r => r.measure === k)).filter(Boolean);
+    const W = el.clientWidth || 600, rowH = 26, m = { t: 6, r: 48, b: 24, l: Math.min(190, W * 0.42) }, h = m.t + m.b + rows.length * rowH;
+    const x = d3.scaleLinear().domain([Math.min(-15, d3.min(rows, r => +r.pct_above)), Math.max(70, d3.max(rows, r => +r.pct_above))]).nice().range([m.l, W - m.r]);
+    const y = d3.scaleBand().domain(rows.map(r => r.measure)).range([m.t, h - m.b]).padding(0.25);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${h}`).attr("height", h);
+    svg.append("g").attr("class", "grid").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor((W - m.l) / 70))).tickSize(-(h - m.t - m.b)).tickFormat(v => (v > 0 ? "+" : "") + v + "%"));
+    svg.append("line").attr("class", "ref").attr("x1", x(0)).attr("x2", x(0)).attr("y1", m.t).attr("y2", h - m.b);
+    svg.append("g").selectAll("text").data(rows).join("text").attr("x", m.l - 8).attr("y", r => y(r.measure) + y.bandwidth() / 2).attr("dy", "0.35em").attr("text-anchor", "end").text(r => r.measure);
+    const tip = MR.tip(el);
+    svg.append("g").selectAll("rect").data(rows).join("rect")
+      .attr("x", r => Math.min(x(0), x(+r.pct_above))).attr("width", r => Math.max(1, Math.abs(x(+r.pct_above) - x(0))))
+      .attr("y", r => y(r.measure)).attr("height", y.bandwidth()).attr("rx", 2)
+      .style("fill", r => r.group === "Contacts" ? MR.color(0) : MR.color(2))
+      .on("pointermove", (ev, r) => tip.show(ev, [r.measure, `Monday ${MR.F.pct(+r.pct_above)} vs Tue–Fri`, `Weeks ranged ${MR.F.pct((+r.lo - 1) * 100)} to ${MR.F.pct((+r.hi - 1) * 100)}`, `${d3.format(",.0f")(+r.mon_per_day)} on a Monday vs ${d3.format(",.0f")(+r.tf_per_day)}`]))
+      .on("pointerleave", () => tip.hide());
+    svg.append("g").selectAll("text").data(rows).join("text")
+      .attr("x", r => +r.pct_above >= 0 ? x(+r.pct_above) + 4 : x(+r.pct_above) - 4).attr("text-anchor", r => +r.pct_above >= 0 ? "start" : "end")
+      .attr("y", r => y(r.measure) + y.bandwidth() / 2).attr("dy", "0.35em").text(r => MR.F.pct(+r.pct_above));
+  });
+
+  dash.draw("apptshares", tb => {
+    const d = dash.data("appts_shares"); tb.replaceChildren(); if (d.status !== "ok") return;
+    d.data.forEach(r => { const tr = tb.insertRow(); tr.dataset.key = r.dow;
+      [DOWL[r.dow], r.same_day_pct, r.gp_pct, r.f2f_pct, r.dna_pct].forEach((v, i) => { tr.insertCell().textContent = i ? (+v).toFixed(1) + "%" : v; }); });
+  });
+
+  dash.draw("groups", tb => {
+    const d = dash.data("practice_groups"); tb.replaceChildren(); if (d.status !== "ok") return;
+    d.data.forEach(r => { const tr = tb.insertRow(); tr.dataset.key = r.key;
+      const rng = r.by.startsWith("list") ? (r.quintile == 1 ? "up to " + d3.format(",")(r.hi) : d3.format(",")(r.lo) + "–" + d3.format(",")(r.hi))
+        : r.by.startsWith("OC") ? Math.round(r.lo * 100) + "–" + Math.round(r.hi * 100) + "%" : (+r.lo).toFixed(1) + "–" + (+r.hi).toFixed(1);
+      [r.by.replace("OC", "Online") + " " + r.quintile, rng, d3.format(",")(r.n), "×" + (+r.calls_mon_idx).toFixed(2), (+r.ans_gap_pp).toFixed(1),
+       "×" + (+r.oc_mon_idx).toFixed(2), Math.round(r.oc_share * 100) + "%"].forEach(v => { tr.insertCell().textContent = v; }); });
+  });
+})();
+</script>
