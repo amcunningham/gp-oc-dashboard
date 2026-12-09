@@ -1,0 +1,71 @@
+measure,dow,index
+All appointments,Mon,1.142954552707745
+All appointments,Tue,1.0769992992399557
+All appointments,Wed,1.0064407311850427
+All appointments,Thu,0.9902572641878918
+All appointments,Fri,0.9263027053871097
+Attended,Mon,1.1488234942375937
+Attended,Tue,1.077254855067117
+Attended,Wed,1.0059594231877116
+Attended,Thu,0.988985413591024
+Attended,Fri,0.9278003081541473
+Did not attend,Mon,1.1227517854618188
+Did not attend,Tue,1.0671404305834347
+Did not attend,Wed,1.0054106465399926
+Did not attend,Thu,1.0115221180830885
+Did not attend,Fri,0.9159268047934843
+Booked same day,Mon,1.3518441298224495
+Booked same day,Tue,1.0805431204346396
+Booked same day,Wed,0.9920300898783335
+Booked same day,Thu,0.9750300097429636
+Booked same day,Fri,0.9523967799440635
+Booked 1–7 days before,Mon,0.9110325578265989
+Booked 1–7 days before,Tue,1.094484770600268
+Booked 1–7 days before,Wed,1.0113180264432962
+Booked 1–7 days before,Thu,0.9920233199191254
+Booked 1–7 days before,Fri,0.9021738830373103
+Booked 8+ days before,Mon,1.0454714346906935
+Booked 8+ days before,Tue,1.0574449118145535
+Booked 8+ days before,Wed,1.021807527190107
+Booked 8+ days before,Thu,1.0097073449536114
+Booked 8+ days before,Fri,0.9110402160417282
+GP,Mon,1.1998442795433955
+GP,Tue,1.068438299867845
+GP,Wed,0.9867051114092006
+GP,Thu,0.9804369850984878
+GP,Fri,0.9644196036244668
+Other practice staff,Mon,1.0932153543293868
+Other practice staff,Tue,1.084329166087512
+Other practice staff,Wed,1.0232387418584128
+Other practice staff,Thu,0.9985497465828641
+Other practice staff,Fri,0.893882345471211
+Face-to-face,Mon,1.1142491779307437
+Face-to-face,Tue,1.0716506042041984
+Face-to-face,Wed,1.0072437330294355
+Face-to-face,Thu,0.9910173058417991
+Face-to-face,Fri,0.9300883569245668
+Telephone,Mon,1.1476595742273212
+Telephone,Tue,1.0782222105506494
+Telephone,Wed,1.0049953635475084
+Telephone,Thu,0.992032645752261
+Telephone,Fri,0.9247497801495812
+"GP, booked same day",Mon,1.3865484594192006
+"GP, booked same day",Tue,1.0700255293634167
+"GP, booked same day",Wed,0.9788780701605301
+"GP, booked same day",Thu,0.9675014262794555
+"GP, booked same day",Fri,0.9835949741965978
+Calls made,Mon,1.4304550511081964
+Calls made,Tue,1.0929999106149086
+Calls made,Wed,1.0002096429369765
+Calls made,Thu,0.9604351578146955
+Calls made,Fri,0.9463552886334197
+Calls answered,Mon,1.267046965400582
+Calls answered,Tue,1.0656402756267955
+Calls answered,Wed,0.9944151800274458
+Calls answered,Thu,0.9668333268745875
+Calls answered,Fri,0.9731112174711714
+Online consultation requests,Mon,1.6053758696404823
+Online consultation requests,Tue,1.117730147533158
+Online consultation requests,Wed,1.0152945077751099
+Online consultation requests,Thu,0.9629206051144195
+Online consultation requests,Fri,0.9040547395773125

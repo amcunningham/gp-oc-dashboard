@@ -140,10 +140,29 @@
   <p class="muted">Medians within each fifth. IMD is the 2025 Index of Multiple Deprivation score weighted over each practice's registered patients (higher = more deprived). Online share = online consultation requests ÷ (requests + calls).</p>
 </div>
 
+<h2 id="h-appts">Appointments rise far less than demand on a Monday, and same-day booking carries the extra</h2>
+<p>In June 2026 England's practices delivered <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=All appointments" data-fmt="pct">—</span> more appointments on a Monday than on an average Tuesday–Friday, while calls made rose <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Calls made" data-fmt="pct">—</span>, calls answered <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Calls answered" data-fmt="pct">—</span> and online requests <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Online consultation requests" data-fmt="pct">—</span> in the same weeks. Appointments booked on the day rose <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Booked same day" data-fmt="pct">—</span> (GP same-day <span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=GP, booked same day" data-fmt="pct">—</span>), while appointments booked one to seven days ahead fell (<span data-draw="num" data-source="appts_monday" data-field="pct_above" data-where="measure=Booked 1–7 days before" data-fmt="pct">—</span>), because few are booked over the weekend. Monday is flexed mainly by same-day GP work.</p>
+<div class="card">
+  <b>Monday compared with the Tuesday–Friday average, June 2026</b>
+  <div class="legend"><span data-sw="0">Demand (calls and online requests)</span><span data-sw="2">Appointments</span></div>
+  <div class="chart" id="chart-appts" data-draw="apptbars" data-source="appts_monday" role="img" aria-label="Percentage by which Monday exceeds the Tuesday to Friday average, for calls, online requests and appointment types, June 2026"></div>
+  <p class="muted">Bars show the mean of four complete weeks (1–26 June 2026, no bank holidays); the hover shows the lowest and highest week. Appointments are counted on the day they took place.</p>
+</div>
+<div class="card tw">
+  <table id="tbl-appt-shares" data-source="appts_shares" data-row-key="dow">
+    <thead><tr><th data-field="dow">Day</th><th data-field="same_day_pct">Booked same day</th><th data-field="gp_pct">With a GP</th><th data-field="f2f_pct">Face-to-face</th><th data-field="dna_pct">Did not attend</th></tr></thead>
+    <tbody data-draw="apptshares"></tbody>
+  </table>
+  <p class="muted">Share of all appointments on each weekday, England, June 2026.</p>
+</div>
+<p>Across <span data-draw="num" data-source="appts_area" data-field="areas" data-where="areas=103" data-fmt="int">—</span> sub-ICB areas, the Monday drop in the share of calls answered goes with the size of the area's Monday call peak (correlation <span data-draw="num" data-source="appts_area" data-field="r_calls_gap" data-where="areas=103" data-fmt="r">—</span>) but not with how far its same-day appointments rise on a Monday (<span data-draw="num" data-source="appts_area" data-field="r_sameday_gap" data-where="areas=103" data-fmt="r">—</span>). Areas do not answer better on Mondays because they put on more same-day appointments; the call peak itself dominates. Part of that link is built in, because unanswered callers ring again.</p>
+<p class="muted">Source: NHS England, Appointments in General Practice, daily file by sub-ICB area (October 2026 edition, June 2026 dates), summed to England. Appointments data covers almost all practices; call data covers practices on cloud-based telephony. One month only, so treat these as indicative.</p>
+
 <h2 id="h-means">What this means</h2>
 <ul>
   <li>Monday is not just a busy day; it is a different kind of day. Demand by phone and online jumps by around half, but most of the extra lands in the first two hours, when answering is already at its weakest.</li>
   <li>The answered-call figures suggest practices handle about a quarter more phone work on a Monday. The gap between that and the rise in calls made is patients who do not get through first time.</li>
+  <li>Appointments rise by roughly a seventh on a Monday, against about two-fifths more calls and three-fifths more online requests. Practices do flex, almost entirely through same-day GP appointments, but nowhere near in proportion to demand.</li>
   <li>Because the first working day after any closure behaves the same way, the peak looks like accumulated need from days the practice was closed. Rotas, call-handler and clinician cover, and online access hours set for an average day will fall short on Mondays and after bank holidays.</li>
   <li>Online consultation does not flatten the week: its own Monday peak is steeper than the phone peak. Practices with more online use have a gentler phone peak, which may mean some Monday demand moves channel rather than disappears.</li>
 </ul>
@@ -152,7 +171,7 @@
   <summary>Method, data and limitations</summary>
   <p><b>Data.</b> NHS England, Cloud Based Telephony by day and time (practice × date × two-hour band; calls made, ended in phone menu, answered, ended in queue, callback requested), October 2024 to October 2026. NHS England, Submissions via Online Consultation Systems by day and time (practice × date × hour; clinical, admin, total), December 2025 to June 2026 and September 2026. Older online consultation files (April to June 2024, January 2025) give month totals by weekday. Registered list from NHS England (July 2026); IMD 2025 from Fingertips indicator 94240.</p>
   <p><b>Monday index.</b> For each week in which Monday to Friday were all ordinary working days (no bank holiday, not the day after one, not 20 December to 4 January), the national Monday total is divided by the mean of that week's Tuesday to Friday. Figures are the mean across weeks: 92 weeks for calls, 27 for online consultations. Practice-level indices pool each practice's ordinary weeks (at least 15 weeks and 30 calls a day for calls; 10 weeks and 5 requests a day for online consultations).</p>
-  <p><b>Limitations.</b> Calls made counts calls, not callers; redialling inflates the Monday figure, which is why answered calls are shown alongside. Only practices on cloud-based telephony report (about four in five). Some online consultation suppliers do not report, and many practices close online access out of hours, so weekend demand is undercounted. There is no daily appointment data at practice level, so this report shows demand and phone handling, not how many appointments were offered on a Monday. Practice comparisons are associations and are not adjusted for other differences between practices.</p>
+  <p><b>Limitations.</b> Calls made counts calls, not callers; redialling inflates the Monday figure, which is why answered calls are shown alongside. Only practices on cloud-based telephony report (about four in five). Some online consultation suppliers do not report, and many practices close online access out of hours, so weekend demand is undercounted. Daily appointment data are published by sub-ICB area, not by practice, and only June 2026 is analysed here; they count appointments delivered, not slots offered, so they cannot show when a day's appointments ran out. Practice comparisons are associations and are not adjusted for other differences between practices.</p>
   <p><b>Code.</b> Call data for October 2024 to September 2025 and July to October 2026 come from the project's data/wealden-ridge-telephony branch. Each source in this report carries the Python that produced it: monday_build.py, monday_analysis.py, monday_history.py and monday_export.py in the project's research/scripts folder.</p>
 </details>
 </div>
@@ -168,6 +187,7 @@
     m: v => (v / 1e6).toFixed(2) + " million",
     k: v => d3.format(",")(Math.round(v)),
     int: v => d3.format(",")(v),
+    r: v => (v < 0 ? "−" : "") + Math.abs(v).toFixed(2),
     idx: v => Math.round(v * 100),
   };
   window.MR = { F };
@@ -342,6 +362,36 @@
     const cats = rows.map(r => String(r.quintile)); const by = Object.fromEntries(rows.map(r => [String(r.quintile), r]));
     MR.bars(el, { cats, catLabel: q => lab(by[q]), yfmt: v => v + " pp", tipfmt: v => v.toFixed(1) + " pp", h: 220,
       series: [{ label: "Median change in % answered, Monday vs Tue–Fri", color: "var(--cds-chart-status-critical)", get: q => +by[q].ans_gap_pp }] });
+  });
+
+  dash.draw("apptbars", el => {
+    if (!MR.ok(el, "appts_monday")) return;
+    el.replaceChildren();
+    const order = ["Calls made", "Online consultation requests", "Calls answered", "All appointments", "GP", "Other practice staff", "Face-to-face", "Telephone", "Booked same day", "GP, booked same day", "Booked 1–7 days before", "Booked 8+ days before", "Did not attend"];
+    const rows = order.map(k => dash.data("appts_monday").data.find(r => r.measure === k)).filter(Boolean);
+    const W = el.clientWidth || 600, rowH = 26, m = { t: 6, r: 48, b: 24, l: Math.min(190, W * 0.42) }, h = m.t + m.b + rows.length * rowH;
+    const x = d3.scaleLinear().domain([Math.min(-15, d3.min(rows, r => +r.pct_above)), Math.max(70, d3.max(rows, r => +r.pct_above))]).nice().range([m.l, W - m.r]);
+    const y = d3.scaleBand().domain(rows.map(r => r.measure)).range([m.t, h - m.b]).padding(0.25);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${h}`).attr("height", h);
+    svg.append("g").attr("class", "grid").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor((W - m.l) / 70))).tickSize(-(h - m.t - m.b)).tickFormat(v => (v > 0 ? "+" : "") + v + "%"));
+    svg.append("line").attr("class", "ref").attr("x1", x(0)).attr("x2", x(0)).attr("y1", m.t).attr("y2", h - m.b);
+    svg.append("g").selectAll("text").data(rows).join("text").attr("x", m.l - 8).attr("y", r => y(r.measure) + y.bandwidth() / 2).attr("dy", "0.35em").attr("text-anchor", "end").text(r => r.measure);
+    const tip = MR.tip(el);
+    svg.append("g").selectAll("rect").data(rows).join("rect")
+      .attr("x", r => Math.min(x(0), x(+r.pct_above))).attr("width", r => Math.max(1, Math.abs(x(+r.pct_above) - x(0))))
+      .attr("y", r => y(r.measure)).attr("height", y.bandwidth()).attr("rx", 2)
+      .style("fill", r => r.group === "Contacts" ? MR.color(0) : MR.color(2))
+      .on("pointermove", (ev, r) => tip.show(ev, [r.measure, `Monday ${MR.F.pct(+r.pct_above)} vs Tue–Fri`, `Weeks ranged ${MR.F.pct((+r.lo - 1) * 100)} to ${MR.F.pct((+r.hi - 1) * 100)}`, `${d3.format(",.0f")(+r.mon_per_day)} on a Monday vs ${d3.format(",.0f")(+r.tf_per_day)}`]))
+      .on("pointerleave", () => tip.hide());
+    svg.append("g").selectAll("text").data(rows).join("text")
+      .attr("x", r => +r.pct_above >= 0 ? x(+r.pct_above) + 4 : x(+r.pct_above) - 4).attr("text-anchor", r => +r.pct_above >= 0 ? "start" : "end")
+      .attr("y", r => y(r.measure) + y.bandwidth() / 2).attr("dy", "0.35em").text(r => MR.F.pct(+r.pct_above));
+  });
+
+  dash.draw("apptshares", tb => {
+    const d = dash.data("appts_shares"); tb.replaceChildren(); if (d.status !== "ok") return;
+    d.data.forEach(r => { const tr = tb.insertRow(); tr.dataset.key = r.dow;
+      [DOWL[r.dow], r.same_day_pct, r.gp_pct, r.f2f_pct, r.dna_pct].forEach((v, i) => { tr.insertCell().textContent = i ? (+v).toFixed(1) + "%" : v; }); });
   });
 
   dash.draw("groups", tb => {
