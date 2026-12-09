@@ -1,5 +1,6 @@
 """Build a practice x date daily table of calls and OC submissions, for the Monday report.
-Sources (all in research/data): panel/cbt_daytime_*.parquet (Oct 2025-Jun 2026), cbt_daytime_sep26.zip,
+Sources (all in research/data): panel/cbt_daytime_*.parquet (Oct 2024-Oct 2026; Oct 2024-Sep 2025 and Jul-Oct 2026
+come from the data/wealden-ridge-telephony branch),
 panel/oc_daytime_*.parquet (Dec 2025-Jun 2026), oc_daytime_sep26.zip.
 Writes research/monday/daily.parquet and research/monday/band_*.parquet (time-of-day)."""
 import glob, io, zipfile, duckdb, pandas as pd
@@ -8,17 +9,7 @@ c = duckdb.connect()
 
 # ---- calls
 cbt = c.sql(f"""select gp_code, date, band, sum(inbound) inbound, sum(ivr_ended) ivr, sum(answered) answered,
-  sum(CBT004) abandoned, sum(CBT005) callback from '{D}/panel/cbt_daytime_*.parquet' group by all""").df()
-fr = []
-with zipfile.ZipFile(f"{D}/cbt_daytime_sep26.zip") as z:
-    for n in z.namelist():
-        if "Unmapped" in n: continue
-        x = pd.read_csv(z.open(n), usecols=["Date", "PRACTICE_CODE", "Indicator", "Time_Category", "Value"])
-        fr.append(x[x.Indicator.isin(["CBT001", "CBT002", "CBT003", "CBT004", "CBT005"])])
-s = pd.concat(fr).pivot_table(index=["PRACTICE_CODE", "Date", "Time_Category"], columns="Indicator", values="Value", aggfunc="sum").reset_index()
-s.columns = ["gp_code", "date", "band", "inbound", "ivr", "answered", "abandoned", "callback"]
-s["date"] = pd.to_datetime(s.date)
-cbt = pd.concat([cbt, s], ignore_index=True)
+  sum(CBT004) abandoned, sum(CBT005) callback from read_parquet('{D}/panel/cbt_daytime_*.parquet', union_by_name=true) group by all""").df()
 cbt.to_parquet(f"{OUT}/band_calls.parquet")
 
 # ---- OC

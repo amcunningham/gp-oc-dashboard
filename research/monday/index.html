@@ -37,18 +37,18 @@
 <div class="mr">
 <h1 id="title">How much busier are Mondays in English general practice?</h1>
 <p class="lede" id="lede">On an ordinary Monday, practices receive <b data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=inbound&amp;dow=Mon" data-fmt="pct">—</b> more phone calls and <b data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=oc_total&amp;dow=Mon" data-fmt="pct">—</b> more online consultation requests than on an average Tuesday-to-Friday. They answer only <b data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=answered&amp;dow=Mon" data-fmt="pct">—</b> more calls, so a smaller share of Monday callers get through.</p>
-<p class="muted">National data for England: every practice that reports to NHS England's cloud-based telephony collection (about 4,400–4,960 practices a month, October 2025 to June 2026 and September 2026) and online consultation collection (about 6,000 practices, December 2025 to June 2026 and September 2026). "Average Tuesday-to-Friday" means the mean of the Tuesday, Wednesday, Thursday and Friday of the same week. Weeks with a bank holiday, and the Christmas fortnight, are left out.</p>
+<p class="muted">National data for England: every practice that reports to NHS England's cloud-based telephony collection (from about 2,800 practices a month in October 2024 to 5,000 in October 2026) and online consultation collection (about 6,000 practices, December 2025 to June 2026 and September 2026). "Average Tuesday-to-Friday" means the mean of the Tuesday, Wednesday, Thursday and Friday of the same week. Weeks with a bank holiday, and the Christmas fortnight, are left out.</p>
 
 <div class="tiles" id="tiles">
   <div class="tile" id="tile-calls"><div class="lab">Phone calls made</div>
     <div class="big" data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=inbound&amp;dow=Mon" data-fmt="pct">—</div>
-    <div class="sub">About <span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=inbound&amp;dow=Mon" data-fmt="m">—</span> calls on a Monday</div></div>
+    <div class="sub">About <span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=inbound&amp;dow=Mon" data-fmt="m">—</span> calls on an average Monday (Oct 2025–Sep 2026)</div></div>
   <div class="tile" id="tile-ans"><div class="lab">Phone calls answered</div>
     <div class="big" data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=answered&amp;dow=Mon" data-fmt="pct">—</div>
-    <div class="sub">About <span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=answered&amp;dow=Mon" data-fmt="m">—</span> answered on a Monday</div></div>
+    <div class="sub">About <span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=answered&amp;dow=Mon" data-fmt="m">—</span> answered on an average Monday</div></div>
   <div class="tile" id="tile-oc"><div class="lab">Online consultation requests</div>
     <div class="big" data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=oc_total&amp;dow=Mon" data-fmt="pct">—</div>
-    <div class="sub">About <span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=oc_total&amp;dow=Mon" data-fmt="k">—</span> on a Monday</div></div>
+    <div class="sub"><span data-draw="num" data-source="daily_volume" data-field="per_day" data-where="measure=oc_total&amp;dow=Mon" data-fmt="k">—</span> on an average Monday (Oct 2025–Sep 2026)</div></div>
   <div class="tile" id="tile-all"><div class="lab">All contacts (calls + online)</div>
     <div class="big" data-draw="num" data-source="dow_index" data-field="pct_above" data-where="measure=calls_oc&amp;dow=Mon" data-fmt="pct">—</div>
     <div class="sub">Above the Tuesday–Friday average</div></div>
@@ -94,11 +94,11 @@
 </div>
 
 <h2 id="h-month">The Monday peak is the same in every month we can measure</h2>
-<p>Month by month, the Monday excess for calls stays within a narrow band and online consultations within another. It is a fixed feature of the week, not a winter effect. Older data, collected in a different format, show the same pattern for online consultations in 2024 (June 2024: <span data-draw="num" data-source="history" data-field="pct_above" data-where="month=2024-06" data-fmt="pct">—</span>).</p>
+<p>Over two years of call data, the Monday excess stays within a narrow band every month, and online consultations within another. It is a fixed feature of the week, not a winter effect. Older data, collected in a different format, show the same pattern for online consultations in 2024 (June 2024: <span data-draw="num" data-source="history" data-field="pct_above" data-where="month=2024-06" data-fmt="pct">—</span>).</p>
 <div class="card">
   <div class="legend"><span data-sw="0">Calls made</span><span data-sw="1">Calls answered</span><span data-sw="2">Online consultations</span><span data-sw="3">Calls + online</span></div>
   <div class="chart" id="chart-month" data-draw="month" data-source="monthly_index" role="img" aria-label="Monday excess by month for calls made, calls answered, online consultations and all contacts"></div>
-  <p class="muted">Months with no ordinary weeks of data are gaps: July and August 2026 call and online consultation files are not in this dataset.</p>
+  <p class="muted">Online consultation day-level data are available here only for December 2025 to June 2026 and September 2026, so those lines are shorter. Telephony coverage grew over the period, but each week is compared with itself, so the index is not affected by practices joining.</p>
 </div>
 <div class="card tw">
   <table id="tbl-history" data-source="history" data-row-key="month,source">
@@ -150,10 +150,10 @@
 
 <details id="method">
   <summary>Method, data and limitations</summary>
-  <p><b>Data.</b> NHS England, Cloud Based Telephony by day and time (practice × date × two-hour band; calls made, ended in phone menu, answered, ended in queue, callback requested), October 2025 to June 2026 and September 2026. NHS England, Submissions via Online Consultation Systems by day and time (practice × date × hour; clinical, admin, total), December 2025 to June 2026 and September 2026. Older online consultation files (April to June 2024, January 2025) and May 2025/2026 telephony summaries give month totals by weekday. Registered list from NHS England (July 2026); IMD 2025 from Fingertips indicator 94240.</p>
-  <p><b>Monday index.</b> For each week in which Monday to Friday were all ordinary working days (no bank holiday, not the day after one, not 20 December to 4 January), the national Monday total is divided by the mean of that week's Tuesday to Friday. Figures are the mean across weeks: 35 weeks for calls, 27 for online consultations. Practice-level indices pool each practice's ordinary weeks (at least 15 weeks and 30 calls a day for calls; 10 weeks and 5 requests a day for online consultations).</p>
+  <p><b>Data.</b> NHS England, Cloud Based Telephony by day and time (practice × date × two-hour band; calls made, ended in phone menu, answered, ended in queue, callback requested), October 2024 to October 2026. NHS England, Submissions via Online Consultation Systems by day and time (practice × date × hour; clinical, admin, total), December 2025 to June 2026 and September 2026. Older online consultation files (April to June 2024, January 2025) give month totals by weekday. Registered list from NHS England (July 2026); IMD 2025 from Fingertips indicator 94240.</p>
+  <p><b>Monday index.</b> For each week in which Monday to Friday were all ordinary working days (no bank holiday, not the day after one, not 20 December to 4 January), the national Monday total is divided by the mean of that week's Tuesday to Friday. Figures are the mean across weeks: 92 weeks for calls, 27 for online consultations. Practice-level indices pool each practice's ordinary weeks (at least 15 weeks and 30 calls a day for calls; 10 weeks and 5 requests a day for online consultations).</p>
   <p><b>Limitations.</b> Calls made counts calls, not callers; redialling inflates the Monday figure, which is why answered calls are shown alongside. Only practices on cloud-based telephony report (about four in five). Some online consultation suppliers do not report, and many practices close online access out of hours, so weekend demand is undercounted. There is no daily appointment data at practice level, so this report shows demand and phone handling, not how many appointments were offered on a Monday. Practice comparisons are associations and are not adjusted for other differences between practices.</p>
-  <p><b>Code.</b> Each source in this report carries the Python that produced it: monday_build.py, monday_analysis.py, monday_history.py and monday_export.py in the project's research/scripts folder.</p>
+  <p><b>Code.</b> Call data for October 2024 to September 2025 and July to October 2026 come from the project's data/wealden-ridge-telephony branch. Each source in this report carries the Python that produced it: monday_build.py, monday_analysis.py, monday_history.py and monday_export.py in the project's research/scripts folder.</p>
 </details>
 </div>
 
@@ -166,7 +166,7 @@
     pp: v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(1) + " pp",
     x: v => "×" + v.toFixed(2),
     m: v => (v / 1e6).toFixed(2) + " million",
-    k: v => Math.round(v / 1000) + ",000",
+    k: v => d3.format(",")(Math.round(v)),
     int: v => d3.format(",")(v),
     idx: v => Math.round(v * 100),
   };
@@ -305,7 +305,7 @@
 
   dash.draw("month", el => {
     if (!MR.ok(el, "monthly_index")) return;
-    const xs = ["2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09"];
+    const xs = d3.utcMonths(new Date(Date.UTC(2024, 9, 1)), new Date(Date.UTC(2026, 10, 1))).map(d3.utcFormat("%Y-%m"));
     const fm = d3.utcFormat("%b %y");
     MR.lines(el, { xs, xLabel: m => fm(new Date(m + "-01T00:00:00Z")), yfmt: v => "+" + v + "%", tipfmt: v => "+" + v.toFixed(1) + "%", yDomain: [0, 70],
       series: [["inbound", "Calls made"], ["answered", "Calls answered"], ["oc_total", "Online consultations"], ["calls_oc", "Calls + online"]]

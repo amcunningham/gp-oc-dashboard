@@ -3,5 +3,3 @@ month,source,mon_index,note
 2024-04,OC weekday file,1.430481331814029,month has bank holiday(s); post-holiday days inflate Tue-Fri
 2024-05,OC weekday file,1.4484202385968434,month has bank holiday(s); post-holiday days inflate Tue-Fri
 2025-01,OC weekday file,1.508073353665216,month has bank holiday(s); post-holiday days inflate Tue-Fri
-2025-05,Calls (May day/time file),1.2855046803351076,"answered-calls index 1.199; bank-holiday Mondays dropped, Tuesdays after them kept"
-2026-05,Calls (May day/time file),1.3239503868239728,"answered-calls index 1.214; bank-holiday Mondays dropped, Tuesdays after them kept"
