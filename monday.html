@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How much busier are Mondays?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column (~760px), charts full column width, summary strip after the lede */
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --ink:#14181f; --ink-2:#4a5260; --ink-3:#6d7583; --rule:#dfe3ea; --grid:#e9ecf1;
+  --accent:#1f5fae;
+  --s-d:#2a78d6; --s-a:#eb6834; --s-b:#1baf7a; --s-c:#eda100;
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12151a; --surface:#1a1e25; --ink:#eef0f3; --ink-2:#b9c0cb; --ink-3:#8e96a3; --rule:#2c323c; --grid:#262b34;
+  --accent:#7fb0ef; --s-d:#3987e5; --s-a:#d95926; --s-b:#199e70; --s-c:#c98500; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151a; --surface:#1a1e25; --ink:#eef0f3; --ink-2:#b9c0cb; --ink-3:#8e96a3; --rule:#2c323c; --grid:#262b34;
+  --accent:#7fb0ef; --s-d:#3987e5; --s-a:#d95926; --s-b:#199e70; --s-c:#c98500; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(28px,5vw,40px);line-height:1.15;margin:6px 0 10px;text-wrap:balance}
+h3.sub{font-family:var(--body);font-size:15px;font-weight:600;margin:10px 0 0}
+h2{font-family:var(--display);font-weight:600;font-size:22px;line-height:1.25;margin:0 0 6px;text-wrap:balance}
+p{margin:0 0 10px;max-width:68ch}
+.lede{font-size:17px;color:var(--ink-2)}
+.answer{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:18px 20px}
+.answer p:last-child{margin:0}
+.answer strong{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.stat{border-top:2px solid var(--ink);padding-top:8px}
+.stat .n{font-family:var(--mono);font-size:26px;font-weight:500;font-variant-numeric:tabular-nums}
+.stat .l{font-size:13px;color:var(--ink-2);line-height:1.4}
+section{display:flex;flex-direction:column;gap:8px}
+.note{font-size:13px;color:var(--ink-3)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.chart{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:12px 8px 6px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.chart .lab{fill:var(--ink-2);font-size:11.5px}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.12);min-width:160px;z-index:2}
+.tip b{font-weight:600}
+.tip .r{display:flex;justify-content:space-between;gap:12px;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--rule);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:520px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--rule);text-align:right;font-variant-numeric:tabular-nums}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);font-weight:600}
+td:first-child,th:first-child,.rules td:nth-child(5),.rules th:nth-child(5){text-align:left}
+tr:last-child td{border-bottom:0}
+tr.key td{font-weight:600}
+td.num{font-family:var(--mono)}
+ul{margin:0;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.hist td:last-child,.hist th:last-child{text-align:left;font-family:var(--body)}
+footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padding-top:14px}
+</style>
+<style>
+.site-nav{background:#1b2838;padding:0 max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.site-nav a{color:rgba(255,255,255,0.65);text-decoration:none;padding:10px 16px}
+.site-nav a:hover{color:#fff;background:rgba(255,255,255,0.08)}
+.site-nav a.current{color:#fff;background:rgba(255,255,255,0.12);font-weight:600}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<nav class="site-nav">
+<a href="index.html">Dashboard</a>
+<a href="rush_analysis.html">8am Rush</a>
+<a href="oc_hours.html">OC Hours</a>
+<a href="monday.html" class="current">Mondays</a>
+<a href="workforce_appts.html">Workforce &amp; Appointments</a>
+<a href="satisfaction.html">Satisfaction</a>
+<a href="outcomes.html">Outcomes</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="eyebrow">English general practice · Telephony, online consultation and appointments · October 2024 to October 2026</div>
+  <h1>How much busier are Mondays?</h1>
+  <p class="lede">Everyone in general practice knows Monday is the hardest day. This page measures by how much, using NHS England's day-level data on phone calls, online consultation requests and appointments, and asks whether practices keep up.</p>
+</header>
+
+<div class="answer">
+  <p><strong>About 40–60% busier, and practices do not keep pace.</strong> On an ordinary Monday, phone calls run +40% and online consultation requests +56% above an average Tuesday-to-Friday in the same week. Calls answered rise only +24%, so a smaller share of Monday callers get through: 50.8% against 58.9% on a Friday.</p>
+  <p>Appointments rise much less. In June 2026, appointments delivered on a Monday ran +14% above the Tuesday–Friday average, with all of the extra booked on the day and about two-thirds of it with a GP.</p>
+  <p>The peak is the same every month for two years, and the first working day after any bank holiday is busier still. It looks like demand that builds up while practices are closed, met by capacity set for an average day.</p>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="n">+40%</div><div class="l">phone calls made on a Monday vs the Tue–Fri average (about 1.87 million on an average Monday)</div></div>
+  <div class="stat"><div class="n">+24%</div><div class="l">phone calls answered (about 0.96 million)</div></div>
+  <div class="stat"><div class="n">+56%</div><div class="l">online consultation requests (590,275 on an average Monday)</div></div>
+  <div class="stat"><div class="n">+14%</div><div class="l">appointments delivered (June 2026)</div></div>
+</div>
+
+<section>
+  <h2>Every channel peaks on Monday and eases through the week</h2>
+  <p>Each bar is that day's national volume as a percentage of the same week's Tuesday-to-Friday average (100 = an average Tuesday–Friday day). Tuesday is the second-busiest day for calls (+8%) and Friday the quietest (−5%).</p>
+  <div class="legend" id="lg-week"></div>
+  <div class="chart" id="c-week"></div>
+  <p class="note">Calls: 92 ordinary weeks, October 2024 to October 2026. Online consultations: 27 ordinary weeks, December 2025 to June 2026 and September 2026. Weeks containing a bank holiday or the day after one, and 20 December to 4 January, are left out.</p>
+</section>
+
+<section>
+  <h2>The Monday surge is an early-morning surge, and that is when answering suffers most</h2>
+  <p>Between 8am and 10am a Monday brings ×1.64 the calls of a Tuesday–Friday morning, and only 42.0% of them are answered, against 54.2% on other days. By mid-afternoon the Monday excess has shrunk to ×1.27 and the answer rate has almost caught up.</p>
+  <h3 class="sub">Calls per day, by time of day</h3>
+  <div class="legend" id="lg-tod"></div>
+  <div class="chart" id="c-todc"></div>
+  <h3 class="sub">Share of calls answered, by time of day</h3>
+  <div class="chart" id="c-toda"></div>
+  <h3 class="sub">Online consultation requests per day, by hour</h3>
+  <div class="chart" id="c-todo"></div>
+  <p class="note">November 2025 to February 2026 only, when clocks were on GMT, because some telephony and online consultation suppliers record times in UTC during British Summer Time.</p>
+</section>
+
+<section>
+  <h2>More Monday callers wait, give up or ask for a callback</h2>
+  <p>Calls ended in the queue run +72% above the Tuesday–Friday average on a Monday, and callback requests +104%. Some of the extra Monday calls are the same people ringing again, so calls made overstate the number of patients trying to get through; calls answered is the closer measure of the work handled.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Share of inbound calls</th><th>Answered</th><th>Ended in phone menu</th><th>Ended in queue</th><th>Callback requested</th></tr></thead>
+    <tbody><tr class="key"><td>Monday</td><td class="num">50.8%</td><td class="num">26.8%</td><td class="num">12.5%</td><td class="num">9.4%</td></tr><tr><td>Tuesday</td><td class="num">56.2%</td><td class="num">25.8%</td><td class="num">10.6%</td><td class="num">7.0%</td></tr><tr><td>Wednesday</td><td class="num">56.9%</td><td class="num">26.0%</td><td class="num">10.2%</td><td class="num">6.4%</td></tr><tr><td>Thursday</td><td class="num">57.7%</td><td class="num">25.8%</td><td class="num">9.9%</td><td class="num">6.2%</td></tr><tr><td>Friday</td><td class="num">58.9%</td><td class="num">24.5%</td><td class="num">9.9%</td><td class="num">6.3%</td></tr></tbody>
+  </table></div>
+  <p class="note">Ordinary weeks, October 2024 to October 2026. NHS England's categories overlap: a call that requests a callback may also be counted elsewhere.</p>
+</section>
+
+<section>
+  <h2>Online requests build up over the weekend</h2>
+  <p>Requests sent after 6pm on the previous working day, overnight or at the weekend are waiting when the practice opens. On a Monday there are about twice as many (×2.10) as on a Tuesday–Friday morning, before the day's own requests arrive.</p>
+  <div class="chart" id="c-inbox"></div>
+  <p class="note">National requests submitted from 18:00 on the previous working day to 08:00, averaged over ordinary weeks. Many practices close online access out of hours, so this understates weekend demand.</p>
+</section>
+
+<section>
+  <h2>Appointments rise far less than demand, and same-day GP work carries the extra</h2>
+  <p>In the four complete weeks of June 2026, appointments delivered on a Monday in England ran +14% above the Tuesday–Friday average (1.68 million a day against 1.47 million). In the same weeks calls made rose +43%, calls answered +27% and online requests +61%. Appointments booked on the day rose +35%, and GP same-day appointments +39%; appointments booked one to seven days ahead fell (−9%), because few are booked over the weekend. 51% of Monday appointments are booked on the day.</p>
+  <div class="legend" id="lg-appts"></div>
+  <div class="chart" id="c-appts"></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Share of appointments</th><th>Booked same day</th><th>With a GP</th><th>Face-to-face</th><th>Did not attend</th></tr></thead>
+    <tbody><tr class="key"><td>Monday</td><td class="num">51.0%</td><td class="num">46.9%</td><td class="num">58.9%</td><td class="num">4.1%</td></tr><tr><td>Tuesday</td><td class="num">43.3%</td><td class="num">44.4%</td><td class="num">60.1%</td><td class="num">4.1%</td></tr><tr><td>Wednesday</td><td class="num">42.5%</td><td class="num">43.8%</td><td class="num">60.4%</td><td class="num">4.1%</td></tr><tr><td>Thursday</td><td class="num">42.5%</td><td class="num">44.3%</td><td class="num">60.4%</td><td class="num">4.2%</td></tr><tr><td>Friday</td><td class="num">44.3%</td><td class="num">46.6%</td><td class="num">60.6%</td><td class="num">4.1%</td></tr></tbody>
+  </table></div>
+  <p>Across 103 sub-ICB areas, the Monday drop in the share of calls answered goes with the size of the area's Monday call peak (correlation −0.77) but not with how far its same-day appointments rise on a Monday (0.09). Part of the first link is built in, because unanswered callers ring again.</p>
+  <p class="note">NHS England, Appointments in General Practice, daily file by sub-ICB area (October 2026 edition, June 2026 dates), summed to England; appointments counted on the day they took place. One month only, so treat as indicative. These are appointments delivered, not slots offered, so they cannot show when a day's appointments ran out.</p>
+</section>
+
+<section>
+  <h2>The Monday peak is the same every month</h2>
+  <p>Over two years of call data the Monday excess stays within a narrow band every month, and online consultations within another. It is a fixed feature of the week, not a winter effect. Older online consultation data show the same in 2024 (June 2024: +49%).</p>
+  <div class="legend" id="lg-month"></div>
+  <div class="chart" id="c-month"></div>
+  <p class="note">Monday excess averaged over the ordinary weeks starting in each month. Telephony coverage grew from about 2,800 practices in October 2024 to 5,000 in October 2026, but each week is compared with itself. Online consultation day-level data here cover December 2025 to June 2026 and September 2026.</p>
+  <div class="tbl hist"><table>
+    <thead><tr><th>Online consultations, older files</th><th>Monday above Tue–Fri</th><th>Note</th></tr></thead>
+    <tbody><tr><td>April 2024</td><td class="num">+43%</td><td class="num">month has bank holiday(s); post-holiday days inflate Tue-Fri</td></tr><tr><td>May 2024</td><td class="num">+45%</td><td class="num">month has bank holiday(s); post-holiday days inflate Tue-Fri</td></tr><tr><td>June 2024</td><td class="num">+49%</td><td class="num">clean (no bank holidays)</td></tr><tr><td>January 2025</td><td class="num">+51%</td><td class="num">month has bank holiday(s); post-holiday days inflate Tue-Fri</td></tr></tbody>
+  </table></div>
+  <p class="note">These files give month totals by weekday only, so bank-holiday weeks cannot be removed; not directly comparable with the weekly figures.</p>
+</section>
+
+<section>
+  <h2>After a bank holiday, the first working day is busier than an ordinary Monday</h2>
+  <p>The Tuesday after a bank-holiday Monday takes the Monday role and usually exceeds it, which fits the idea that the peak is demand built up while practices were closed rather than something about Mondays as such.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Day</th><th>Calls made</th><th>Calls answered</th><th>Online consultations</th></tr></thead>
+    <tbody><tr><td>Tuesday after August bank holiday (1 Sep 2026)</td><td class="num">×1.43</td><td class="num">×1.21</td><td class="num">×1.57</td></tr><tr><td>Tuesday after spring bank holiday (26 May 2026)</td><td class="num">×1.38</td><td class="num">×1.21</td><td class="num">×1.48</td></tr><tr><td>Tuesday after early May bank holiday (5 May 2026)</td><td class="num">×1.54</td><td class="num">×1.26</td><td class="num">×1.61</td></tr><tr><td>Tuesday after Easter Monday (7 Apr 2026)</td><td class="num">×1.52</td><td class="num">×1.24</td><td class="num">×1.62</td></tr><tr><td>Friday after New Year's Day (2 Jan 2026)</td><td class="num">×0.99</td><td class="num">×1.03</td><td class="num">×1.12</td></tr><tr><td>Monday after Christmas (29 Dec 2025)</td><td class="num">×1.53</td><td class="num">×1.30</td><td class="num">×1.59</td></tr><tr><td>Tuesday after August bank holiday (26 Aug 2025)</td><td class="num">×1.43</td><td class="num">×1.23</td><td class="num">—</td></tr><tr><td>Tuesday after spring bank holiday (27 May 2025)</td><td class="num">×1.44</td><td class="num">×1.24</td><td class="num">—</td></tr><tr><td>Tuesday after early May bank holiday (6 May 2025)</td><td class="num">×1.47</td><td class="num">×1.26</td><td class="num">—</td></tr><tr><td>Tuesday after Easter Monday (22 Apr 2025)</td><td class="num">×1.55</td><td class="num">×1.26</td><td class="num">—</td></tr><tr><td>Thursday after New Year's Day (2 Jan 2025)</td><td class="num">×1.05</td><td class="num">×1.06</td><td class="num">—</td></tr><tr><td>Friday after Boxing Day (27 Dec 2024)</td><td class="num">×0.92</td><td class="num">×0.98</td><td class="num">—</td></tr></tbody>
+  </table></div>
+  <p class="note">That day's volume against the mean of the other ordinary working days in the same week. An ordinary Monday on this scale is about ×1.40 for calls. Online consultation data start in December 2025.</p>
+</section>
+
+<section>
+  <h2>Almost every practice has a Monday peak</h2>
+  <p>Across 5,116 practices with enough call data, the median practice gets ×1.37 its Tuesday–Friday call volume on a Monday; most sit between ×1.28 and ×1.50 (10th to 90th centile). For online consultations the median is ×1.65. In 89% of practices a smaller share of calls is answered on Mondays (median change −4.6 percentage points).</p>
+  <div class="legend" id="lg-hist"></div>
+  <div class="chart" id="c-hist"></div>
+  <p class="note">Practices by ratio of Monday volume to their own Tuesday–Friday average; ratios below 0.9 or above 2.2 are counted in the end bars. Calls: practices with at least 15 ordinary weeks and 30 calls a day. Online consultations: at least 10 weeks and 5 requests a day.</p>
+</section>
+
+<section>
+  <h2>Larger practices answer a smaller share of calls on Mondays</h2>
+  <p>The size of the Monday call peak barely varies with list size or deprivation. What varies is how practices cope: the Monday drop in answering is −2.2 points in the smallest fifth of practices and −6.6 in the largest. Practices taking more contacts online have a smaller Monday call peak, with their online requests carrying the peak instead. These are associations, not adjusted for other differences between practices.</p>
+  <h3 class="sub">Median Monday change in share of calls answered, by list size (percentage points)</h3>
+  <div class="chart" id="c-gap"></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Fifth of practices</th><th>Range</th><th>Practices</th><th>Monday calls ÷ Tue–Fri</th><th>Answer-rate change (pp)</th><th>Monday online ÷ Tue–Fri</th><th>Online share</th></tr></thead>
+    <tbody><tr><td>List size 1</td><td class="num">up to 5,486</td><td class="num">1,019</td><td class="num">×1.38</td><td class="num">−2.2</td><td class="num">×1.63</td><td class="num">4%</td></tr><tr><td>List size 2</td><td class="num">5,487–7,789</td><td class="num">1,018</td><td class="num">×1.37</td><td class="num">−4.3</td><td class="num">×1.65</td><td class="num">7%</td></tr><tr><td>List size 3</td><td class="num">7,792–10,346</td><td class="num">1,018</td><td class="num">×1.37</td><td class="num">−4.8</td><td class="num">×1.65</td><td class="num">12%</td></tr><tr><td>List size 4</td><td class="num">10,350–14,131</td><td class="num">1,018</td><td class="num">×1.37</td><td class="num">−5.7</td><td class="num">×1.65</td><td class="num">21%</td></tr><tr><td>List size 5</td><td class="num">14,135–118,653</td><td class="num">1,018</td><td class="num">×1.36</td><td class="num">−6.6</td><td class="num">×1.63</td><td class="num">27%</td></tr><tr><td>Deprivation (IMD 2025) 1</td><td class="num">3.9–12.8</td><td class="num">1,023</td><td class="num">×1.36</td><td class="num">−4.8</td><td class="num">×1.66</td><td class="num">19%</td></tr><tr><td>Deprivation (IMD 2025) 2</td><td class="num">12.8–17.9</td><td class="num">1,022</td><td class="num">×1.37</td><td class="num">−4.8</td><td class="num">×1.65</td><td class="num">15%</td></tr><tr><td>Deprivation (IMD 2025) 3</td><td class="num">17.9–24.2</td><td class="num">1,022</td><td class="num">×1.37</td><td class="num">−4.6</td><td class="num">×1.64</td><td class="num">13%</td></tr><tr><td>Deprivation (IMD 2025) 4</td><td class="num">24.2–32.5</td><td class="num">1,022</td><td class="num">×1.36</td><td class="num">−4.6</td><td class="num">×1.64</td><td class="num">11%</td></tr><tr><td>Deprivation (IMD 2025) 5</td><td class="num">32.5–63.5</td><td class="num">1,022</td><td class="num">×1.37</td><td class="num">−4.4</td><td class="num">×1.62</td><td class="num">7%</td></tr><tr><td>Online share of contacts 1</td><td class="num">0–3%</td><td class="num">1,022</td><td class="num">×1.40</td><td class="num">−4.5</td><td class="num">×1.60</td><td class="num">1%</td></tr><tr><td>Online share of contacts 2</td><td class="num">3–7%</td><td class="num">1,021</td><td class="num">×1.39</td><td class="num">−5.4</td><td class="num">×1.65</td><td class="num">5%</td></tr><tr><td>Online share of contacts 3</td><td class="num">7–20%</td><td class="num">1,022</td><td class="num">×1.38</td><td class="num">−5.3</td><td class="num">×1.65</td><td class="num">12%</td></tr><tr><td>Online share of contacts 4</td><td class="num">20–33%</td><td class="num">1,021</td><td class="num">×1.35</td><td class="num">−4.5</td><td class="num">×1.65</td><td class="num">27%</td></tr><tr><td>Online share of contacts 5</td><td class="num">33–93%</td><td class="num">1,022</td><td class="num">×1.32</td><td class="num">−3.6</td><td class="num">×1.65</td><td class="num">39%</td></tr></tbody>
+  </table></div>
+  <p class="note">Medians within each fifth. Registered list July 2026; IMD 2025 score weighted over each practice's patients (5 = most deprived); online share = online requests ÷ (requests + calls).</p>
+</section>
+
+<section>
+  <h2>What this means</h2>
+  <ul>
+    <li><strong>Monday is a different kind of day.</strong> Demand by phone and online jumps by around half, and most of the extra lands in the first two hours, when answering is already at its weakest.</li>
+    <li><strong>Capacity flexes, but not in proportion.</strong> Practices answer about a quarter more calls and deliver about a seventh more appointments, all of the extra booked on the day and about two-thirds of it with a GP.</li>
+    <li><strong>The peak is built-up need.</strong> The first working day after any closure behaves the same way, so rotas, call-handler and clinician cover and online access hours set for an average day will fall short on Mondays and after bank holidays.</li>
+    <li><strong>Online consultation does not flatten the week.</strong> Its own Monday peak is steeper than the phone peak. Practices with more online use have a gentler phone peak, which may mean some Monday demand moves channel rather than disappears.</li>
+  </ul>
+  <h2>Limits</h2>
+  <ul>
+    <li><strong>Calls are not callers.</strong> Redialling inflates calls made, especially on Mondays; calls answered is shown alongside.</li>
+    <li><strong>Coverage.</strong> Only practices on cloud-based telephony report calls (about 2,800 practices in October 2024, 5,000 by October 2026). Some online consultation suppliers do not report, and many practices close online access out of hours.</li>
+    <li><strong>Appointments.</strong> Daily appointment data are published by sub-ICB area, not by practice, and only June 2026 is analysed here. They count appointments delivered, not slots offered.</li>
+  </ul>
+</section>
+
+<footer>Code and data: <a href="https://github.com/amcunningham/gp-oc-dashboard/tree/main/research/scripts">GitHub</a> (<code>monday_build.py</code>, <code>monday_analysis.py</code>, <code>monday_history.py</code>, <code>monday_appts.py</code>, <code>monday_export.py</code>, <code>monday_page.py</code>; outputs in <code>research/monday</code>). Sources: NHS England, Cloud Based Telephony Data in General Practice, By Day and Time (October 2024 to October 2026); Submissions via Online Consultation Systems in General Practice, By Day and Time (December 2025 to June 2026, September 2026; weekday files April–June 2024 and January 2025); Appointments in General Practice, daily file by sub-ICB (June 2026); registered list sizes July 2026; Fingertips IMD 2025. Analysis by Anne Marie Cunningham with Claude. Association does not imply causation.</footer>
+</div>
+
+<script>
+const CH={"week":{"inbound":[140.0,108.0,100.4,96.4,95.1],"answered":[124.0,105.8,99.6,96.9,97.7],"oc_total":[156.1,110.9,101.6,96.5,91.0]},"todc":{"b":["00:00-05:59","06:00-07:59","08:00-09:59","10:00-11:59","12:00-13:59","14:00-15:59","16:00-17:59","18:00-18:29","18:30-23:59"],"mon":[1343.0,106748.0,609913.0,397023.0,294160.0,304023.0,173439.0,10633.0,9893.0],"tf":[1148.0,65159.0,371309.0,288645.0,225650.0,239984.0,138513.0,8679.0,8671.0],"am":[12.8,8.5,42.0,57.7,55.1,60.0,63.2,54.0,6.8],"at":[9.4,9.1,54.2,64.7,58.6,62.6,64.4,53.1,7.2]},"todo":{"b":["00:00 - 05:59","06:00 - 06:59","07:00 - 07:59","08:00 - 08:59","09:00 - 09:59","10:00 - 10:59","11:00 - 11:59","12:00 - 12:59","13:00 - 13:59","14:00 - 14:59","15:00 - 15:59","16:00 - 16:59","17:00 - 17:59","18:00 - 18:29","18:30 - 23:59"],"mon":[1381.0,2374.0,18349.0,153689.0,85205.0,64431.0,52956.0,42847.0,35621.0,34109.0,29525.0,24662.0,16871.0,5183.0,7344.0],"tf":[1112.0,1369.0,10263.0,87274.0,51753.0,41819.0,35997.0,29637.0,25044.0,25145.0,21964.0,18328.0,12304.0,3722.0,5384.0]},"month":{"inbound":{"2024-10":40.9,"2024-11":41.3,"2024-12":38.3,"2025-01":41.1,"2025-02":40.6,"2025-03":42.8,"2025-04":38.4,"2025-05":38.3,"2025-06":35.2,"2025-07":39.7,"2025-08":38.3,"2025-09":35.4,"2025-10":40.7,"2025-11":39.7,"2025-12":42.0,"2026-01":43.7,"2026-02":40.8,"2026-03":41.8,"2026-04":39.6,"2026-05":40.8,"2026-06":43.8,"2026-07":38.5,"2026-08":39.8,"2026-09":37.4,"2026-10":39.3},"answered":{"2024-10":24.9,"2024-11":23.8,"2024-12":22.0,"2025-01":24.4,"2025-02":24.8,"2025-03":23.2,"2025-04":24.0,"2025-05":25.6,"2025-06":21.2,"2025-07":24.8,"2025-08":24.0,"2025-09":20.8,"2025-10":24.0,"2025-11":23.7,"2025-12":22.9,"2026-01":24.3,"2026-02":24.5,"2026-03":25.3,"2026-04":24.0,"2026-05":25.9,"2026-06":26.9,"2026-07":25.1,"2026-08":25.1,"2026-09":22.4,"2026-10":23.9},"oc_total":{"2025-12":55.8,"2026-01":54.9,"2026-02":54.3,"2026-03":55.5,"2026-04":53.5,"2026-05":59.0,"2026-06":60.5,"2026-09":56.1},"calls_oc":{"2025-12":44.6,"2026-01":46.2,"2026-02":43.8,"2026-03":44.8,"2026-04":42.6,"2026-05":44.7,"2026-06":47.0,"2026-09":42.8}},"inbox":[62284.0,35019.0,30526.0,27408.0,25754.0],"hist":{"Calls made":[[0.9,1],[0.95,0],[1.0,1],[1.05,2],[1.1,15],[1.15,36],[1.2,189],[1.25,613],[1.3,1235],[1.35,1265],[1.4,815],[1.45,444],[1.5,207],[1.55,110],[1.6,65],[1.65,36],[1.7,17],[1.75,14],[1.8,12],[1.85,5],[1.9,8],[1.95,10],[2.0,3],[2.05,4],[2.1,1],[2.15,8]],"Online consultations":[[0.9,15],[0.95,2],[1.0,5],[1.05,5],[1.1,10],[1.15,11],[1.2,26],[1.25,39],[1.3,86],[1.35,122],[1.4,181],[1.45,325],[1.5,430],[1.55,618],[1.6,725],[1.65,779],[1.7,675],[1.75,427],[1.8,244],[1.85,138],[1.9,85],[1.95,49],[2.0,28],[2.05,8],[2.1,7],[2.15,18]]},"gap":[["up to 5,486",-2.2],["5,487\u20137,789",-4.3],["7,792\u201310,346",-4.8],["10,350\u201314,131",-5.7],["14,135+",-6.6]],"appts":[["Online consultation requests","Contacts",60.5,55.6,67.4,629696,392757],["Calls made","Contacts",43.0,37.6,48.0,1920426,1343361],["Calls answered","Contacts",26.7,24.5,29.6,1003510,792357],["All appointments","Appointments",14.3,11.8,16.4,1684475,1474237],["GP","Appointments",20.0,17.5,22.6,790793,659316],["Other practice staff","Appointments",9.3,6.8,10.9,853040,780523],["Face-to-face","Appointments",11.4,8.7,13.6,991532,890154],["Telephone","Appointments",14.8,12.5,16.5,414090,360888],["Booked same day","Appointments",35.2,33.3,37.2,859396,635872],["GP, booked same day","Appointments",38.7,37.1,41.1,493915,356306],["Booked 1\u20137 days before","Appointments",-8.9,-25.5,-2.4,343350,377656],["Booked 8+ days before","Appointments",4.5,0.1,13.0,480639,459441],["Did not attend","Appointments",12.3,10.1,13.4,68695,61207]]};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const NS='http://www.w3.org/2000/svg';
+const DAYS=['Mon','Tue','Wed','Thu','Fri'];
+const fmt=n=>Math.round(n).toLocaleString('en-GB');
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x,y},a||{}),p);t.textContent=s;return t}
+function legend(id,items){const L=document.getElementById(id);L.innerHTML='';items.forEach(([n,c])=>L.insertAdjacentHTML('beforeend',`<span><i class="sw" style="background:var(${c})"></i>${n}</span>`))}
+function tip(box,html,x,y){let t=box.querySelector('.tip');if(!t){t=document.createElement('div');t.className='tip';box.appendChild(t)}t.innerHTML=html;t.hidden=false;const bw=box.clientWidth;const tw=t.offsetWidth;t.style.left=Math.min(Math.max(4,x+12),bw-tw-4)+'px';t.style.top=Math.max(4,y-10)+'px'}
+function hide(box){const t=box.querySelector('.tip');if(t)t.hidden=true}
+function svgIn(id,W,H,label){const box=document.getElementById(id);box.querySelectorAll('svg').forEach(s=>s.remove());const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':label},null);box.appendChild(svg);return [box,svg]}
+function hover(box,svg,W,rect,n,x0,iw,cb,hl){const hit=el('rect',Object.assign({fill:'transparent'},rect),svg);
+  const mv=e=>{const r=svg.getBoundingClientRect();const px=(e.clientX-r.left)*W/r.width;const i=Math.max(0,Math.min(n-1,Math.floor((px-x0)/iw*n)));const b=box.getBoundingClientRect();if(hl)hl(i);tip(box,cb(i),e.clientX-b.left,e.clientY-b.top)};
+  hit.addEventListener('pointermove',mv);hit.addEventListener('pointerdown',mv);hit.addEventListener('pointerleave',()=>{hide(box);if(hl)hl(-1)})}
+function yaxis(svg,ml,W,mr,y,ticks,f){ticks.forEach(q=>{el('line',{x1:ml,x2:W-mr,y1:y(q),y2:y(q),stroke:css('--grid'),'stroke-width':1},svg);txt(svg,ml-6,y(q)+4,f?f(q):q,{'text-anchor':'end'})})}
+
+// grouped vertical bars: cats, series [{n,c,v:[]}], yTop, ticks
+function groupBars(id,label,cats,series,lo,top,ticks,unit,base,heads){
+  const W=720,H=280,ml=48,mr=12,mt=10,mb=30,iw=W-ml-mr,ih=H-mt-mb;const [box,svg]=svgIn(id,W,H,label);
+  const y=q=>mt+ih*(1-(q-lo)/(top-lo));yaxis(svg,ml,W,mr,y,ticks,unit);
+  const gw=iw/cats.length,bw=Math.min(28,gw*0.8/series.length);
+  cats.forEach((c,i)=>{const cx=ml+gw*(i+.5);txt(svg,cx,H-mb+18,c,{'text-anchor':'middle'});
+    series.forEach((s,j)=>{const v=s.v[i];if(v==null)return;const x=cx+(j-series.length/2)*(bw+2)+1;const b0=base!=null?base:lo;
+      el('rect',{x,y:Math.min(y(v),y(b0)),width:bw,height:Math.abs(y(v)-y(b0)),rx:2,fill:css(s.c)},svg)})});
+  if(base!=null)el('line',{x1:ml,x2:W-mr,y1:y(base),y2:y(base),stroke:css('--ink-3'),'stroke-width':1},svg);
+  hover(box,svg,W,{x:ml,y:mt,width:iw,height:ih},cats.length,ml,iw,i=>`<b>${heads?heads[i]:cats[i]}</b>`+series.map(s=>`<div class="r"><span><i class="sw" style="background:var(${s.c})"></i> ${s.n}</span><span>${s.f?s.f(s.v[i],i):s.v[i]}</span></div>`).join(''));
+}
+// lines over categorical x
+function lines(id,label,cats,ticksX,series,lo,top,ticks,unit,tipF){
+  const W=720,H=280,ml=56,mr=12,mt=10,mb=34,iw=W-ml-mr,ih=H-mt-mb;const [box,svg]=svgIn(id,W,H,label);
+  const x=i=>ml+iw*(i+.5)/cats.length,y=q=>mt+ih*(1-(q-lo)/(top-lo));yaxis(svg,ml,W,mr,y,ticks,unit);
+  cats.forEach((c,i)=>{if(ticksX(i))txt(svg,x(i),H-mb+16,ticksX(i),{'text-anchor':'middle'})});
+  const hl=el('line',{y1:mt,y2:mt+ih,stroke:css('--ink-3'),'stroke-width':1,'stroke-dasharray':'3 3',opacity:0},svg);
+  series.forEach(s=>{let seg=[];const flush=()=>{if(seg.length>1)el('polyline',{points:seg.join(' '),fill:'none',stroke:css(s.c),'stroke-width':s.w||2,'stroke-linejoin':'round','stroke-dasharray':s.dash||''},svg);seg=[]};
+    s.v.forEach((v,i)=>{if(v==null){flush();return}seg.push(`${x(i)},${y(v)}`);el('circle',{cx:x(i),cy:y(v),r:2.5,fill:css(s.c)},svg)});flush()});
+  hover(box,svg,W,{x:ml,y:mt,width:iw,height:ih},cats.length,ml,iw,tipF,i=>{if(i<0){hl.setAttribute('opacity',0);return}hl.setAttribute('x1',x(i));hl.setAttribute('x2',x(i));hl.setAttribute('opacity',1)});
+}
+// horizontal bars with interval whiskers
+function hbars(id,label,rows){
+  const W=720,rh=26,ml=230,mr=60,mt=8,mb=26,H=mt+mb+rh*rows.length,iw=W-ml-mr;const [box,svg]=svgIn(id,W,H,label);
+  const lo=-30,top=70,x=v=>ml+iw*(v-lo)/(top-lo);
+  [-20,0,20,40,60].forEach(q=>{el('line',{x1:x(q),x2:x(q),y1:mt,y2:H-mb,stroke:css(q===0?'--ink-3':'--grid'),'stroke-width':1},svg);txt(svg,x(q),H-mb+16,(q>0?'+':q<0?'−':'')+Math.abs(q)+'%',{'text-anchor':'middle'})});
+  rows.forEach((r,i)=>{const yy=mt+rh*i,c=r[1]==='Contacts'?'--s-a':'--s-d';txt(svg,ml-8,yy+rh/2+4,r[0],{'text-anchor':'end',class:'lab'});
+    el('rect',{x:Math.min(x(0),x(r[2])),y:yy+5,width:Math.abs(x(r[2])-x(0)),height:rh-10,rx:2,fill:css(c)},svg);
+    el('line',{x1:x(r[3]),x2:x(r[4]),y1:yy+rh/2,y2:yy+rh/2,stroke:css('--ink'),'stroke-width':1.2},svg);
+    txt(svg,Math.max(x(r[2]),x(r[4]),x(0))+6,yy+rh/2+4,(r[2]>=0?'+':'−')+Math.abs(r[2]).toFixed(0)+'%',{class:'lab'})});
+  const hit=el('rect',{x:0,y:mt,width:W,height:rh*rows.length,fill:'transparent'},svg);
+  const mv=e=>{const r=svg.getBoundingClientRect();const py=(e.clientY-r.top)*H/r.height;const i=Math.max(0,Math.min(rows.length-1,Math.floor((py-mt)/rh)));const q=rows[i];const b=box.getBoundingClientRect();
+    tip(box,`<b>${q[0]}</b><div class="r"><span>Monday, per day</span><span>${fmt(q[5])}</span></div><div class="r"><span>Tue–Fri, per day</span><span>${fmt(q[6])}</span></div><div class="r"><span>Monday above</span><span>${q[2]>=0?'+':'−'}${Math.abs(q[2]).toFixed(1)}%</span></div><div class="r"><span>Range over 4 weeks</span><span>${q[3].toFixed(0)} to ${q[4].toFixed(0)}%</span></div>`,e.clientX-b.left,e.clientY-b.top)};
+  hit.addEventListener('pointermove',mv);hit.addEventListener('pointerdown',mv);hit.addEventListener('pointerleave',()=>hide(box));
+}
+const pc=v=>v==null?'—':(v>=0?'+':'−')+Math.abs(v).toFixed(1)+'%';
+function draw(){
+  const W=CH.week;
+  legend('lg-week',[['Calls made','--s-a'],['Calls answered','--s-c'],['Online consultation requests','--s-d']]);
+  groupBars('c-week','National volume by weekday as a percentage of the Tuesday to Friday average, for calls made, calls answered and online consultation requests',
+    ['Monday','Tuesday','Wednesday','Thursday','Friday'],[{n:'Calls made',c:'--s-a',v:W.inbound},{n:'Calls answered',c:'--s-c',v:W.answered},{n:'Online requests',c:'--s-d',v:W.oc_total}],
+    80,160,[80,100,120,140,160],null,100);
+  const T=CH.todc,sh=b=>b.slice(0,5).replace(/^0/,'');
+  legend('lg-tod',[['Monday','--s-a'],['Tuesday–Friday average','--s-d']]);
+  lines('c-todc','Calls made per day by two-hour band, Monday against Tuesday to Friday average',T.b,i=>sh(T.b[i]),
+    [{c:'--s-a',v:T.mon,w:2.5},{c:'--s-d',v:T.tf}],0,700000,[0,200000,400000,600000],q=>q?(q/1000)+'k':0,
+    i=>`<b>${T.b[i]}</b><div class="r"><span>Monday</span><span>${fmt(T.mon[i])}</span></div><div class="r"><span>Tue–Fri</span><span>${fmt(T.tf[i])}</span></div><div class="r"><span>Ratio</span><span>×${(T.mon[i]/T.tf[i]).toFixed(2)}</span></div>`);
+  lines('c-toda','Share of calls answered by two-hour band, Monday against Tuesday to Friday average',T.b,i=>sh(T.b[i]),
+    [{c:'--s-a',v:T.am,w:2.5},{c:'--s-d',v:T.at}],0,80,[0,20,40,60,80],q=>q+'%',
+    i=>`<b>${T.b[i]}</b><div class="r"><span>Monday</span><span>${T.am[i].toFixed(1)}%</span></div><div class="r"><span>Tue–Fri</span><span>${T.at[i].toFixed(1)}%</span></div>`);
+  const O=CH.todo;
+  lines('c-todo','Online consultation requests per day by hour, Monday against Tuesday to Friday average',O.b,i=>i%2?'':O.b[i].slice(0,5).replace(/^0/,''),
+    [{c:'--s-a',v:O.mon,w:2.5},{c:'--s-d',v:O.tf}],0,160000,[0,40000,80000,120000,160000],q=>q?(q/1000)+'k':0,
+    i=>`<b>${O.b[i]}</b><div class="r"><span>Monday</span><span>${fmt(O.mon[i])}</span></div><div class="r"><span>Tue–Fri</span><span>${fmt(O.tf[i])}</span></div>`);
+  groupBars('c-inbox','Online consultation requests waiting at 8am, by weekday',['Monday','Tuesday','Wednesday','Thursday','Friday'],
+    [{n:'Requests waiting at 8am',c:'--s-d',v:CH.inbox,f:fmt}],0,70000,[0,20000,40000,60000],q=>q?(q/1000)+'k':0);
+  const M=CH.month,ms=Object.keys(M.inbound).sort(),mn=m=>new Date(m+'-01').toLocaleDateString('en-GB',{month:'short',year:'2-digit'});
+  legend('lg-month',[['Calls made','--s-a'],['Calls answered','--s-c'],['Online requests','--s-d'],['Calls + online','--s-b']]);
+  const sm=[['Calls made','inbound','--s-a'],['Calls answered','answered','--s-c'],['Online requests','oc_total','--s-d'],['Calls + online','calls_oc','--s-b']];
+  lines('c-month','Monday excess over Tuesday to Friday by month, October 2024 to October 2026',ms,i=>i%3?'':mn(ms[i]),
+    sm.map(([n,k,c])=>({c,v:ms.map(m=>M[k][m]??null),w:k==='inbound'?2.5:2})),0,70,[0,10,20,30,40,50,60,70],q=>'+'+q+'%',
+    i=>`<b>${new Date(ms[i]+'-01').toLocaleDateString('en-GB',{month:'long',year:'numeric'})}</b>`+sm.map(([n,k,c])=>`<div class="r"><span><i class="sw" style="background:var(${c})"></i> ${n}</span><span>${pc(M[k][ms[i]])}</span></div>`).join(''));
+  const Hc=CH.hist['Calls made'],Ho=CH.hist['Online consultations'],bins=Hc.map(r=>r[0]);
+  legend('lg-hist',[['Calls made','--s-a'],['Online consultation requests','--s-d']]);
+  groupBars('c-hist','Number of practices by ratio of Monday volume to their Tuesday to Friday average',bins.map((b,i)=>i%2?'':'×'+b.toFixed(1)),
+    [{n:'Calls made',c:'--s-a',v:Hc.map(r=>r[1]),f:v=>fmt(v)+' practices'},{n:'Online requests',c:'--s-d',v:bins.map(b=>(Ho.find(r=>r[0]===b)||[0,0])[1]),f:v=>fmt(v)+' practices'}],
+    0,1400,[0,400,800,1200],q=>fmt(q),null,bins.map((b,i)=>i===0?'Below ×0.95':i===bins.length-1?'×'+b.toFixed(2)+' or more':'×'+b.toFixed(2)+' to ×'+(b+0.05).toFixed(2)));
+  const G=CH.gap;
+  groupBars('c-gap','Median Monday change in the share of calls answered, by list size fifth',G.map(g=>g[0]),
+    [{n:'Change in share answered',c:'--s-a',v:G.map(g=>g[1]),f:v=>v.toFixed(1).replace('-','−')+' pp'}],-8,0,[-8,-6,-4,-2,0],q=>String(q).replace('-','−'),0);
+  legend('lg-appts',[['Contacts (calls and online requests)','--s-a'],['Appointments delivered','--s-d']]);
+  hbars('c-appts','Monday above the Tuesday to Friday average, June 2026, for contacts and appointment types',CH.appts);
+}
+draw();
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(draw,150)});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+</script>
+
+</body>
+</html>
