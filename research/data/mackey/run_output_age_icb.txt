@@ -1,0 +1,20 @@
+ECDS providers: 2025 122, 2026 122, both 122
+Under-25 share, same providers: Sept 2025 28.8%, Sept 2026 30.0%
+Unmapped providers: []
+ICBs: 42
+       u25_share_change  u25_growth  gp_all_growth  gp_sameday_growth  displacement
+count             42.00       42.00          42.00              42.00         42.00
+mean               1.34       11.40           6.46               8.78         -2.32
+std                1.29        7.97           2.40               5.06          3.04
+min               -0.93       -0.98           2.21              -1.74        -13.14
+25%                0.73        7.06           5.03               5.22         -4.34
+50%                1.10        9.43           6.16               7.88         -1.70
+75%                1.74       14.49           7.64              11.13         -0.63
+max                7.21       43.99          13.37              26.50          3.95
+         outcome           measure  n     r  slope  ci_low  ci_high     p
+u25_share_change      displacement 42 -0.11 -0.047  -0.115    0.021 0.179
+u25_share_change gp_sameday_growth 42  0.08  0.024  -0.018    0.066 0.266
+u25_share_change     gp_all_growth 42  0.04  0.032  -0.079    0.142 0.575
+      u25_growth      displacement 42 -0.18 -0.374  -0.854    0.106 0.127
+      u25_growth gp_sameday_growth 42  0.12  0.154  -0.159    0.466 0.335
+      u25_growth     gp_all_growth 42  0.02  0.086  -0.675    0.848 0.825

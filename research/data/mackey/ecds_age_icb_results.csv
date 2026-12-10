@@ -1,0 +1,7 @@
+outcome,measure,n,r,slope,ci_low,ci_high,p
+u25_share_change,displacement,42,-0.11,-0.047,-0.115,0.021,0.179
+u25_share_change,gp_sameday_growth,42,0.08,0.024,-0.018,0.066,0.266
+u25_share_change,gp_all_growth,42,0.04,0.032,-0.079,0.142,0.575
+u25_growth,displacement,42,-0.18,-0.374,-0.854,0.106,0.127
+u25_growth,gp_sameday_growth,42,0.12,0.154,-0.159,0.466,0.335
+u25_growth,gp_all_growth,42,0.02,0.086,-0.675,0.848,0.825
