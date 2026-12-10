@@ -1918,6 +1918,11 @@ GP appointments are about 33 per Type 1 attendance. A 24% Tuesday-after-BH rise 
   +33.8% (Table 3), so part of the fall may be a shift between referral codes.
 - Gaughan et al. 2022, BMJ Open, doi 10.1136/bmjopen-2021-055976. GPs in EDs, 40 EDs, 2018-19: no effect on volume
   of attendances or 4-hour waits.
-- Ismail et al. 2013 BJGP (abstract only so far): negligible effect on A&E attendance for all primary care interventions.
-- Not yet read in full (hosts blocked): Dolton & Pathania 2016 (J Health Econ), Cecil et al. 2016 (Pediatrics),
-  Jamieson et al. 2025 deposit, Ismail 2013 full text.
+- Ismail et al. 2013 BJGP, doi 10.3399/bjgp13X675395 (full text read). 34 studies, mostly before-after or
+  cross-sectional (SIGN 3). Negligible effect on A&E attendance for all interventions; GP co-operative evidence
+  conflicting; 25-55% of attenders "could have been treated" in walk-in/MIU settings but no evidence that redirection
+  happens. Authors suggest more urgent care access points may uncover demand that was not previously presented.
+- Dolton & Pathania 2016 (J Health Econ 49:193-208): only the 2-page CentrePiece summary read (CEP cp482). 4 central
+  London practices open at weekends vs 30 controls: A&E attendances -9.9%, weekends about -18%, non-urgent -19.9%,
+  urgent unchanged; admissions after A&E in older patients -8%.
+- Not yet read in full: Dolton & Pathania journal paper, Cecil et al. 2016 (Pediatrics).
