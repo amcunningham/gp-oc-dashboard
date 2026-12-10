@@ -1933,3 +1933,14 @@ GP appointments are about 33 per Type 1 attendance. A 24% Tuesday-after-BH rise 
   et al. 2020 (2015/16 practice data): avoidable ED weakly associated with clinical quality and phone access, not
   with same-day appointments. Conclusion: extended hours overall not associated with avoidable attendance; small
   reduction when extended hours were running at the time.
+- IPPR press release, 13 Jul 2023 (no full report): GPPS. Of patients who tried and did not get an appointment,
+  7.6% (2021) and 12.2% (2023) said they went to A&E, "equivalent of" 282,000 and 696,000 people. 16% of those who
+  tried did not get an appointment in 2023 (10% in 2021).
+- TBI, Large, Ward, Refsum, Atkinson, "Preparing the NHS for the AI Era: Why Smarter Triage and Navigation Mean Better
+  Health Care", March 2025. A&E claims and their sources: "Almost 40 per cent of people attending A&E could have been
+  seen in primary care" (ref 9: HSJ article quoting an A&E chief); "Eighty per cent of patients who failed to get a
+  GP referral end up going through alternative routes such as A&E" (ref 10: Healthwatch news item, 2023); "1.9 per
+  cent of GP-registered patients aged 16 or over reported visiting A&E due to a lack of a GP appointment" (ref 94:
+  GPPS 2023). £340m is a staff-time productivity estimate for receptionists and 111 call handlers, not an A&E saving.
+  The 1.9% matches IPPR (12.2% of the 16% who failed). Over a year that is about 2,000 people a day, if all went to a
+  Type 1 department, about 4% of Type 1 attendances; no breakdown by department type.
