@@ -1964,3 +1964,18 @@ ICB demand measures from cloud telephony added (Jan-May 2025, practices reportin
 registered patients): inbound calls per 1,000 a month (ICB mean 620, range 454-851) r +0.08, adjusted -0.04
 (-0.53 to +0.46) p 0.88; abandoned in queue per 1,000 (mean 54) r +0.15, adjusted +0.15 (-0.16 to +0.47) p 0.34;
 abandoned % of inbound (mean 8.8%, range 7.0-11.4) r +0.11, adjusted +0.15 (-0.14 to +0.45) p 0.31.
+
+## Practice-level capacity vs A&E-after-failing: re-run (10 Dec 2026)
+
+Script: `scripts/practice_capacity_ae_fail.py`. Output: `data/ed_icb/practice_capacity_ae_fail.csv`, `run_output_practice_capacity.txt`.
+WLS weighted by list size, HC1, all variables z-scored; `y ~ same_day_share + appts_per_head + imd + pct65plus + rural + nonwhite_pct`.
+
+| Outcome | n | same-day share | capacity (appts/head) |
+|---|---|---|---|
+| ae_pop (went to A&E after failing, % of all respondents; mean 0.79%) | 4,669 | -0.031 (p 0.09) | -0.027 (-0.069 to +0.016, p 0.22) |
+| ae_after_fail (% of those failing; mean 6.41%) | 4,902 | -0.048 (p 0.008) | +0.011 (p 0.59) |
+| contact_fail | 5,719 | +0.044 (p 0.009) | -0.075 (-0.116 to -0.034, p < 0.001) |
+| pt_same_day | 5,980 | -0.123 (p < 0.001) | +0.106 (+0.068 to +0.144, p < 0.001) |
+
+Sensitivity of capacity -> ae_pop: all controls weighted -0.027 (p 0.22), unweighted -0.053 (p 0.001); IMD only -0.108 / -0.111 (p < 0.001).
+**The 7 Jul figure (-0.070, p < 0.001) was not reproduced: the association depends on weighting and controls (mostly confounded by deprivation).** Capacity is robustly associated with fewer failed contacts and more same-day appointments. Reported in the doc's ICB section with these caveats.
