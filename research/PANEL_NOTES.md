@@ -1760,3 +1760,15 @@ Method (`scripts/ed_bank_holidays.py`): expected = week base x normal day-of-wee
 Share of calls abandoned: 10-12% on those Tuesdays vs 8.8% on a normal Tuesday (10.5% on a normal Monday).
 In Tue-Fri terms the post-BH Tuesday's call volume (1.37-1.51) exceeds a normal Monday (1.38), yet A&E
 stays at a normal Tuesday level. Christmas week: calls fell more than A&E (24 Dec calls 0.48, A&E 0.78).
+
+### Adding online consultations (OC, daily) - Christmas 2025 and the 2026 spring bank holidays
+
+`scripts/ed_bank_holidays_oc.py` -> `data/ed_icb/gp_oc_bank_holidays_2526.csv`. Daily OC in the repo covers
+Apr-Jun 2024, Jan 2025, Dec 2025-Jun 2026 and Sep 2026, so not the 2025 spring/summer bank holidays.
+Fixed panel of 5,886 practices with submissions every month Dec 2025-Jun 2026. Normal OC Monday = 1.56 x Tue-Fri.
+- Bank holidays: OC 1-4% of normal (practices switch OC off), calls 7% (21% on Good Friday).
+- Day after a 2026 Monday BH (7 Apr, 5 May, 26 May): OC 1.29-1.41, calls 1.24-1.37, abandoned 1.42-1.73,
+  same-day appts 1.23-1.26. Same catch-up pattern as 2025. ED for these days not yet available (needs 2026
+  UKHSA bulletins weeks 14, 15, 19, 22).
+- Christmas: OC fell further than ED in the run-up (24 Dec OC 0.38, ED 0.78). Fri 2 Jan OC 1.24, Sat 3/Sun 4 Jan
+  OC 1.43/1.37 of a normal weekend day (small base), ED 1.07/1.04/0.97.
