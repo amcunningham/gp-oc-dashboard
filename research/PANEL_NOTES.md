@@ -1944,3 +1944,12 @@ GP appointments are about 33 per Type 1 attendance. A 24% Tuesday-after-BH rise 
   GPPS 2023). £340m is a staff-time productivity estimate for receptionists and 111 call handlers, not an A&E saving.
   The 1.9% matches IPPR (12.2% of the 16% who failed). Over a year that is about 2,000 people a day, if all went to a
   Type 1 department, about 4% of Type 1 attendances; no breakdown by department type.
+- Cowling et al. 2014 BJGP, doi 10.3399/bjgp14X680533 (full text, PMC4073729). GPPS 2012/13: 1.6% of respondents went
+  to A&E or a walk-in centre after failing to get a convenient appointment on their last attempt. Ratio 0.0167 A&E
+  per GP consultation x 345.6m consultations (extrapolated) = 5.77m, 26.5% of 21.7m unplanned attendances of all
+  types (sensitivity 17.5-37.2%). Assumes the last attempt is representative and A&E propensity independent of how
+  often people try. Authors: exploratory; "does not necessarily follow that ensuring timely access will reduce the
+  occurrence of A&E attendances"; better access could induce demand.
+- Cowling et al. 2018 BMJ Qual Saf (abstract): 8,124 practices 2011/12-2013/14; 1 SD (9 points) better appointment
+  experience -> 1.8% fewer A&E visits (301,174 a year); "may only have modest effects".
+- Doc updated with these, the 40% origin (Keogh 2013 "discharged requiring no treatment") and TBI/IPPR.
