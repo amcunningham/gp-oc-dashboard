@@ -1990,3 +1990,10 @@ Emergency admissions flat (-1.6 to +0.5%). GP growth similar in Apr/Aug/Sep but 
 ECDS 2025-26: 5.6% of attendances "referred by member of primary health care team" -> GP referrals growing 6%
 would add ~0.3 pp of A&E growth; to explain 6% alone they would have to roughly double. Caveat: patients told by
 their GP to go to A&E may be recorded as self-referred.
+Primary sources for the claim (from AMC's essay "GP access, neighbourhood care and hospital demand", Nov 2026):
+PAC 2 Nov 2026 Q35-37 https://committees.parliament.uk/oralevidence/18224/html/ ("We think that it is related to better
+access to primary care" ... "we cannot say for definite what it is"; Q37: no evidence of disproportionate growth in hospital
+care relative to volume growth in primary care and 111); PAC 16 Nov 2026 Q92 https://committees.parliament.uk/oralevidence/18308/html/
+("largely driven by better primary care access"). Essay's referral arithmetic (5.1% GP-referred, appts 33.1m -> 35.1m,
+~7,100 of 134,521 extra attendances, ~5%) agrees with ours (5.6% share, ~0.3 pp of 6%). Essay adds Jan 2026: Type 1 +5.6%,
+Type 1 admissions -1.2%; GPAD Jan 2026 +4.1% per working day.
