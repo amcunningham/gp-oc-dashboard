@@ -86,9 +86,20 @@ def load_gp():
     x = x.merge(comp[["gp_code", "partner_fte", "qual_fte"]], on="gp_code", how="left")
     x["partners_per10k"] = x.partner_fte / x.list_size * 10000
     x["partner_share"] = np.where(x.qual_fte > 0, x.partner_fte / x.qual_fte * 100, np.nan)
+    # Cloud telephony, Jan-May 2025 (same months as A&E): practices reporting in all five months only
+    cbt = pd.concat(pd.read_parquet(f"data/panel/cbt_daytime_2025-0{m}.parquet",
+                                    columns=["gp_code", "month", "inbound", "CBT004"]) for m in range(1, 6))
+    cbt = cbt.groupby(["gp_code", "month"])[["inbound", "CBT004"]].sum().reset_index()
+    full = cbt.groupby("gp_code").month.nunique().pipe(lambda s: s[s == 5].index)
+    cbt = cbt[cbt.gp_code.isin(full)].groupby("gp_code")[["inbound", "CBT004"]].sum() / 5
+    x = x.merge(cbt, left_on="gp_code", right_index=True, how="left")
+    x["calls_per1k"] = x.inbound / x.list_size * 1000
+    x["abandoned_per1k"] = x.CBT004 / x.list_size * 1000
+    x["abandon_pct"] = np.where(x.inbound > 0, x.CBT004 / x.inbound * 100, np.nan)
     wvars = ["access_satisfaction", "phone_easy", "contact_fail", "ae_after_fail", "ae_pop",
              "appts_percap", "sd_share", "gp_per10k", "oc_rate_12m", "continuity",
              "partners_per10k", "partner_share",
+             "calls_per1k", "abandoned_per1k", "abandon_pct",
              "imd_score", "pct65plus", "rural", "london"]
 
     def wmean(g):
@@ -114,6 +125,9 @@ LABELS = {
     "continuity": "GPPS: sees preferred clinician (%)",
     "partners_per10k": "Workforce: GP partner FTE per 10,000",
     "partner_share": "Workforce: partners' share of qualified GP FTE (%)",
+    "calls_per1k": "Telephony: inbound calls per 1,000 per month (cloud telephony practices)",
+    "abandoned_per1k": "Telephony: calls abandoned in queue per 1,000 per month",
+    "abandon_pct": "Telephony: abandoned in queue (% of inbound calls)",
 }
 
 

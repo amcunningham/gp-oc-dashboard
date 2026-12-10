@@ -1960,3 +1960,7 @@ adjusted +0.04 SD (-0.26 to +0.34), p 0.81. Added partner measures from gp_compo
 partner FTE; qualified GP FTE = partner + salaried + locum): partner FTE per 10,000 (ICB mean 2.48, range
 1.88-3.11) r -0.14, adjusted -0.09 (-0.52 to +0.34), p 0.70; partners' share of qualified GP FTE (mean 55.7%,
 range 40-69%) r -0.07, adjusted -0.08 (-0.41 to +0.24), p 0.62. Existing results unchanged (max diff 0.0).
+ICB demand measures from cloud telephony added (Jan-May 2025, practices reporting all 5 months: 2,869, 47% of
+registered patients): inbound calls per 1,000 a month (ICB mean 620, range 454-851) r +0.08, adjusted -0.04
+(-0.53 to +0.46) p 0.88; abandoned in queue per 1,000 (mean 54) r +0.15, adjusted +0.15 (-0.16 to +0.47) p 0.34;
+abandoned % of inbound (mean 8.8%, range 7.0-11.4) r +0.11, adjusted +0.15 (-0.14 to +0.45) p 0.31.

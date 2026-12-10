@@ -5,28 +5,34 @@ ICBs: 42; Type 1 per 1,000/month: mean 21.3, range 10.8-31.2
 Context only (IMD + age 65+ + rural) explains R2 = 0.19 of Type 1 variation
 
 Correlation with Type 1 attendances per 1,000 (r), and adjusted SD change in Type 1 per 1 SD of measure (beta; IMD, %65+, rural adjusted):
-                                                           label  n      r     p  spearman  beta_adj  ci_lo  ci_hi  p_adj  beta_adj_exLondon  p_adj_exLondon
-                   GPPS: good experience contacting practice (%) 42 -0.171 0.279    -0.130    -0.066 -0.381  0.249  0.682              0.034           0.825
-                          GPPS: easy to get through by phone (%) 42 -0.129 0.417    -0.083    -0.089 -0.361  0.183  0.521              0.055           0.701
-                    GPPS: contact failed / told to call back (%) 42  0.244 0.119     0.218     0.068 -0.254  0.390  0.678             -0.082           0.611
-GPPS: went to A&E after failing to get help (% of those failing) 42  0.317 0.041     0.416     0.286 -0.106  0.677  0.153              0.432           0.041
-          GPPS: went to A&E after failing (% of all respondents) 42  0.277 0.076     0.290     0.182 -0.224  0.589  0.380              0.133           0.512
-                          GPAD: appointments per 1,000 per month 42 -0.115 0.470    -0.142     0.099 -0.343  0.540  0.661              0.114           0.627
-                        GPAD: same-day share of appointments (%) 42  0.215 0.172     0.244     0.056 -0.284  0.395  0.748             -0.046           0.803
-                                    Workforce: GP FTE per 10,000 42  0.153 0.334     0.216     0.214 -0.123  0.551  0.213              0.042           0.792
-                              OC submissions per 1,000 per month 42 -0.001 0.995     0.003     0.125 -0.126  0.376  0.329              0.109           0.399
-                              GPPS: sees preferred clinician (%) 42 -0.063 0.694    -0.058     0.038 -0.264  0.340  0.806              0.178           0.273
-                            Workforce: GP partner FTE per 10,000 42 -0.143 0.366    -0.073    -0.086 -0.515  0.343  0.695             -0.166           0.443
-              Workforce: partners' share of qualified GP FTE (%) 42 -0.068 0.667     0.038    -0.081 -0.405  0.242  0.622             -0.109           0.506
+                                                                   label  n      r     p  spearman  beta_adj  ci_lo  ci_hi  p_adj  beta_adj_exLondon  p_adj_exLondon
+                           GPPS: good experience contacting practice (%) 42 -0.171 0.279    -0.130    -0.066 -0.381  0.249  0.682              0.034           0.825
+                                  GPPS: easy to get through by phone (%) 42 -0.129 0.417    -0.083    -0.089 -0.361  0.183  0.521              0.055           0.701
+                            GPPS: contact failed / told to call back (%) 42  0.244 0.119     0.218     0.068 -0.254  0.390  0.678             -0.082           0.611
+        GPPS: went to A&E after failing to get help (% of those failing) 42  0.317 0.041     0.416     0.286 -0.106  0.677  0.153              0.432           0.041
+                  GPPS: went to A&E after failing (% of all respondents) 42  0.277 0.076     0.290     0.182 -0.224  0.589  0.380              0.133           0.512
+                                  GPAD: appointments per 1,000 per month 42 -0.115 0.470    -0.142     0.099 -0.343  0.540  0.661              0.114           0.627
+                                GPAD: same-day share of appointments (%) 42  0.215 0.172     0.244     0.056 -0.284  0.395  0.748             -0.046           0.803
+                                            Workforce: GP FTE per 10,000 42  0.153 0.334     0.216     0.214 -0.123  0.551  0.213              0.042           0.792
+                                      OC submissions per 1,000 per month 42 -0.001 0.995     0.003     0.125 -0.126  0.376  0.329              0.109           0.399
+                                      GPPS: sees preferred clinician (%) 42 -0.063 0.694    -0.058     0.038 -0.264  0.340  0.806              0.178           0.273
+                                    Workforce: GP partner FTE per 10,000 42 -0.143 0.366    -0.073    -0.086 -0.515  0.343  0.695             -0.166           0.443
+                      Workforce: partners' share of qualified GP FTE (%) 42 -0.068 0.667     0.038    -0.081 -0.405  0.242  0.622             -0.109           0.506
+Telephony: inbound calls per 1,000 per month (cloud telephony practices) 42  0.075 0.636     0.126    -0.037 -0.534  0.460  0.884             -0.132           0.628
+                 Telephony: calls abandoned in queue per 1,000 per month 42  0.152 0.337     0.204     0.154 -0.163  0.472  0.341              0.104           0.518
+                      Telephony: abandoned in queue (% of inbound calls) 42  0.110 0.488     0.084     0.152 -0.144  0.447  0.314              0.129           0.386
 
 Sensitivity (adjusted beta, p):
                           beta_adj                                                   p_adj                                         
 spec                B_excl_QT6_QNC C_all_mapped_types D_excl_London_QT6_QNC B_excl_QT6_QNC C_all_mapped_types D_excl_London_QT6_QNC
 measure                                                                                                                            
+abandon_pct                  -0.02               0.01                 -0.04           0.91               0.91                  0.75
+abandoned_per1k               0.05               0.04                 -0.01           0.76               0.78                  0.96
 access_satisfaction          -0.02               0.04                  0.07           0.89               0.85                  0.70
 ae_after_fail                 0.29               0.27                  0.38           0.13               0.12                  0.02
 ae_pop                        0.10               0.00                  0.06           0.60               0.99                  0.75
 appts_percap                  0.09              -0.12                  0.10           0.66               0.58                  0.56
+calls_per1k                  -0.01               0.02                 -0.09           0.95               0.93                  0.64
 contact_fail                  0.03              -0.11                 -0.11           0.87               0.58                  0.53
 continuity                   -0.04              -0.05                  0.07           0.83               0.78                  0.67
 gp_per10k                     0.27               0.11                  0.08           0.16               0.43                  0.63
