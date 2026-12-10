@@ -1789,3 +1789,29 @@ Replicates 2025. Clean-day ED SD now 0.025 (n = 59).
 
 Across 7 Monday bank holidays (2025 + 2026): ED on the BH 0.83-0.88; ED on the Tuesday 0.95-1.03; GP
 contacts on the Tuesday +24-41%, abandoned calls +42-76%.
+
+### Literature on bank holidays and GP availability vs ED (supplied Dec 2026)
+
+- **Scottish Government, "Improving health and social care service resilience over public holidays: data
+  analysis"** (2016/17 data). When practices close for the 4-day Christmas/New Year breaks, the displaced demand goes
+  to NHS 24 and Primary Care Out of Hours: both rise by up to 60% on days 3-4, and NHS 24 calls on the
+  Monday and Tuesday after are above a typical weekend. A&E attendances fall gradually over the 5 days before
+  Christmas and return to the usual pattern afterwards. NHS 24 sent proportionally slightly fewer callers to A&E or
+  an ambulance on public holidays. Emergency admissions rose steadily once practices reopened. Matches our
+  England finding (ED does not rise when practices close); suggests the missing piece in our analysis is
+  NHS 111 and GP out-of-hours activity.
+- **Buckingham-Jeffery et al. 2017, BMC Public Health 17:477** (PHE GP in-hours syndromic surveillance).
+  Method paper: day-of-week and public-holiday scaling factors from clean weeks ("extended working day
+  moving average"), the same logic as our expected-value method. Their example assumes the Tuesday after a
+  bank holiday Monday behaves like a normal Monday. In our data post-BH Tuesday calls are 1.24-1.40 x a normal
+  Tuesday, about 1.34-1.51 of the Tue-Fri mean vs 1.38-1.41 for a normal Monday, so this is roughly right.
+  UKHSA's "7-day moving average adjusted for bank holidays" in the EDSS bulletins is this family of methods.
+- **Jamieson, Gravelle & Santos 2025, Health Policy 105330** (HES A&E 2018/19, 10.16M adult Type 1
+  attendances, 6,668 practices). Individual-level. 9.3% of attendances avoidable (NHS definition), 21.8%
+  clinically inappropriate (their definition). Practice same-day booking (GPPS %) is associated with
+  lower probability that an attendance is inappropriate: -0.00019 per percentage point, i.e. about -0.26
+  percentage points per SD (13.9 pp) against a 21.8% mean. Extended hours at the time of attendance gave
+  about 0.5 pp less inappropriate attendance in evenings and weekends; overall extended-hours provision showed
+  no association. Individual factors (age, deprivation, distance) matter far more than practice factors.
+  Outcome is the share of attendances that are avoidable, not the attendance rate. Consistent with our
+  small/null ICB associations: access effects exist but are small at population level.
