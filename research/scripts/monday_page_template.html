@@ -87,13 +87,13 @@ footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padd
 <header>
   <div class="eyebrow">English general practice · Telephony, online consultation and appointments · October 2024 to October 2026</div>
   <h1>How much busier are Mondays?</h1>
-  <p class="lede">Everyone in general practice knows Monday is the hardest day. This page measures by how much, using NHS England's day-level data on phone calls, online consultation requests and appointments, and asks whether practices keep up.</p>
+  <p class="lede">Everyone in general practice knows Monday is the hardest day. This page measures by how much, using NHS England's day-level data on phone calls, online consultation requests and appointments, and compares that with the number of calls answered and appointments delivered.</p>
 </header>
 
 <div class="answer">
-  <p><strong>About 40–60% busier, and practices do not keep pace.</strong> On an ordinary Monday, phone calls run {{calls}} and online consultation requests {{oc}} above an average Tuesday-to-Friday in the same week. Calls answered rise only {{ans}}, so a smaller share of Monday callers get through: {{ansmon}} against {{ansfri}} on a Friday.</p>
+  <p><strong>About 40–60% busier, with smaller rises in calls answered and appointments.</strong> On an ordinary Monday, phone calls run {{calls}} and online consultation requests {{oc}} above an average Tuesday-to-Friday in the same week. Calls answered rise only {{ans}}, so a smaller share of Monday calls is answered: {{ansmon}} against {{ansfri}} on a Friday.</p>
   <p>Appointments rise much less. In June 2026, appointments delivered on a Monday ran {{ap}} above the Tuesday–Friday average, with all of the extra booked on the day and about two-thirds of it with a GP.</p>
-  <p>The peak is the same every month for two years, and the first working day after any bank holiday is busier still. It looks like demand that builds up while practices are closed, met by capacity set for an average day.</p>
+  <p>The peak is the same every month for two years, and the first working day after any bank holiday is busier still. This fits with demand from the days practices are closed arriving on the next working day.</p>
 </div>
 
 <div class="stats">
@@ -104,7 +104,7 @@ footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padd
 </div>
 
 <section>
-  <h2>Every channel peaks on Monday and eases through the week</h2>
+  <h2>Calls and online requests are highest on Monday and fall through the week</h2>
   <p>Each bar is that day's national volume as a percentage of the same week's Tuesday-to-Friday average (100 = an average Tuesday–Friday day). Tuesday is the second-busiest day for calls ({{tue}}) and Friday the quietest ({{fri}}).</p>
   <div class="legend" id="lg-week"></div>
   <div class="chart" id="c-week"></div>
@@ -112,8 +112,8 @@ footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padd
 </section>
 
 <section>
-  <h2>The Monday surge is an early-morning surge, and that is when answering suffers most</h2>
-  <p>Between 8am and 10am a Monday brings {{r810}} the calls of a Tuesday–Friday morning, and only {{a810m}} of them are answered, against {{a810t}} on other days. By mid-afternoon the Monday excess has shrunk to {{r14}} and the answer rate has almost caught up.</p>
+  <h2>Most of the extra Monday calls come between 8am and 10am, when the share answered is lowest</h2>
+  <p>Between 8am and 10am a Monday has {{r810}} the calls of a Tuesday–Friday morning, and only {{a810m}} of them are answered, against {{a810t}} on other days. By mid-afternoon Monday calls are {{r14}} the Tuesday–Friday level and the share answered is close to other days.</p>
   <h3 class="sub">Calls per day, by time of day</h3>
   <div class="legend" id="lg-tod"></div>
   <div class="chart" id="c-todc"></div>
@@ -135,14 +135,14 @@ footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padd
 </section>
 
 <section>
-  <h2>Online requests build up over the weekend</h2>
+  <h2>More online requests are waiting at 8am on a Monday</h2>
   <p>Requests sent after 6pm on the previous working day, overnight or at the weekend are waiting when the practice opens. On a Monday there are about twice as many ({{inbox}}) as on a Tuesday–Friday morning, before the day's own requests arrive.</p>
   <div class="chart" id="c-inbox"></div>
   <p class="note">National requests submitted from 18:00 on the previous working day to 08:00, averaged over ordinary weeks. Many practices close online access out of hours, so this understates weekend demand.</p>
 </section>
 
 <section>
-  <h2>Appointments rise far less than demand, and same-day GP work carries the extra</h2>
+  <h2>Appointments rise by less than calls and online requests, and the extra is booked on the day, mostly with a GP</h2>
   <p>In the four complete weeks of June 2026, appointments delivered on a Monday in England ran {{ap}} above the Tuesday–Friday average ({{apmon}} a day against {{aptf}}). In the same weeks calls made rose {{apcm}}, calls answered {{apca}} and online requests {{apoc}}. Appointments booked on the day rose {{apsd}}, and GP same-day appointments {{apgsd}}; appointments booked one to seven days ahead fell ({{ap17}}), because few are booked over the weekend. {{sdmon}} of Monday appointments are booked on the day.</p>
   <div class="legend" id="lg-appts"></div>
   <div class="chart" id="c-appts"></div>
@@ -150,13 +150,13 @@ footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padd
     <thead><tr><th>Share of appointments</th><th>Booked same day</th><th>With a GP</th><th>Face-to-face</th><th>Did not attend</th></tr></thead>
     <tbody>{{t_ash}}</tbody>
   </table></div>
-  <p>Across {{areas}} sub-ICB areas, the Monday drop in the share of calls answered goes with the size of the area's Monday call peak (correlation {{rcg}}) but not with how far its same-day appointments rise on a Monday ({{rsg}}). Part of the first link is built in, because unanswered callers ring again.</p>
+  <p>Across {{areas}} sub-ICB areas, the Monday drop in the share of calls answered goes with the size of the area's Monday call peak (correlation {{rcg}}) but not with how far its same-day appointments rise on a Monday ({{rsg}}). Part of the first correlation is expected, because callers who are not answered ring again, which adds to calls made.</p>
   <p class="note">NHS England, Appointments in General Practice, daily file by sub-ICB area (October 2026 edition, June 2026 dates), summed to England; appointments counted on the day they took place. One month only, so treat as indicative. These are appointments delivered, not slots offered, so they cannot show when a day's appointments ran out.</p>
 </section>
 
 <section>
   <h2>The Monday peak is the same every month</h2>
-  <p>Over two years of call data the Monday excess stays within a narrow band every month, and online consultations within another. It is a fixed feature of the week, not a winter effect. Older online consultation data show the same in 2024 (June 2024: {{hist24}}).</p>
+  <p>Over two years of call data, Monday calls made are between 35% and 44% above the Tuesday–Friday average in every month. For online consultations the range is 54% to 61% over eight months. There is no seasonal pattern. Older online consultation data show the same in 2024 (June 2024: {{hist24}}).</p>
   <div class="legend" id="lg-month"></div>
   <div class="chart" id="c-month"></div>
   <p class="note">Monday excess averaged over the ordinary weeks starting in each month. Telephony coverage grew from about 2,800 practices in October 2024 to 5,000 in October 2026, but each week is compared with itself. Online consultation day-level data here cover December 2025 to June 2026 and September 2026.</p>
@@ -169,7 +169,7 @@ footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padd
 
 <section>
   <h2>After a bank holiday, the first working day is busier than an ordinary Monday</h2>
-  <p>The Tuesday after a bank-holiday Monday takes the Monday role and usually exceeds it, which fits the idea that the peak is demand built up while practices were closed rather than something about Mondays as such.</p>
+  <p>When Monday is a bank holiday, the Tuesday is usually busier than an ordinary Monday. This suggests the Monday peak comes from the days practices are closed rather than from Monday itself.</p>
   <div class="tbl"><table>
     <thead><tr><th>Day</th><th>Calls made</th><th>Calls answered</th><th>Online consultations</th></tr></thead>
     <tbody>{{t_bh}}</tbody>
@@ -187,7 +187,7 @@ footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padd
 
 <section>
   <h2>Larger practices answer a smaller share of calls on Mondays</h2>
-  <p>The size of the Monday call peak barely varies with list size or deprivation. What varies is how practices cope: the Monday drop in answering is {{gsmall}} points in the smallest fifth of practices and {{gbig}} in the largest. Practices taking more contacts online have a smaller Monday call peak, with their online requests carrying the peak instead. These are associations, not adjusted for other differences between practices.</p>
+  <p>The size of the Monday call peak barely varies with list size or deprivation. What varies is the change in the share of calls answered: the Monday drop is {{gsmall}} points in the smallest fifth of practices and {{gbig}} in the largest. Practices that receive more of their contacts online have a smaller Monday call peak, and the same Monday peak in online requests as other practices. These are associations, not adjusted for other differences between practices.</p>
   <h3 class="sub">Median Monday change in share of calls answered, by list size (percentage points)</h3>
   <div class="chart" id="c-gap"></div>
   <div class="tbl"><table>
@@ -200,10 +200,10 @@ footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padd
 <section>
   <h2>What this means</h2>
   <ul>
-    <li><strong>Monday is a different kind of day.</strong> Demand by phone and online jumps by around half, and most of the extra lands in the first two hours, when answering is already at its weakest.</li>
-    <li><strong>Capacity flexes, but not in proportion.</strong> Practices answer about a quarter more calls and deliver about a seventh more appointments, all of the extra booked on the day and about two-thirds of it with a GP.</li>
-    <li><strong>The peak is built-up need.</strong> The first working day after any closure behaves the same way, so rotas, call-handler and clinician cover and online access hours set for an average day will fall short on Mondays and after bank holidays.</li>
-    <li><strong>Online consultation does not flatten the week.</strong> Its own Monday peak is steeper than the phone peak. Practices with more online use have a gentler phone peak, which may mean some Monday demand moves channel rather than disappears.</li>
+    <li><strong>Calls and online requests rise by about half on Mondays.</strong> Most of the extra arrives in the first two hours, when the share of calls answered is already lowest.</li>
+    <li><strong>Calls answered and appointments rise by less.</strong> Practices answer about a quarter more calls and deliver about a seventh more appointments, all of the extra booked on the day and about two-thirds of it with a GP.</li>
+    <li><strong>The peak follows closure.</strong> The first working day after any bank holiday shows the same pattern, so rotas, call-handler and clinician cover and online access hours set for an average day will fall short on Mondays and after bank holidays.</li>
+    <li><strong>Online consultation has its own Monday peak.</strong> It is larger than the phone peak. Practices with more online use have a smaller phone peak, which may mean some Monday contacts are made online instead of by phone.</li>
   </ul>
   <h2>Limits</h2>
   <ul>
