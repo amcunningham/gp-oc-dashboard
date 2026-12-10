@@ -1643,3 +1643,373 @@ practices with no GMT baseline when their 6-8am share exceeds both their 8-10am 
 `utc_shift` now covers 99 practices. Model E: n 4,682, R2 0.199, coefficients move by at most 0.01
 (practice size becomes non-significant at +0.17). OC Hours page (Sep 2026): 4 practices leave the groups
 (24/7 clinical 146 -> 145); no headline figure changes.
+
+## ICB-level GP access vs A&E attendance (added 10 Dec 2026)
+
+Script `scripts/ed_icb_access.py`; inputs/outputs in `data/ed_icb/` (see `run_output.txt`).
+Outcome: NHS England monthly A&E (provider), Jan–May 2025 (only months whose file URLs had no
+random suffix), Type 1 attendances per 1,000 registered/month, attributed to the ICB the
+TRUST sits in (Fingertips trust→ICB lookup + 25 trusts added by hand for 8 ICBs Fingertips
+leaves empty). Type 1 100% mapped; Type 3 only 74% (non-trust providers unmapped).
+Exposures: list-weighted ICB means from xsec_master_2026 (GPPS 2025, GPAD 12m). n = 42.
+
+Findings: Type 1 range 10.8–31.2/1,000/month. Context (IMD, %65+, rural) R2 = 0.19; IMD r +0.36.
+Unadjusted, worse access goes with more ED (access sat r −0.17, contact fail +0.24) but
+nothing survives IMD/age/rural adjustment. Only consistent signal: GPPS "went to A&E after
+failing to get help" (r +0.32; adj beta 0.27–0.38 across specs, p 0.02–0.15) — i.e. the
+self-report tracks real ED volume. Same-day share positive (rationing?) but not robust.
+Cornwall/Staffs low rates = boundary flows + Type 3-heavy configuration, not data error.
+Power: n=42 detects only r ≳ 0.3; literature effects (~2%, Parkinson 2021) are far smaller.
+Next: monthly within-ICB panel (needs remaining 2025–26 A&E files; suffixed URLs) and GPAD
+monthly by ICB; or OHID trust catchments to fix attribution.
+
+## ICB: GP Monday squeeze vs ED Monday peak; self-referral (added 10 Dec 2026)
+
+Script `scripts/ed_icb_dow.py`; output `data/ed_icb/run_output_dow.txt`. ED: ECDS Provider
+Level Analysis 2025-26 (AMC download; extract `ecds_2526_provider_dow_source.csv`), day of
+arrival by provider (all dept types), acute trusts -> ICB (88% of attendances). GP: June 2026
+sub-ICB Monday measures (monday/appts_subicb_jun26.csv) -> ICB weighted by Tue-Fri calls.
+YEAR MISMATCH (ED 2025-26 vs GP Jun 2026) — matched GPAD daily 2025-26 build pending
+(Drive files need link-sharing).
+
+ED Monday index (Mon / mean Tue-Fri) = 1.10 (range 1.08-1.15) vs GP calls 1.43, appts 1.15:
+the Monday GP surge is NOT mirrored by an equivalent ED surge. London lowest, rural/coastal
+highest. Notts 0.999 = Sherwood Forest (RK5) Monday < Tuesday, likely recording artefact.
+Across ICBs: calls, appts, flex gap, answering gap unrelated to ED Monday index. GP same-day
+Monday index: r +0.32 all ICBs (adj ns); ex-Notts r +0.52, adj beta +0.25 (p 0.024) — one of
+five tests and outlier-dependent; could be shared Monday need rather than displacement.
+HYPOTHESIS only.
+Self-referral: attendance-source coding differs wildly by trust (many code 0% "Referred by
+self" and use the procedure code; "Not known" varies) -> not comparable; dropped as outcome.
+
+### Matched-year update (10 Dec 2026)
+GPAD daily Oct-26 edition (AMC Drive) -> `scripts/gp_dow_2526.py` -> GP Monday indices Apr 2025–
+Mar 2026 (44 complete non-bank-holiday weeks), sub-ICB -> 42 ICBs (U2G6B = former Frimley D4U1Y,
+approximate). GP appts Monday index 1.12, same-day 1.32, GP same-day 1.35; ED 1.10.
+ED Monday index vs GP same-day Monday index: r +0.38 (adj beta +0.17, p 0.035); ex-Notts r +0.52
+(adj p 0.043); GP same-day: r +0.44 (adj +0.23, p 0.021), ex-Notts r +0.59 (adj p 0.025),
+ex-Notts ex-London r +0.46 (adj p 0.10). Total appointments Monday index and same-day SHARE
+unrelated. So: replicated with matched year — where GP same-day bookings surge more on Mondays,
+ED Monday peaks are larger; total GP capacity flex is not related. Cannot separate shared Monday
+acute need from overflow with these data. Treat as robust association, mechanism open.
+
+## Weekends and time of day: A&E vs GP (added 10 Dec 2026)
+
+`scripts/ed_time_of_week.py` (ECDS National Tables 2025-26, hour x day, ambulance vs walk-in);
+output `data/ed_icb/run_output_time_of_week.txt`. Weekend GP provision added to
+`gp_dow_2526.py`; ICB weekend fits in `ed_icb_dow.py`.
+
+National (whole day, vs mean Tue-Fri): walk-ins Mon 1.124, Tue 1.059, Wed 0.999, Thu 0.976,
+Fri 0.967, Sat 0.890, Sun 0.900. Ambulance flat (0.99-1.01 every day). Rebased to Mon-Fri mean,
+ED walk-ins Mon->Fri 1.10/1.03/0.98/0.95/0.94 vs GP calls 1.40/1.08/1.00/0.96/0.95: same shape,
+ED about a quarter as steep. Monday walk-in excess = 396k/yr, 84% between 08:00-17:59, peak
+10:00 (+19%), starting at 08:00 (+12%). Weekends: daytime walk-ins (08-18h) 12% BELOW weekdays
+despite practices being shut; weekend excess only overnight (01-05h, +15-26%).
+Reading: ED walk-in demand follows the working-week help-seeking rhythm (and Monday catch-up),
+not GP availability — if ED were mainly the fallback when GP is unavailable, weekend daytime
+would be higher, not lower. Caveat: ECDS includes Type 3 UTC/MIU; some have reduced weekend hours.
+ICB: GP Saturday share of weekly appts 0.9-2.6% (GPAD may miss PCN hub activity). ED weekend
+index correlates POSITIVELY with GP weekend provision (r +0.47), attenuated by adjustment
+(adj p 0.16-0.26) — no sign that weekend GP provision lowers weekend ED share.
+Bank holidays: no public date-level A&E data; cannot be done without daily ECDS (DARS).
+
+## Bank holidays and the day after: ED (UKHSA EDSS) vs GP (GPAD daily), 2025-26
+
+Data: UKHSA ED syndromic surveillance weekly bulletins (Table 2, daily total attendances at the sentinel
+Type 1 EDs, 123-151 a week) for 2025 weeks 15-17, 19, 22, 35, 50-52 and 2026 weeks 1-2, extracted with
+`scripts/extract_ukhsa_edss.py` -> `data/ed_icb/ukhsa_edss_daily.csv`. GP: GPAD daily, national.
+Method (`scripts/ed_bank_holidays.py`): expected = week base x normal day-of-week index (ED from ECDS
+2025-26; GP from 44 clean weeks). ED counts are per reporting ED. Ordinary weekdays come out at
+1.00 (SD 0.028, n = 36), so differences of about 5% or more are beyond noise.
+
+| | ED actual / expected | GP all | GP same-day |
+|---|---|---|---|
+| Spring/summer BH Mondays (4) | 0.83-0.87 | 0 | 0 |
+| Tuesday after (4) | 0.98-1.03 | 1.03-1.05 | 1.22-1.24 |
+| Mon + Tue combined | 0.92-0.95 | ~0.50 | |
+| Good Friday | 0.97 | 0 | 0 |
+| Christmas Day / Boxing Day | 0.70 / 0.95 | 0 | 0 |
+| Sat 27 Dec | 1.11 | | |
+| New Year's Day / Fri 2 Jan | 0.91 / 1.07 | 0 / 0.86 | 0 / 1.07 |
+
+- With general practice closed, ED attendances fell: a bank-holiday Monday looks like a weekend day,
+  not like a normal Monday. The attendances "lost" on the bank holiday were not made up on the Tuesday.
+- On the day after, GP same-day appointments were 22-24% above a normal Tuesday (catch-up). ED showed
+  no matching rise.
+- Christmas: Christmas Day 30% low, Christmas Eve 22% low, Sat 27 Dec the busiest relative day (+11%).
+  The Christmas-week bases are borrowed from adjacent weeks and the sentinel set changed (151 EDs), so
+  treat these as approximate.
+- Consistent with the weekend and Monday findings: ED demand follows the working-week rhythm of daily
+  life, not GP opening. Caveat: bank holidays change work, school and travel too, so this does not
+  isolate a GP-access effect; Type 1 sentinel EDs only; national, not local.
+
+### Adding GP phone calls (cloud telephony, daily) to the bank holiday analysis
+
+`scripts/ed_bank_holidays_calls.py`: fixed panel of 3,049 practices reporting in every month Apr 2025-Jan 2026
+(of 4,839), so composition change does not drive the results. Normal day-of-week index from 35 clean weeks
+(Monday calls = 1.38 x Tue-Fri mean). Clean-day SD 0.027.
+
+| Tuesday after a Monday BH (4) | ratio to a normal Tuesday |
+|---|---|
+| A&E (Type 1) | 0.98-1.03 |
+| Same-day appointments | 1.22-1.24 |
+| Inbound calls | 1.27-1.40 |
+| Calls abandoned in the queue | 1.50-1.76 |
+| Callbacks requested | 1.65-1.86 |
+
+Share of calls abandoned: 10-12% on those Tuesdays vs 8.8% on a normal Tuesday (10.5% on a normal Monday).
+In Tue-Fri terms the post-BH Tuesday's call volume (1.37-1.51) exceeds a normal Monday (1.38), yet A&E
+stays at a normal Tuesday level. Christmas week: calls fell more than A&E (24 Dec calls 0.48, A&E 0.78).
+
+### Adding online consultations (OC, daily) - Christmas 2025 and the 2026 spring bank holidays
+
+`scripts/ed_bank_holidays_oc.py` -> `data/ed_icb/gp_oc_bank_holidays_2526.csv`. Daily OC in the repo covers
+Apr-Jun 2024, Jan 2025, Dec 2025-Jun 2026 and Sep 2026, so not the 2025 spring/summer bank holidays.
+Fixed panel of 5,886 practices with submissions every month Dec 2025-Jun 2026. Normal OC Monday = 1.56 x Tue-Fri.
+- Bank holidays: OC 1-4% of normal (practices switch OC off), calls 7% (21% on Good Friday).
+- Day after a 2026 Monday BH (7 Apr, 5 May, 26 May): OC 1.29-1.41, calls 1.24-1.37, abandoned 1.42-1.73,
+  same-day appts 1.23-1.26. Same catch-up pattern as 2025. ED for these days not yet available (needs 2026
+  UKHSA bulletins weeks 14, 15, 19, 22).
+- Christmas: OC fell further than ED in the run-up (24 Dec OC 0.38, ED 0.78). Fri 2 Jan OC 1.24, Sat 3/Sun 4 Jan
+  OC 1.43/1.37 of a normal weekend day (small base), ED 1.07/1.04/0.97.
+
+### 2026 spring bank holidays: ED added (UKHSA 2026 weeks 13-16, 19, 22)
+
+Replicates 2025. Clean-day ED SD now 0.025 (n = 59).
+
+| | Good Fri 3 Apr | Easter Mon 6 Apr | 4 May | 25 May |
+|---|---|---|---|---|
+| ED on the BH | 0.98 | 0.88 | 0.85 | 0.83 |
+| ED day after (Tue) | | 1.01 | 1.03 | 0.95 |
+| OC day after | | 1.41 | 1.40 | 1.29 |
+| Calls day after | | 1.36 | 1.37 | 1.24 |
+| Abandoned calls day after | | 1.69 | 1.73 | 1.42 |
+| Same-day appts day after | | 1.25 | 1.25 | 1.23 |
+| ED Mon + Tue combined | | 0.94 | 0.94 | 0.89 |
+
+Across 7 Monday bank holidays (2025 + 2026): ED on the BH 0.83-0.88; ED on the Tuesday 0.95-1.03; GP
+contacts on the Tuesday +24-41%, abandoned calls +42-76%.
+
+### Literature on bank holidays and GP availability vs ED (supplied Dec 2026)
+
+- **Scottish Government, "Improving health and social care service resilience over public holidays: data
+  analysis"** (2016/17 data). When practices close for the 4-day Christmas/New Year breaks, the displaced demand goes
+  to NHS 24 and Primary Care Out of Hours: both rise by up to 60% on days 3-4, and NHS 24 calls on the
+  Monday and Tuesday after are above a typical weekend. A&E attendances fall gradually over the 5 days before
+  Christmas and return to the usual pattern afterwards. NHS 24 sent proportionally slightly fewer callers to A&E or
+  an ambulance on public holidays. Emergency admissions rose steadily once practices reopened. Matches our
+  England finding (ED does not rise when practices close); suggests the missing piece in our analysis is
+  NHS 111 and GP out-of-hours activity.
+- **Buckingham-Jeffery et al. 2017, BMC Public Health 17:477** (PHE GP in-hours syndromic surveillance).
+  Method paper: day-of-week and public-holiday scaling factors from clean weeks ("extended working day
+  moving average"), the same logic as our expected-value method. Their example assumes the Tuesday after a
+  bank holiday Monday behaves like a normal Monday. In our data post-BH Tuesday calls are 1.24-1.40 x a normal
+  Tuesday, about 1.34-1.51 of the Tue-Fri mean vs 1.38-1.41 for a normal Monday, so this is roughly right.
+  UKHSA's "7-day moving average adjusted for bank holidays" in the EDSS bulletins is this family of methods.
+- **Jamieson, Gravelle & Santos 2025, Health Policy 105330** (HES A&E 2018/19, 10.16M adult Type 1
+  attendances, 6,668 practices). Individual-level. 9.3% of attendances avoidable (NHS definition), 21.8%
+  clinically inappropriate (their definition). Practice same-day booking (GPPS %) is associated with
+  lower probability that an attendance is inappropriate: -0.00019 per percentage point, i.e. about -0.26
+  percentage points per SD (13.9 pp) against a 21.8% mean. Extended hours at the time of attendance gave
+  about 0.5 pp less inappropriate attendance in evenings and weekends; overall extended-hours provision showed
+  no association. Individual factors (age, deprivation, distance) matter far more than practice factors.
+  Outcome is the share of attendances that are avoidable, not the attendance rate. Consistent with our
+  small/null ICB associations: access effects exist but are small at population level.
+
+### GP out of hours (UKHSA GP OOH syndromic surveillance), 2025 bank holidays
+
+`scripts/extract_ukhsa_gpooh.py` -> `data/ed_icb/ukhsa_gpooh_daily.csv` (2025 weeks 15-17, 19, 22, 35, 50, 52;
+later bulletin kept where dates overlap). `scripts/ed_bank_holidays_ooh.py` -> `ooh_bank_holidays_2025.csv`.
+Normal OOH day-of-week index from only two clean weeks (7-13 Apr, 8-14 Dec): Mon 1.16, Tue-Fri ~1.0,
+Sat 1.52, Sun 1.33. Sentinel providers; contacts include phone consultations.
+
+| | OOH vs normal same day | ED vs normal same day |
+|---|---|---|
+| Monday BHs (4) | 1.26-1.30 (+7.3k to +9.1k contacts) | 0.83-0.87 (-4.8k to -6.5k) |
+| Tuesday after (4) | 1.07-1.08 | 0.98-1.03 |
+| Weekend after a Monday BH | 0.85-0.97 | 0.96-1.00 |
+| Good Friday | 1.65 (+17.1k) | 0.97 |
+| Christmas Day | 0.88 | 0.70 |
+| Boxing Day (Fri) | 1.58 (+16.1k) | 0.95 |
+| Sat 27 Dec | 1.24 | 1.11 |
+
+Bank holiday demand goes to GP OOH (a BH Monday looks like a Saturday for OOH), not ED, matching the Scottish
+NHS 24/OOH analysis. On the Tuesday after, OOH stays slightly raised, presumably that evening's overflow from
+the in-hours catch-up. Christmas Day is quiet for every service.
+
+### NHS 111 (UKHSA remote health advice), 2025 bank holidays
+
+`scripts/extract_ukhsa_111.py` -> `data/ed_icb/ukhsa_111_daily.csv` (triaged calls, completed 111 online
+assessments; 2025 weeks 16, 17, 19, 22, 35, 50-52). `ed_bank_holidays_ooh.py` now covers OOH and 111 ->
+`ooh_111_bank_holidays_2025.csv` (replaces `ooh_bank_holidays_2025.csv`). The 111 normal pattern comes from
+December weeks only (8-21 Dec): calls Mon 1.17, Sat 1.54, Sun 1.33 x Tue-Fri, almost identical to GP OOH.
+
+| | ED | GP OOH | 111 calls | 111 online |
+|---|---|---|---|---|
+| Monday BHs (4) | 0.83-0.87 | 1.26-1.30 | 1.28-1.31 (+15k to +18k) | 0.82-0.97 |
+| Tuesday after | 0.98-1.03 | 1.07-1.08 | 1.05-1.09 | 1.01-1.16 |
+| Weekend after | 0.96-1.00 | 0.85-0.97 | 0.86-0.95 | 0.73-0.97 |
+| Good Friday | 0.97 | 1.65 | 1.70 (+34k) | 1.48 |
+| Christmas Day | 0.70 | 0.88 | 0.93 | 0.69 |
+| Boxing Day | 0.95 | 1.58 | 1.61 (+31k) | 1.34 |
+| Sat 27 Dec | 1.11 | 1.24 | 1.21 | 1.51 |
+
+On a BH Monday, 111 triaged calls rise by about 16k and OOH contacts by about 8k, while sentinel ED falls by about 5-6k.
+111 online assessments don't rise on BH Mondays (their normal Monday is already high), but do on Good Friday and
+Boxing Day. The weekend after a BH is quiet for 111 and OOH, so some demand is brought forward. Closure demand goes
+to 111 and then OOH, as in Scotland (NHS 24 -> PC OOH).
+
+### Data now in the repo for reruns (Dec 2026)
+
+- `data/ed_icb/gpad_daily_subicb.parquet` (1 MB): GP appointments per sub-ICB per day, May 2024-Oct 2026
+  (all, same-day, GP same-day, attended), built by `scripts/build_gpad_daily_subicb.py` from the NHS England
+  Appointments in General Practice daily zip (Oct 2026 edition; 55 MB zipped, 1.3 GB unzipped, not committed).
+  `gp_dow_2526.py`, `ed_bank_holidays.py` and `ed_bank_holidays_oc.py` read it directly; outputs identical.
+- `data/ed_icb/ecds_national_tables_2526.xlsx`: ECDS National Report Tables 2025-26 (default input of
+  `ed_time_of_week.py`).
+- Not committed: the UKHSA bulletin PDFs (daily figures extracted to the `ukhsa_*_daily.csv` files) and
+  the 61 MB ECDS provider-level CSV (the extract used is `ecds_2526_provider_dow_source.csv`).
+
+### Practices that keep online consultations open on a bank holiday (2026)
+
+Daily dated OC files start with December 2025 (2025 "By Day and Time" files are month x weekday totals only, so
+the 2025 bank holidays cannot be used). Added `data/panel/oc_daytime_2026-08.parquet` and `oc_daytime_2026-09.parquet`
+(`scripts/build_oc_daytime_month.py`). Analysis: `scripts/oc_open_bank_holiday.py` ->
+`data/ed_icb/oc_open_bank_holiday_practices.csv`, `run_output_oc_open_bank_holiday.txt`.
+
+Events: Monday BHs 6 Apr, 4 May, 25 May, 31 Aug 2026 (primary); New Year's Day -> Fri 2 Jan (secondary).
+Each practice compared with its own normal same-weekday pair (4 nearest clean weeks). Eligible: >= 10 OC on a
+normal Monday and >= 50 calls on a normal Tuesday. "Open" = holiday OC >= 25% of normal (mean 40%); "off" = none.
+
+| Pooled, 4 Monday BHs | Off (11,558 practice-events) | Open (1,105) |
+|---|---|---|
+| Next-day calls, % of normal | 139 | 142 |
+| Next-day abandoned calls | 185 | 191 |
+| Next-day OC | 145 | 137 |
+| Next-day calls + OC | 141 | 142 |
+| Both days calls + OC | 64 | 68 |
+| Normal OC share of contacts | 23% | 9% |
+
+Regression (event FE, OC-share quartile, size; SEs clustered by practice), open vs off:
+next-day calls +0.4% (95% CI -1.6 to +2.4); next-day calls + OC +0.0% (-1.5 to +1.6); both days together +5.3%
+(+4.1 to +6.5). Same pattern within every OC-share quartile and at every holiday.
+Keeping OC open does not reduce the next-day catch-up; holiday submissions add to demand rather than replacing
+Tuesday demand. Open practices are mostly low-OC-use (9% of contacts) and their suppliers vary (PATCHS, Silicon
+Practice, Blinx ~22-26% open; Accurx and TPP ~9%; eConsult 2%), consistent with OC simply left switched on.
+Only 92 practices were open on all 4 holidays. Observational: practices choose whether to stay open.
+
+### Scale of each service (for the write-up)
+Typical volumes used to show that equal percentages are very different numbers:
+GPAD appointments 1.48m a weekday, same-day 655k (Apr 2025-Mar 2026, national sum of gpad_daily_subicb.parquet,
+weekdays with >800k); CBT inbound calls 1.49m a weekday across 4,902 practices, Monday 1.91m (Mar 2026); OC
+submissions 433k a weekday across 6,025 practices (Mar 2026); UKHSA 111 triaged calls 50k, OOH 25k, sentinel ED 35k
+(Tue-Fri medians of the bulletin dailies); Type 1 A&E England 1.35m a month, about 45k a day (Jan-May 2025).
+GP appointments are about 33 per Type 1 attendance. A 24% Tuesday-after-BH rise in CBT calls is about 360k calls,
+8x a day's Type 1 A&E; 1% of those as A&E attendances would be +8% A&E, against SD 2.5%.
+
+### Literature: GP access and A&E (full texts read)
+- Cowling et al. 2013, PLoS One, doi 10.1371/journal.pone.0066699. 7,856 practices, 2010-11. Outcome: self-referred,
+  discharged Type 1 visits (39.3% of all 11.5m visits). Most vs least accessible quintile (GP within two weekdays):
+  RR 0.898. Authors' own estimate: bringing the bottom quintile up gives 111,739 fewer visits a year, about 1% of all
+  visits by these practices (about 300 a day nationally).
+- Whittaker et al. 2016, PLoS Med, doi 10.1371/journal.pmed.1002113. 56 Greater Manchester practices with 7-day
+  access vs 469. 33,519 extra appointments used in 2014. Minor patient-initiated visits -26.4% (-38.6 to -14.2),
+  about 10,900 a year; total visits -3.1% (-6.4 to +0.2, p 0.069). Patient-initiated -31.9% while "other referral"
+  +33.8% (Table 3), so part of the fall may be a shift between referral codes.
+- Gaughan et al. 2022, BMJ Open, doi 10.1136/bmjopen-2021-055976. GPs in EDs, 40 EDs, 2018-19: no effect on volume
+  of attendances or 4-hour waits.
+- Ismail et al. 2013 BJGP, doi 10.3399/bjgp13X675395 (full text read). 34 studies, mostly before-after or
+  cross-sectional (SIGN 3). Negligible effect on A&E attendance for all interventions; GP co-operative evidence
+  conflicting; 25-55% of attenders "could have been treated" in walk-in/MIU settings but no evidence that redirection
+  happens. Authors suggest more urgent care access points may uncover demand that was not previously presented.
+- Dolton & Pathania 2016 (J Health Econ 49:193-208): only the 2-page CentrePiece summary read (CEP cp482). 4 central
+  London practices open at weekends vs 30 controls: A&E attendances -9.9%, weekends about -18%, non-urgent -19.9%,
+  urgent unchanged; admissions after A&E in older patients -8%.
+- Not yet read in full: Dolton & Pathania journal paper, Cecil et al. 2016 (Pediatrics).
+- Jamieson, Gravelle & Santos 2025, author deposit read in full. Additional points: ED attendances and the share
+  avoidable are both highest on weekdays 08:00-18:00 (and around noon at weekends), when practices are open; early
+  morning has the fewest and the lowest avoidable share. 44.3% of attendances were in core practice hours, 40.9%
+  outside core and extended hours, 14.7% in slots where extended access might have been available. Cites Parkinson
+  et al. 2020 (2015/16 practice data): avoidable ED weakly associated with clinical quality and phone access, not
+  with same-day appointments. Conclusion: extended hours overall not associated with avoidable attendance; small
+  reduction when extended hours were running at the time.
+- IPPR press release, 13 Jul 2023 (no full report): GPPS. Of patients who tried and did not get an appointment,
+  7.6% (2021) and 12.2% (2023) said they went to A&E, "equivalent of" 282,000 and 696,000 people. 16% of those who
+  tried did not get an appointment in 2023 (10% in 2021).
+- TBI, Large, Ward, Refsum, Atkinson, "Preparing the NHS for the AI Era: Why Smarter Triage and Navigation Mean Better
+  Health Care", March 2025. A&E claims and their sources: "Almost 40 per cent of people attending A&E could have been
+  seen in primary care" (ref 9: HSJ article quoting an A&E chief); "Eighty per cent of patients who failed to get a
+  GP referral end up going through alternative routes such as A&E" (ref 10: Healthwatch news item, 2023); "1.9 per
+  cent of GP-registered patients aged 16 or over reported visiting A&E due to a lack of a GP appointment" (ref 94:
+  GPPS 2023). £340m is a staff-time productivity estimate for receptionists and 111 call handlers, not an A&E saving.
+  The 1.9% matches IPPR (12.2% of the 16% who failed). Over a year that is about 2,000 people a day, if all went to a
+  Type 1 department, about 4% of Type 1 attendances; no breakdown by department type.
+- Cowling et al. 2014 BJGP, doi 10.3399/bjgp14X680533 (full text, PMC4073729). GPPS 2012/13: 1.6% of respondents went
+  to A&E or a walk-in centre after failing to get a convenient appointment on their last attempt. Ratio 0.0167 A&E
+  per GP consultation x 345.6m consultations (extrapolated) = 5.77m, 26.5% of 21.7m unplanned attendances of all
+  types (sensitivity 17.5-37.2%). Assumes the last attempt is representative and A&E propensity independent of how
+  often people try. Authors: exploratory; "does not necessarily follow that ensuring timely access will reduce the
+  occurrence of A&E attendances"; better access could induce demand.
+- Cowling et al. 2018 BMJ Qual Saf (abstract): 8,124 practices 2011/12-2013/14; 1 SD (9 points) better appointment
+  experience -> 1.8% fewer A&E visits (301,174 a year); "may only have modest effects".
+- Doc updated with these, the 40% origin (Keogh 2013 "discharged requiring no treatment") and TBI/IPPR.
+
+### ICB analysis: continuity and GP partners added to the write-up
+Continuity (GPPS sees preferred clinician) was already in ed_icb_access.py but left out of the doc: r -0.06,
+adjusted +0.04 SD (-0.26 to +0.34), p 0.81. Added partner measures from gp_composition_mar25.csv (practice
+partner FTE; qualified GP FTE = partner + salaried + locum): partner FTE per 10,000 (ICB mean 2.48, range
+1.88-3.11) r -0.14, adjusted -0.09 (-0.52 to +0.34), p 0.70; partners' share of qualified GP FTE (mean 55.7%,
+range 40-69%) r -0.07, adjusted -0.08 (-0.41 to +0.24), p 0.62. Existing results unchanged (max diff 0.0).
+ICB demand measures from cloud telephony added (Jan-May 2025, practices reporting all 5 months: 2,869, 47% of
+registered patients): inbound calls per 1,000 a month (ICB mean 620, range 454-851) r +0.08, adjusted -0.04
+(-0.53 to +0.46) p 0.88; abandoned in queue per 1,000 (mean 54) r +0.15, adjusted +0.15 (-0.16 to +0.47) p 0.34;
+abandoned % of inbound (mean 8.8%, range 7.0-11.4) r +0.11, adjusted +0.15 (-0.14 to +0.45) p 0.31.
+
+## Practice-level capacity vs A&E-after-failing: re-run (10 Dec 2026)
+
+Script: `scripts/practice_capacity_ae_fail.py`. Output: `data/ed_icb/practice_capacity_ae_fail.csv`, `run_output_practice_capacity.txt`.
+WLS weighted by list size, HC1, all variables z-scored; `y ~ same_day_share + appts_per_head + imd + pct65plus + rural + nonwhite_pct`.
+
+| Outcome | n | same-day share | capacity (appts/head) |
+|---|---|---|---|
+| ae_pop (went to A&E after failing, % of all respondents; mean 0.79%) | 4,669 | -0.031 (p 0.09) | -0.027 (-0.069 to +0.016, p 0.22) |
+| ae_after_fail (% of those failing; mean 6.41%) | 4,902 | -0.048 (p 0.008) | +0.011 (p 0.59) |
+| contact_fail | 5,719 | +0.044 (p 0.009) | -0.075 (-0.116 to -0.034, p < 0.001) |
+| pt_same_day | 5,980 | -0.123 (p < 0.001) | +0.106 (+0.068 to +0.144, p < 0.001) |
+
+Sensitivity of capacity -> ae_pop: all controls weighted -0.027 (p 0.22), unweighted -0.053 (p 0.001); IMD only -0.108 / -0.111 (p < 0.001).
+**The 7 Jul figure (-0.070, p < 0.001) was not reproduced: the association depends on weighting and controls (mostly confounded by deprivation).** Capacity is robustly associated with fewer failed contacts and more same-day appointments. Reported in the doc's ICB section with these caveats.
+
+## Mackey claim: A&E +6% in Sept 2026 "related to better access to primary care" (10 Dec 2026)
+
+Reported (secondary source; PAC transcript not reachable from session): Sir Jim Mackey told the Public Accounts
+Committee urgent demand was ~6% higher in Sept 2026 than Sept 2025, "We think it's related to better access to primary care."
+`scripts/gp_vs_ae_yoy.py` -> `data/mackey/`. Type 1 YoY (NHSE commentary, per calendar day) vs GPAD YoY per working day:
+Feb26 2.1 vs 4.2; Mar26 1.9 vs 3.5; Apr26 3.0 vs 6.1; Aug26 3.8 vs 6.1; Sep26 6.0 vs 6.4 (same-day 8.6).
+Emergency admissions flat (-1.6 to +0.5%). GP growth similar in Apr/Aug/Sep but A&E growth 3.0/3.8/6.0.
+ECDS 2025-26: 5.6% of attendances "referred by member of primary health care team" -> GP referrals growing 6%
+would add ~0.3 pp of A&E growth; to explain 6% alone they would have to roughly double. Caveat: patients told by
+their GP to go to A&E may be recorded as self-referred.
+Primary sources for the claim (from AMC's essay "GP access, neighbourhood care and hospital demand", Nov 2026):
+PAC 2 Nov 2026 Q35-37 https://committees.parliament.uk/oralevidence/18224/html/ ("We think that it is related to better
+access to primary care" ... "we cannot say for definite what it is"; Q37: no evidence of disproportionate growth in hospital
+care relative to volume growth in primary care and 111); PAC 16 Nov 2026 Q92 https://committees.parliament.uk/oralevidence/18308/html/
+("largely driven by better primary care access"). Essay's referral arithmetic (5.1% GP-referred, appts 33.1m -> 35.1m,
+~7,100 of 134,521 extra attendances, ~5%) agrees with ours (5.6% share, ~0.3 pp of 6%). Essay adds Jan 2026: Type 1 +5.6%,
+Type 1 admissions -1.2%; GPAD Jan 2026 +4.1% per working day.
+ICB test (scripts/gp_ae_growth_icb.py, data/mackey/run_output_icb.txt): Sept 2025 -> Sept 2026, 42 ICBs (pre-2026
+boundaries; GP sub-ICBs mapped back), 120 Type 1 providers in both years, RVJ merged into RA7 (Bristol NHS FT).
+Like-for-like Type 1 +6.5% (incl. booked +6.0%). GP appointment growth by ICB 2.2-13.4%. A&E Type 1 growth vs GP
+growth: r -0.00, slope -0.04 pp per pp (95% CI -0.57 to +0.48), p 0.87; vs same-day growth r +0.09, slope +0.04
+(-0.20 to +0.28); Type 1 incl. booked: r +0.02 / +0.13, slopes 0.00 / +0.07, all CIs span 0. All-types outcome gave
++0.90 (p 0.03) but is an artefact of UTCs transferring from unmapped independent providers into trusts (Nottingham,
+Birmingham, SE London, Warrington) - not valid. No between-ICB support for GP-access-driven A&E growth.
+ECDS by age (scripts/ecds_age_growth.py): Type 1&2 age shares Sept 2025 (supplementary) vs Sept 2026 (Activity file),
+applied to +6.0% MSitAE Type 1 growth. Implied growth: 0-4 +9.2%, 5-14 +11.7%, 15-24 +10.6%, 25-44 +5.8%, 45-64 +5.5%,
+65-79 +3.2%, 80+ -0.2%. Under-25s are 29% of attendances but ~50% of the rise; 65+ ~8%. Caveats: provider cohorts
+differ between files; ECDS admitted counts not comparable (2026 file -17% vs flat MSitAE admissions); chief complaint
+groups redefined in 2026.
+
+## 2026-12-10: correction to the 40% figure paragraph
+
+The doc and page said the Keogh 2013 "discharged requiring no treatment" count "includes patients who were investigated to exclude serious illness". That is not established. The figure matches the treatment field of the A&E record, whose codes include observation and ECG as treatments as well as "advice/guidance only" and "none"; whether an investigated patient is in the 40% depends on how the department coded the attendance. The review reported 40% discharged with no treatment required and said many could have been helped closer to home; it did not count unnecessary attendances. Added the stricter national count from McHale et al. 2013 (11.7% of 15.06 million attendances in 2011-12: self-referred, no investigation, no treatment or advice only, discharged home). Source of the correction: a separate check of the review wording (via a later paper quoting it), the HES A&E code list and McHale et al. read in full.

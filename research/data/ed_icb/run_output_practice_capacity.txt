@@ -1,0 +1,11 @@
+      outcome     term    n   beta  ci_lo  ci_hi     p
+       ae_pop    share 4669 -0.031 -0.067  0.005 0.090
+       ae_pop capacity 4669 -0.027 -0.069  0.016 0.217
+ae_after_fail    share 4902 -0.048 -0.084 -0.012 0.008
+ae_after_fail capacity 4902  0.011 -0.030  0.052 0.591
+ contact_fail    share 5719  0.044  0.011  0.077 0.009
+ contact_fail capacity 5719 -0.075 -0.116 -0.034 0.000
+  pt_same_day    share 5980 -0.123 -0.155 -0.090 0.000
+  pt_same_day capacity 5980  0.106  0.068  0.144 0.000
+
+means: ae_pop 0.79%, ae_after_fail 6.41%, appts per head per year 493.33 (sd 140.73)
