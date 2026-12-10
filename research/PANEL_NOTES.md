@@ -1897,3 +1897,12 @@ Keeping OC open does not reduce the next-day catch-up; holiday submissions add t
 Tuesday demand. Open practices are mostly low-OC-use (9% of contacts) and their suppliers vary (PATCHS, Silicon
 Practice, Blinx ~22-26% open; Accurx and TPP ~9%; eConsult 2%), consistent with OC simply left switched on.
 Only 92 practices were open on all 4 holidays. Observational: practices choose whether to stay open.
+
+### Scale of each service (for the write-up)
+Typical volumes used to show that equal percentages are very different numbers:
+GPAD appointments 1.48m a weekday, same-day 655k (Apr 2025-Mar 2026, national sum of gpad_daily_subicb.parquet,
+weekdays with >800k); CBT inbound calls 1.49m a weekday across 4,902 practices, Monday 1.91m (Mar 2026); OC
+submissions 433k a weekday across 6,025 practices (Mar 2026); UKHSA 111 triaged calls 50k, OOH 25k, sentinel ED 35k
+(Tue-Fri medians of the bulletin dailies); Type 1 A&E England 1.35m a month, about 45k a day (Jan-May 2025).
+GP appointments are about 33 per Type 1 attendance. A 24% Tuesday-after-BH rise in CBT calls is about 360k calls,
+8x a day's Type 1 A&E; 1% of those as A&E attendances would be +8% A&E, against SD 2.5%.
