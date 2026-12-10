@@ -81,6 +81,27 @@ def gp_monday():
     return g.reset_index(), miss
 
 
+GP2526 = ["all_mon_idx", "sameday_mon_idx", "gp_sameday_mon_idx", "mon_sameday_share", "sameday_share"]
+
+
+def gp_monday_2526():
+    """Matched-year GP measures (gp_dow_2526.py), sub-ICB -> the 42 2025 ICBs.
+    The Oct 2026 GPAD edition labels all history with April 2026 geography; U2G6B
+    (Thames Valley ICB in 2026) is the former Frimley sub-ICB D4U1Y (absent from the file),
+    so it is mapped to Frimley - approximate where 2026 boundary changes moved practices."""
+    m = json.load(open(f"{D}/fingertips_icb_to_subicb.json"))
+    n = {a["Code"]: a["Name"].strip() for a in json.load(open(f"{D}/fingertips_subicb_names.json"))}
+    ods2ons = {re.search(r"- (\w+)$", v).group(1): k for k, v in n.items() if re.search(r"- (\w+)$", v)}
+    s2i = {s: i for i, ss in m.items() for s in ss}
+    s = pd.read_csv(f"{D}/gp_dow_2526_subicb.csv")
+    s["icb_ons"] = s.SUB_ICB_LOCATION_CODE.map(ods2ons).map(s2i)
+    s.loc[s.SUB_ICB_LOCATION_CODE == "U2G6B", "icb_ons"] = "E54000034"
+    assert s.icb_ons.notna().all(), s[s.icb_ons.isna()]
+    g = s.groupby("icb_ons").apply(
+        lambda d: pd.Series({c: np.average(d[c], weights=d.appts_year) for c in GP2526}), include_groups=False)
+    return g.reset_index()
+
+
 def fit(df, y, x, covs="imd_score + pct65plus + rural"):
     d = df.dropna(subset=[x, y])
     z = d.assign(yy=(d[y] - d[y].mean()) / d[y].std(), xz=(d[x] - d[x].mean()) / d[x].std())
@@ -94,7 +115,8 @@ def main():
     ed, cov = ed_side()
     mon, miss = gp_monday()
     gp = load_gp()
-    df = ed.merge(mon, on="icb_ons", how="left").merge(gp, on="icb_key", how="left")
+    df = (ed.merge(mon, on="icb_ons", how="left").merge(gp_monday_2526(), on="icb_ons", how="left")
+          .merge(gp, on="icb_key", how="left"))
     assert df.list_size.notna().all(), df[df.list_size.isna()].icb_key.tolist()
     df["ed_self_per1k"] = df.ed_self / df.list_size * 1000
     df["ed_total_per1k"] = df.ed_total / df.list_size * 1000
@@ -110,7 +132,17 @@ def main():
           f"range {df.ed_self_per1k.min():.0f}-{df.ed_self_per1k.max():.0f}; "
           f"self share {df.ed_self_share.mean():.1f}%\n")
 
+    print(f"GP 2025-26 (matched year): appointments Monday index mean {df.all_mon_idx.mean():.3f}, "
+          f"same-day {df.sameday_mon_idx.mean():.3f}, GP same-day {df.gp_sameday_mon_idx.mean():.3f}\n")
+
     rows = []
+    for x in GP2526:
+        rows.append({**fit(df, "ed_mon_idx", x), "gp_period": "2025-26"})
+        rows.append({**fit(df[df.icb_code != "QT1"], "ed_mon_idx", x), "outcome": "ed_mon_idx_exQT1",
+                     "gp_period": "2025-26"})
+        nl = df[(df.london < 0.5) & (df.icb_code != "QT1")]
+        rows.append({**fit(nl, "ed_mon_idx", x), "outcome": "ed_mon_idx_exQT1_exLondon",
+                     "gp_period": "2025-26"})
     # QT1 (Nottingham & Notts): Sherwood Forest (RK5) records fewer Monday than Tuesday
     # arrivals, unlike every other trust -> likely recording artefact; sensitivity excludes it.
     for x in ["calls_idx", "appts_idx", "sameday_idx", "flex_gap", "ans_gap_pp"]:

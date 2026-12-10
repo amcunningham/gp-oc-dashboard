@@ -4,33 +4,50 @@ ED Monday index (Mon / mean Tue-Fri): mean 1.102, range 0.999-1.153
 GP calls Monday index mean 1.426; appointments 1.148; flex gap 0.278
 Self-referred ED per 1,000/yr: mean 236, range 122-348; self share 67.4%
 
-         outcome             measure  n      r     p  beta_adj  ci_lo  ci_hi  p_adj
-      ed_mon_idx           calls_idx 41 -0.024 0.883    -0.041 -0.244  0.162  0.692
-ed_mon_idx_exQT1           calls_idx 40  0.010 0.953    -0.028 -0.273  0.217  0.823
-      ed_mon_idx           appts_idx 41  0.086 0.595    -0.005 -0.155  0.144  0.943
-ed_mon_idx_exQT1           appts_idx 40  0.095 0.562    -0.026 -0.241  0.188  0.810
-      ed_mon_idx         sameday_idx 41  0.322 0.040     0.090 -0.147  0.327  0.456
-ed_mon_idx_exQT1         sameday_idx 40  0.521 0.001     0.251  0.034  0.469  0.024
-      ed_mon_idx            flex_gap 41 -0.062 0.701    -0.037 -0.230  0.155  0.705
-ed_mon_idx_exQT1            flex_gap 40 -0.033 0.838    -0.014 -0.245  0.217  0.908
-      ed_mon_idx          ans_gap_pp 41 -0.022 0.892     0.127 -0.213  0.466  0.464
-ed_mon_idx_exQT1          ans_gap_pp 40 -0.179 0.270     0.005 -0.275  0.285  0.971
-   ed_self_per1k access_satisfaction 42  0.136 0.391     0.275 -0.107  0.656  0.158
-   ed_self_share access_satisfaction 42  0.097 0.543     0.170 -0.207  0.548  0.376
-   ed_self_per1k          phone_easy 42  0.150 0.345     0.186 -0.144  0.516  0.269
-   ed_self_share          phone_easy 42  0.077 0.626     0.096 -0.245  0.436  0.581
-   ed_self_per1k        contact_fail 42 -0.109 0.493    -0.354 -0.702 -0.006  0.046
-   ed_self_share        contact_fail 42 -0.082 0.604    -0.191 -0.545  0.163  0.290
-   ed_self_per1k              ae_pop 42  0.089 0.573     0.002 -0.337  0.342  0.990
-   ed_self_share              ae_pop 42  0.121 0.446     0.198 -0.190  0.585  0.317
-   ed_self_per1k        appts_percap 42 -0.006 0.970    -0.182 -0.635  0.271  0.431
-   ed_self_share        appts_percap 42 -0.097 0.541    -0.241 -0.678  0.196  0.279
-   ed_self_per1k            sd_share 42  0.104 0.511     0.060 -0.337  0.458  0.766
-   ed_self_share            sd_share 42 -0.051 0.749    -0.093 -0.528  0.343  0.677
-   ed_self_per1k           gp_per10k 42  0.229 0.144     0.148 -0.278  0.573  0.496
-   ed_self_share           gp_per10k 42  0.080 0.613     0.084 -0.310  0.478  0.676
-   ed_self_per1k         oc_rate_12m 42 -0.037 0.815     0.121 -0.279  0.520  0.554
-   ed_self_share         oc_rate_12m 42 -0.246 0.116    -0.246 -0.660  0.168  0.244
+GP 2025-26 (matched year): appointments Monday index mean 1.121, same-day 1.316, GP same-day 1.349
+
+                  outcome             measure  n      r     p  beta_adj  ci_lo  ci_hi  p_adj gp_period
+               ed_mon_idx         all_mon_idx 42  0.033 0.835    -0.033 -0.176  0.109  0.645   2025-26
+         ed_mon_idx_exQT1         all_mon_idx 41  0.067 0.679    -0.019 -0.215  0.177  0.849   2025-26
+ed_mon_idx_exQT1_exLondon         all_mon_idx 36 -0.001 0.993    -0.032 -0.272  0.208  0.793   2025-26
+               ed_mon_idx     sameday_mon_idx 42  0.384 0.012     0.171  0.012  0.331  0.035   2025-26
+         ed_mon_idx_exQT1     sameday_mon_idx 41  0.515 0.001     0.237  0.008  0.467  0.043   2025-26
+ed_mon_idx_exQT1_exLondon     sameday_mon_idx 36  0.339 0.043     0.189 -0.062  0.441  0.140   2025-26
+               ed_mon_idx  gp_sameday_mon_idx 42  0.436 0.004     0.226  0.034  0.418  0.021   2025-26
+         ed_mon_idx_exQT1  gp_sameday_mon_idx 41  0.592 0.000     0.317  0.040  0.594  0.025   2025-26
+ed_mon_idx_exQT1_exLondon  gp_sameday_mon_idx 36  0.455 0.005     0.281 -0.054  0.617  0.101   2025-26
+               ed_mon_idx   mon_sameday_share 42 -0.101 0.524     0.132 -0.074  0.338  0.208   2025-26
+         ed_mon_idx_exQT1   mon_sameday_share 41 -0.179 0.264     0.123 -0.135  0.382  0.350   2025-26
+ed_mon_idx_exQT1_exLondon   mon_sameday_share 36 -0.083 0.632     0.151 -0.158  0.460  0.339   2025-26
+               ed_mon_idx       sameday_share 42 -0.166 0.293     0.087 -0.106  0.280  0.376   2025-26
+         ed_mon_idx_exQT1       sameday_share 41 -0.257 0.105     0.070 -0.180  0.320  0.582   2025-26
+ed_mon_idx_exQT1_exLondon       sameday_share 36 -0.141 0.412     0.098 -0.201  0.396  0.522   2025-26
+               ed_mon_idx           calls_idx 41 -0.024 0.883    -0.041 -0.244  0.162  0.692       NaN
+         ed_mon_idx_exQT1           calls_idx 40  0.010 0.953    -0.028 -0.273  0.217  0.823       NaN
+               ed_mon_idx           appts_idx 41  0.086 0.595    -0.005 -0.155  0.144  0.943       NaN
+         ed_mon_idx_exQT1           appts_idx 40  0.095 0.562    -0.026 -0.241  0.188  0.810       NaN
+               ed_mon_idx         sameday_idx 41  0.322 0.040     0.090 -0.147  0.327  0.456       NaN
+         ed_mon_idx_exQT1         sameday_idx 40  0.521 0.001     0.251  0.034  0.469  0.024       NaN
+               ed_mon_idx            flex_gap 41 -0.062 0.701    -0.037 -0.230  0.155  0.705       NaN
+         ed_mon_idx_exQT1            flex_gap 40 -0.033 0.838    -0.014 -0.245  0.217  0.908       NaN
+               ed_mon_idx          ans_gap_pp 41 -0.022 0.892     0.127 -0.213  0.466  0.464       NaN
+         ed_mon_idx_exQT1          ans_gap_pp 40 -0.179 0.270     0.005 -0.275  0.285  0.971       NaN
+            ed_self_per1k access_satisfaction 42  0.136 0.391     0.275 -0.107  0.656  0.158       NaN
+            ed_self_share access_satisfaction 42  0.097 0.543     0.170 -0.207  0.548  0.376       NaN
+            ed_self_per1k          phone_easy 42  0.150 0.345     0.186 -0.144  0.516  0.269       NaN
+            ed_self_share          phone_easy 42  0.077 0.626     0.096 -0.245  0.436  0.581       NaN
+            ed_self_per1k        contact_fail 42 -0.109 0.493    -0.354 -0.702 -0.006  0.046       NaN
+            ed_self_share        contact_fail 42 -0.082 0.604    -0.191 -0.545  0.163  0.290       NaN
+            ed_self_per1k              ae_pop 42  0.089 0.573     0.002 -0.337  0.342  0.990       NaN
+            ed_self_share              ae_pop 42  0.121 0.446     0.198 -0.190  0.585  0.317       NaN
+            ed_self_per1k        appts_percap 42 -0.006 0.970    -0.182 -0.635  0.271  0.431       NaN
+            ed_self_share        appts_percap 42 -0.097 0.541    -0.241 -0.678  0.196  0.279       NaN
+            ed_self_per1k            sd_share 42  0.104 0.511     0.060 -0.337  0.458  0.766       NaN
+            ed_self_share            sd_share 42 -0.051 0.749    -0.093 -0.528  0.343  0.677       NaN
+            ed_self_per1k           gp_per10k 42  0.229 0.144     0.148 -0.278  0.573  0.496       NaN
+            ed_self_share           gp_per10k 42  0.080 0.613     0.084 -0.310  0.478  0.676       NaN
+            ed_self_per1k         oc_rate_12m 42 -0.037 0.815     0.121 -0.279  0.520  0.554       NaN
+            ed_self_share         oc_rate_12m 42 -0.246 0.116    -0.246 -0.660  0.168  0.244       NaN
 
 Context only explains R2 = 0.16 of self-referral rate
 

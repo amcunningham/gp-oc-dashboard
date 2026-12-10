@@ -1681,3 +1681,14 @@ five tests and outlier-dependent; could be shared Monday need rather than displa
 HYPOTHESIS only.
 Self-referral: attendance-source coding differs wildly by trust (many code 0% "Referred by
 self" and use the procedure code; "Not known" varies) -> not comparable; dropped as outcome.
+
+### Matched-year update (10 Dec 2026)
+GPAD daily Oct-26 edition (AMC Drive) -> `scripts/gp_dow_2526.py` -> GP Monday indices Apr 2025–
+Mar 2026 (44 complete non-bank-holiday weeks), sub-ICB -> 42 ICBs (U2G6B = former Frimley D4U1Y,
+approximate). GP appts Monday index 1.12, same-day 1.32, GP same-day 1.35; ED 1.10.
+ED Monday index vs GP same-day Monday index: r +0.38 (adj beta +0.17, p 0.035); ex-Notts r +0.52
+(adj p 0.043); GP same-day: r +0.44 (adj +0.23, p 0.021), ex-Notts r +0.59 (adj p 0.025),
+ex-Notts ex-London r +0.46 (adj p 0.10). Total appointments Monday index and same-day SHARE
+unrelated. So: replicated with matched year — where GP same-day bookings surge more on Mondays,
+ED Monday peaks are larger; total GP capacity flex is not related. Cannot separate shared Monday
+acute need from overflow with these data. Treat as robust association, mechanism open.
