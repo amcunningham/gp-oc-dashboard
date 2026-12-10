@@ -1836,3 +1836,25 @@ Sat 1.52, Sun 1.33. Sentinel providers; contacts include phone consultations.
 Bank holiday demand goes to GP OOH (a BH Monday looks like a Saturday for OOH), not ED, matching the Scottish
 NHS 24/OOH analysis. On the Tuesday after, OOH stays slightly raised, presumably that evening's overflow from
 the in-hours catch-up. Christmas Day is quiet for every service.
+
+### NHS 111 (UKHSA remote health advice), 2025 bank holidays
+
+`scripts/extract_ukhsa_111.py` -> `data/ed_icb/ukhsa_111_daily.csv` (triaged calls, completed 111 online
+assessments; 2025 weeks 16, 17, 19, 22, 35, 50-52). `ed_bank_holidays_ooh.py` now covers OOH and 111 ->
+`ooh_111_bank_holidays_2025.csv` (replaces `ooh_bank_holidays_2025.csv`). The 111 normal pattern comes from
+December weeks only (8-21 Dec): calls Mon 1.17, Sat 1.54, Sun 1.33 x Tue-Fri, almost identical to GP OOH.
+
+| | ED | GP OOH | 111 calls | 111 online |
+|---|---|---|---|---|
+| Monday BHs (4) | 0.83-0.87 | 1.26-1.30 | 1.28-1.31 (+15k to +18k) | 0.82-0.97 |
+| Tuesday after | 0.98-1.03 | 1.07-1.08 | 1.05-1.09 | 1.01-1.16 |
+| Weekend after | 0.96-1.00 | 0.85-0.97 | 0.86-0.95 | 0.73-0.97 |
+| Good Friday | 0.97 | 1.65 | 1.70 (+34k) | 1.48 |
+| Christmas Day | 0.70 | 0.88 | 0.93 | 0.69 |
+| Boxing Day | 0.95 | 1.58 | 1.61 (+31k) | 1.34 |
+| Sat 27 Dec | 1.11 | 1.24 | 1.21 | 1.51 |
+
+On a BH Monday, 111 triaged calls rise by about 16k and OOH contacts by about 8k, while sentinel ED falls by about 5-6k.
+111 online assessments don't rise on BH Mondays (their normal Monday is already high), but do on Good Friday and
+Boxing Day. The weekend after a BH is quiet for 111 and OOH, so some demand is brought forward. Closure demand goes
+to 111 and then OOH, as in Scotland (NHS 24 -> PC OOH).
