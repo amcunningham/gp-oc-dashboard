@@ -77,3 +77,9 @@ exclude:
   - "research/data/xsec_master.parquet"
   - "research/data/xsec_master_2026.csv"
   - "research/data/xsec_master_rebuilt.csv"
+  # GP access and A&E analysis (research/gp-access-ae.html): raw inputs no page loads
+  - research/data/iuc
+  - research/data/mackey
+  - "research/data/ed_icb/ecds_national_tables_2526.xlsx"
+  - "research/data/panel/oc_daytime_2026-08.parquet"
+  - "research/data/panel/oc_daytime_2026-09.parquet"
