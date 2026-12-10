@@ -1662,3 +1662,22 @@ Cornwall/Staffs low rates = boundary flows + Type 3-heavy configuration, not dat
 Power: n=42 detects only r ≳ 0.3; literature effects (~2%, Parkinson 2021) are far smaller.
 Next: monthly within-ICB panel (needs remaining 2025–26 A&E files; suffixed URLs) and GPAD
 monthly by ICB; or OHID trust catchments to fix attribution.
+
+## ICB: GP Monday squeeze vs ED Monday peak; self-referral (added 10 Dec 2026)
+
+Script `scripts/ed_icb_dow.py`; output `data/ed_icb/run_output_dow.txt`. ED: ECDS Provider
+Level Analysis 2025-26 (AMC download; extract `ecds_2526_provider_dow_source.csv`), day of
+arrival by provider (all dept types), acute trusts -> ICB (88% of attendances). GP: June 2026
+sub-ICB Monday measures (monday/appts_subicb_jun26.csv) -> ICB weighted by Tue-Fri calls.
+YEAR MISMATCH (ED 2025-26 vs GP Jun 2026) — matched GPAD daily 2025-26 build pending
+(Drive files need link-sharing).
+
+ED Monday index (Mon / mean Tue-Fri) = 1.10 (range 1.08-1.15) vs GP calls 1.43, appts 1.15:
+the Monday GP surge is NOT mirrored by an equivalent ED surge. London lowest, rural/coastal
+highest. Notts 0.999 = Sherwood Forest (RK5) Monday < Tuesday, likely recording artefact.
+Across ICBs: calls, appts, flex gap, answering gap unrelated to ED Monday index. GP same-day
+Monday index: r +0.32 all ICBs (adj ns); ex-Notts r +0.52, adj beta +0.25 (p 0.024) — one of
+five tests and outlier-dependent; could be shared Monday need rather than displacement.
+HYPOTHESIS only.
+Self-referral: attendance-source coding differs wildly by trust (many code 0% "Referred by
+self" and use the procedure code; "Not known" varies) -> not comparable; dropped as outcome.

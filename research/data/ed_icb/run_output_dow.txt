@@ -1,0 +1,80 @@
+ECDS 2025-26: 88.0% of provider attendances at acute trusts mapped to ICB; ICBs 42
+Sub-ICBs unmapped for GP Monday measures: ['U2G6B']
+ED Monday index (Mon / mean Tue-Fri): mean 1.102, range 0.999-1.153
+GP calls Monday index mean 1.426; appointments 1.148; flex gap 0.278
+Self-referred ED per 1,000/yr: mean 236, range 122-348; self share 67.4%
+
+         outcome             measure  n      r     p  beta_adj  ci_lo  ci_hi  p_adj
+      ed_mon_idx           calls_idx 41 -0.024 0.883    -0.041 -0.244  0.162  0.692
+ed_mon_idx_exQT1           calls_idx 40  0.010 0.953    -0.028 -0.273  0.217  0.823
+      ed_mon_idx           appts_idx 41  0.086 0.595    -0.005 -0.155  0.144  0.943
+ed_mon_idx_exQT1           appts_idx 40  0.095 0.562    -0.026 -0.241  0.188  0.810
+      ed_mon_idx         sameday_idx 41  0.322 0.040     0.090 -0.147  0.327  0.456
+ed_mon_idx_exQT1         sameday_idx 40  0.521 0.001     0.251  0.034  0.469  0.024
+      ed_mon_idx            flex_gap 41 -0.062 0.701    -0.037 -0.230  0.155  0.705
+ed_mon_idx_exQT1            flex_gap 40 -0.033 0.838    -0.014 -0.245  0.217  0.908
+      ed_mon_idx          ans_gap_pp 41 -0.022 0.892     0.127 -0.213  0.466  0.464
+ed_mon_idx_exQT1          ans_gap_pp 40 -0.179 0.270     0.005 -0.275  0.285  0.971
+   ed_self_per1k access_satisfaction 42  0.136 0.391     0.275 -0.107  0.656  0.158
+   ed_self_share access_satisfaction 42  0.097 0.543     0.170 -0.207  0.548  0.376
+   ed_self_per1k          phone_easy 42  0.150 0.345     0.186 -0.144  0.516  0.269
+   ed_self_share          phone_easy 42  0.077 0.626     0.096 -0.245  0.436  0.581
+   ed_self_per1k        contact_fail 42 -0.109 0.493    -0.354 -0.702 -0.006  0.046
+   ed_self_share        contact_fail 42 -0.082 0.604    -0.191 -0.545  0.163  0.290
+   ed_self_per1k              ae_pop 42  0.089 0.573     0.002 -0.337  0.342  0.990
+   ed_self_share              ae_pop 42  0.121 0.446     0.198 -0.190  0.585  0.317
+   ed_self_per1k        appts_percap 42 -0.006 0.970    -0.182 -0.635  0.271  0.431
+   ed_self_share        appts_percap 42 -0.097 0.541    -0.241 -0.678  0.196  0.279
+   ed_self_per1k            sd_share 42  0.104 0.511     0.060 -0.337  0.458  0.766
+   ed_self_share            sd_share 42 -0.051 0.749    -0.093 -0.528  0.343  0.677
+   ed_self_per1k           gp_per10k 42  0.229 0.144     0.148 -0.278  0.573  0.496
+   ed_self_share           gp_per10k 42  0.080 0.613     0.084 -0.310  0.478  0.676
+   ed_self_per1k         oc_rate_12m 42 -0.037 0.815     0.121 -0.279  0.520  0.554
+   ed_self_share         oc_rate_12m 42 -0.246 0.116    -0.246 -0.660  0.168  0.244
+
+Context only explains R2 = 0.16 of self-referral rate
+
+ICBs by ED Monday index:
+icb_code                                                     icb_key  ed_mon_idx  calls_idx  appts_idx  flex_gap  ans_gap_pp  ed_self_per1k  ed_self_share  access_satisfaction
+     QT6                    NHS CORNWALL AND THE ISLES OF SCILLY ICB       1.153      1.364      1.138     0.227      -6.152        234.288         62.123               71.813
+     QVV                                              NHS DORSET ICB       1.132      1.430      1.168     0.262      -7.749        289.534         73.488               76.137
+     QGH                    NHS HEREFORDSHIRE AND WORCESTERSHIRE ICB       1.129      1.441      1.156     0.285      -7.087        228.885         65.242               76.598
+     QUE                     NHS CAMBRIDGESHIRE AND PETERBOROUGH ICB       1.128      1.410      1.166     0.244      -5.719        275.734         64.698               68.525
+     QM7                        NHS HERTFORDSHIRE AND WEST ESSEX ICB       1.127      1.442      1.151     0.292      -6.888        206.525         78.572               68.113
+     QHM                        NHS NORTH EAST AND NORTH CUMBRIA ICB       1.127      1.448      1.116     0.332      -7.032        324.729         64.258               72.943
+     QR1                                     NHS GLOUCESTERSHIRE ICB       1.124      1.419      1.160     0.258      -7.332        159.493         82.473               74.400
+     QJK                                               NHS DEVON ICB       1.120      1.355      1.169     0.187      -5.285        267.261         60.914               74.559
+     QYG                             NHS CHESHIRE AND MERSEYSIDE ICB       1.117      1.392      1.140     0.252      -5.334        266.022         72.109               69.964
+     QOC                      NHS SHROPSHIRE, TELFORD AND WREKIN ICB       1.117      1.556      1.175     0.381     -10.079        215.270         72.183               68.804
+     QU9     NHS BUCKINGHAMSHIRE, OXFORDSHIRE AND BERKSHIRE WEST ICB       1.115      1.388      1.154     0.233      -3.503        130.787         53.432               70.076
+     QMM                                 NHS NORFOLK AND WAVENEY ICB       1.114      1.483      1.128     0.355      -8.519        187.829         59.767               73.301
+     QNC                    NHS STAFFORDSHIRE AND STOKE-ON-TRENT ICB       1.110      1.463      1.217     0.246      -6.166        136.384         55.298               72.742
+     QF7                                     NHS SOUTH YORKSHIRE ICB       1.107      1.467      1.152     0.315      -7.794        315.902         71.081               69.979
+     QJ2                                NHS DERBY AND DERBYSHIRE ICB       1.106      1.414      1.117     0.297      -7.045        270.933         71.481               67.410
+     QH8                                 NHS MID AND SOUTH ESSEX ICB       1.105      1.409      1.134     0.275      -5.561        269.879         84.103               66.538
+     QOX NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE ICB       1.104      1.425      1.108     0.317      -5.649        178.428         56.767               73.900
+     QWO                                      NHS WEST YORKSHIRE ICB       1.103      1.441      1.147     0.294      -7.518        274.483         78.367               69.498
+     QJM                                        NHS LINCOLNSHIRE ICB       1.103      1.406      1.166     0.241      -7.096        176.081         64.403               68.352
+     QRL                         NHS HAMPSHIRE AND ISLE OF WIGHT ICB       1.102      1.413      1.120     0.293      -7.318        171.744         54.575               67.142
+     QOP                                  NHS GREATER MANCHESTER ICB       1.100      1.374      1.123     0.251      -4.883        308.818         73.296               71.758
+     QJG                        NHS SUFFOLK AND NORTH EAST ESSEX ICB       1.100      1.424      1.140     0.284      -7.625        268.127         66.782               73.116
+     QWE                                   NHS SOUTH WEST LONDON ICB       1.099      1.392      1.146     0.246      -4.641        270.273         73.330               75.022
+     QE1                        NHS LANCASHIRE AND SOUTH CUMBRIA ICB       1.099      1.459      1.146     0.313      -6.396        260.094         74.018               72.487
+     QNX                                              NHS SUSSEX ICB       1.098      1.429      1.121     0.308      -8.590        210.234         69.566               69.391
+     QOQ                          NHS HUMBER AND NORTH YORKSHIRE ICB       1.097      1.441      1.159     0.281      -7.275        233.730         69.371               71.983
+     QUY   NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE ICB       1.097      1.391      1.120     0.271      -6.377        193.711         64.628               69.731
+     QHG               NHS BEDFORDSHIRE, LUTON AND MILTON KEYNES ICB       1.097      1.387      1.159     0.229      -5.891        270.748         74.566               60.143
+     QKS                                     NHS KENT AND MEDWAY ICB       1.096      1.398      1.133     0.264      -6.178        307.966         70.075               63.349
+     QXU                                   NHS SURREY HEARTLANDS ICB       1.096      1.403      1.149     0.254      -6.497        122.487         44.460               72.523
+     QSL                                            NHS SOMERSET ICB       1.094      1.404      1.182     0.222      -4.637        325.235         73.621               73.344
+     QK1               NHS LEICESTER, LEICESTERSHIRE AND RUTLAND ICB       1.093      1.433      1.117     0.315      -6.348        159.219         68.177               64.434
+     QPM                                    NHS NORTHAMPTONSHIRE ICB       1.092      1.445      1.173     0.271      -8.110        197.035         61.841               62.732
+     QWU                           NHS COVENTRY AND WARWICKSHIRE ICB       1.091      1.466      1.205     0.262      -5.984        347.514         83.913               75.398
+     QHL                             NHS BIRMINGHAM AND SOLIHULL ICB       1.089      1.639      1.131     0.508     -11.878        164.600         54.390               62.373
+     QUA                                       NHS BLACK COUNTRY ICB       1.088      1.482      1.183     0.299      -7.409        303.800         57.644               63.967
+     QNQ                                             NHS FRIMLEY ICB       1.083        NaN        NaN       NaN         NaN        226.183         64.088               65.529
+     QKK                                   NHS SOUTH EAST LONDON ICB       1.080      1.360      1.148     0.213      -2.988        195.698         57.269               67.836
+     QMF                                   NHS NORTH EAST LONDON ICB       1.080      1.394      1.132     0.263      -5.488        166.685         61.854               64.272
+     QMJ                                NHS NORTH CENTRAL LONDON ICB       1.079      1.355      1.147     0.207      -3.844        298.090         74.111               68.657
+     QRV                                   NHS NORTH WEST LONDON ICB       1.078      1.371      1.115     0.256      -4.269        276.780         73.374               70.321
+     QT1                      NHS NOTTINGHAM AND NOTTINGHAMSHIRE ICB       0.999      1.440      1.144     0.296      -8.054        229.375         75.898               67.811
