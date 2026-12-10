@@ -1997,3 +1997,10 @@ care relative to volume growth in primary care and 111); PAC 16 Nov 2026 Q92 htt
 ("largely driven by better primary care access"). Essay's referral arithmetic (5.1% GP-referred, appts 33.1m -> 35.1m,
 ~7,100 of 134,521 extra attendances, ~5%) agrees with ours (5.6% share, ~0.3 pp of 6%). Essay adds Jan 2026: Type 1 +5.6%,
 Type 1 admissions -1.2%; GPAD Jan 2026 +4.1% per working day.
+ICB test (scripts/gp_ae_growth_icb.py, data/mackey/run_output_icb.txt): Sept 2025 -> Sept 2026, 42 ICBs (pre-2026
+boundaries; GP sub-ICBs mapped back), 120 Type 1 providers in both years, RVJ merged into RA7 (Bristol NHS FT).
+Like-for-like Type 1 +6.5% (incl. booked +6.0%). GP appointment growth by ICB 2.2-13.4%. A&E Type 1 growth vs GP
+growth: r -0.00, slope -0.04 pp per pp (95% CI -0.57 to +0.48), p 0.87; vs same-day growth r +0.09, slope +0.04
+(-0.20 to +0.28); Type 1 incl. booked: r +0.02 / +0.13, slopes 0.00 / +0.07, all CIs span 0. All-types outcome gave
++0.90 (p 0.03) but is an artefact of UTCs transferring from unmapped independent providers into trusts (Nottingham,
+Birmingham, SE London, Warrington) - not valid. No between-ICB support for GP-access-driven A&E growth.
