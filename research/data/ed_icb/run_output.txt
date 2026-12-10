@@ -1,0 +1,81 @@
+Months: 5 (ae_2025_01.csv, ae_2025_02.csv, ae_2025_03.csv, ae_2025_04.csv, ae_2025_05.csv)
+Share of attendances mapped to an ICB: 1 100.0%, 2 100.0%, Type 3 73.9%
+ICBs: 42; Type 1 per 1,000/month: mean 21.3, range 10.8-31.2
+
+Context only (IMD + age 65+ + rural) explains R2 = 0.19 of Type 1 variation
+
+Correlation with Type 1 attendances per 1,000 (r), and adjusted SD change in Type 1 per 1 SD of measure (beta; IMD, %65+, rural adjusted):
+                                                           label  n      r     p  spearman  beta_adj  ci_lo  ci_hi  p_adj  beta_adj_exLondon  p_adj_exLondon
+                   GPPS: good experience contacting practice (%) 42 -0.171 0.279    -0.130    -0.066 -0.381  0.249  0.682              0.034           0.825
+                          GPPS: easy to get through by phone (%) 42 -0.129 0.417    -0.083    -0.089 -0.361  0.183  0.521              0.055           0.701
+                    GPPS: contact failed / told to call back (%) 42  0.244 0.119     0.218     0.068 -0.254  0.390  0.678             -0.082           0.611
+GPPS: went to A&E after failing to get help (% of those failing) 42  0.317 0.041     0.416     0.286 -0.106  0.677  0.153              0.432           0.041
+          GPPS: went to A&E after failing (% of all respondents) 42  0.277 0.076     0.290     0.182 -0.224  0.589  0.380              0.133           0.512
+                          GPAD: appointments per 1,000 per month 42 -0.115 0.470    -0.142     0.099 -0.343  0.540  0.661              0.114           0.627
+                        GPAD: same-day share of appointments (%) 42  0.215 0.172     0.244     0.056 -0.284  0.395  0.748             -0.046           0.803
+                                    Workforce: GP FTE per 10,000 42  0.153 0.334     0.216     0.214 -0.123  0.551  0.213              0.042           0.792
+                              OC submissions per 1,000 per month 42 -0.001 0.995     0.003     0.125 -0.126  0.376  0.329              0.109           0.399
+                              GPPS: sees preferred clinician (%) 42 -0.063 0.694    -0.058     0.038 -0.264  0.340  0.806              0.178           0.273
+
+Sensitivity (adjusted beta, p):
+                          beta_adj                                                   p_adj                                         
+spec                B_excl_QT6_QNC C_all_mapped_types D_excl_London_QT6_QNC B_excl_QT6_QNC C_all_mapped_types D_excl_London_QT6_QNC
+measure                                                                                                                            
+access_satisfaction          -0.02               0.04                  0.07           0.89               0.85                  0.70
+ae_after_fail                 0.29               0.27                  0.38           0.13               0.12                  0.02
+ae_pop                        0.10               0.00                  0.06           0.60               0.99                  0.75
+appts_percap                  0.09              -0.12                  0.10           0.66               0.58                  0.56
+contact_fail                  0.03              -0.11                 -0.11           0.87               0.58                  0.53
+continuity                   -0.04              -0.05                  0.07           0.83               0.78                  0.67
+gp_per10k                     0.27               0.11                  0.08           0.16               0.43                  0.63
+oc_rate_12m                   0.18               0.21                  0.15           0.12               0.18                  0.20
+phone_easy                   -0.06               0.06                  0.08           0.68               0.67                  0.56
+sd_share                      0.29               0.08                  0.19           0.04               0.62                  0.18
+
+Covariates vs Type 1 (r): imd_score +0.36, pct65plus -0.26, rural -0.35, london -0.01
+Type 3 (partly mapped) vs access_satisfaction r = -0.02
+
+ICB table (sorted by Type 1 rate):
+icb_code                                                     icb_key  t1_per1k  access_satisfaction  phone_easy  contact_fail  ae_pop  appts_percap  imd_score
+     QUA                                       NHS BLACK COUNTRY ICB      31.2                 64.0        48.3          14.6     1.2         534.8       31.1
+     QF7                                     NHS SOUTH YORKSHIRE ICB      29.6                 70.0        49.7          10.1     0.6         549.5       29.6
+     QNQ                                             NHS FRIMLEY ICB      26.8                 65.5        48.6          11.0     0.7         458.4       12.7
+     QMJ                                NHS NORTH CENTRAL LONDON ICB      26.1                 68.7        55.2          10.9     1.1         405.3       25.6
+     QKS                                     NHS KENT AND MEDWAY ICB      25.0                 63.3        44.1          12.3     1.0         455.5       21.5
+     QOP                                  NHS GREATER MANCHESTER ICB      24.9                 71.8        57.2          10.2     0.9         437.3       30.0
+     QYG                             NHS CHESHIRE AND MERSEYSIDE ICB      24.6                 70.0        52.1          11.2     0.7         481.4       26.3
+     QMM                                 NHS NORFOLK AND WAVENEY ICB      24.3                 73.3        57.6           8.2     0.7         590.3       21.7
+     QWU                           NHS COVENTRY AND WARWICKSHIRE ICB      24.3                 75.4        60.1           9.0     0.8         448.7       20.6
+     QWO                                      NHS WEST YORKSHIRE ICB      23.8                 69.5        51.3          10.0     0.7         553.0       28.7
+     QHL                             NHS BIRMINGHAM AND SOLIHULL ICB      23.7                 62.4        44.8          15.4     1.2         498.3       35.2
+     QUE                     NHS CAMBRIDGESHIRE AND PETERBOROUGH ICB      23.5                 68.5        51.1           9.9     0.8         575.0       17.2
+     QE1                        NHS LANCASHIRE AND SOUTH CUMBRIA ICB      23.1                 72.5        57.0           9.7     0.6         463.6       26.4
+     QWE                                   NHS SOUTH WEST LONDON ICB      22.9                 75.0        61.0           7.3     0.8         422.0       15.8
+     QPM                                    NHS NORTHAMPTONSHIRE ICB      22.9                 62.7        43.3          14.1     1.0         513.4       17.9
+     QH8                                 NHS MID AND SOUTH ESSEX ICB      22.9                 66.5        46.4          11.3     1.0         465.4       18.3
+     QHM                        NHS NORTH EAST AND NORTH CUMBRIA ICB      22.6                 72.9        57.2           8.8     0.4         540.5       28.4
+     QGH                    NHS HEREFORDSHIRE AND WORCESTERSHIRE ICB      22.5                 76.6        61.0           7.0     0.5         561.1       18.2
+     QJ2                                NHS DERBY AND DERBYSHIRE ICB      22.5                 67.4        48.4          13.2     0.9         519.3       22.0
+     QJK                                               NHS DEVON ICB      22.4                 74.6        58.3           6.2     0.3         632.3       20.1
+     QXU                                   NHS SURREY HEARTLANDS ICB      22.3                 72.5        53.8           8.0     0.5         492.8       10.5
+     QUY   NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE ICB      22.1                 69.7        48.8           9.2     0.5         465.5       18.3
+     QHG               NHS BEDFORDSHIRE, LUTON AND MILTON KEYNES ICB      21.2                 60.1        40.3          15.2     1.6         516.4       19.9
+     QVV                                              NHS DORSET ICB      21.1                 76.1        59.0           5.0     0.2         592.9       17.2
+     QSL                                            NHS SOMERSET ICB      21.0                 73.3        57.5           6.2     0.6         497.0       19.2
+     QMF                                   NHS NORTH EAST LONDON ICB      19.9                 64.3        51.0          13.1     1.3         427.0       27.0
+     QKK                                   NHS SOUTH EAST LONDON ICB      19.6                 67.8        52.2          10.5     0.8         379.1       20.9
+     QJM                                        NHS LINCOLNSHIRE ICB      19.5                 68.4        50.9          10.4     0.8         594.8       22.5
+     QRL                         NHS HAMPSHIRE AND ISLE OF WIGHT ICB      19.3                 67.1        48.7          11.4     0.7         509.0       17.5
+     QOC                      NHS SHROPSHIRE, TELFORD AND WREKIN ICB      19.3                 68.8        51.6          11.6     0.9         488.5       20.3
+     QOX NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE ICB      19.1                 73.9        56.9           9.3     0.3         538.5       14.5
+     QT1                      NHS NOTTINGHAM AND NOTTINGHAMSHIRE ICB      19.0                 67.8        50.3          12.8     0.9         535.7       23.3
+     QR1                                     NHS GLOUCESTERSHIRE ICB      18.6                 74.4        58.8           7.1     0.4         569.3       15.4
+     QOQ                          NHS HUMBER AND NORTH YORKSHIRE ICB      18.5                 72.0        55.1           7.5     0.5         545.3       21.4
+     QJG                        NHS SUFFOLK AND NORTH EAST ESSEX ICB      18.2                 73.1        55.4           8.1     0.4         525.0       20.0
+     QNX                                              NHS SUSSEX ICB      18.0                 69.4        49.5          10.3     0.6         533.5       18.0
+     QU9     NHS BUCKINGHAMSHIRE, OXFORDSHIRE AND BERKSHIRE WEST ICB      17.5                 70.1        53.7           9.7     0.6         451.6       11.8
+     QRV                                   NHS NORTH WEST LONDON ICB      17.5                 70.3        59.3          10.0     1.1         469.1       23.7
+     QK1               NHS LEICESTER, LEICESTERSHIRE AND RUTLAND ICB      17.4                 64.4        48.2          12.7     0.8         541.9       20.5
+     QM7                        NHS HERTFORDSHIRE AND WEST ESSEX ICB      15.0                 68.1        47.9           9.4     0.7         436.1       13.7
+     QNC                    NHS STAFFORDSHIRE AND STOKE-ON-TRENT ICB      11.6                 72.7        57.0          10.0     0.7         469.4       21.3
+     QT6                    NHS CORNWALL AND THE ISLES OF SCILLY ICB      10.8                 71.8        53.0           7.1     0.3         640.5       22.3

@@ -1643,3 +1643,22 @@ practices with no GMT baseline when their 6-8am share exceeds both their 8-10am 
 `utc_shift` now covers 99 practices. Model E: n 4,682, R2 0.199, coefficients move by at most 0.01
 (practice size becomes non-significant at +0.17). OC Hours page (Sep 2026): 4 practices leave the groups
 (24/7 clinical 146 -> 145); no headline figure changes.
+
+## ICB-level GP access vs A&E attendance (added 10 Dec 2026)
+
+Script `scripts/ed_icb_access.py`; inputs/outputs in `data/ed_icb/` (see `run_output.txt`).
+Outcome: NHS England monthly A&E (provider), Jan–May 2025 (only months whose file URLs had no
+random suffix), Type 1 attendances per 1,000 registered/month, attributed to the ICB the
+TRUST sits in (Fingertips trust→ICB lookup + 25 trusts added by hand for 8 ICBs Fingertips
+leaves empty). Type 1 100% mapped; Type 3 only 74% (non-trust providers unmapped).
+Exposures: list-weighted ICB means from xsec_master_2026 (GPPS 2025, GPAD 12m). n = 42.
+
+Findings: Type 1 range 10.8–31.2/1,000/month. Context (IMD, %65+, rural) R2 = 0.19; IMD r +0.36.
+Unadjusted, worse access goes with more ED (access sat r −0.17, contact fail +0.24) but
+nothing survives IMD/age/rural adjustment. Only consistent signal: GPPS "went to A&E after
+failing to get help" (r +0.32; adj beta 0.27–0.38 across specs, p 0.02–0.15) — i.e. the
+self-report tracks real ED volume. Same-day share positive (rationing?) but not robust.
+Cornwall/Staffs low rates = boundary flows + Type 3-heavy configuration, not data error.
+Power: n=42 detects only r ≳ 0.3; literature effects (~2%, Parkinson 2021) are far smaller.
+Next: monthly within-ICB panel (needs remaining 2025–26 A&E files; suffixed URLs) and GPAD
+monthly by ICB; or OHID trust catchments to fix attribution.
