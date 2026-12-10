@@ -1906,3 +1906,18 @@ submissions 433k a weekday across 6,025 practices (Mar 2026); UKHSA 111 triaged 
 (Tue-Fri medians of the bulletin dailies); Type 1 A&E England 1.35m a month, about 45k a day (Jan-May 2025).
 GP appointments are about 33 per Type 1 attendance. A 24% Tuesday-after-BH rise in CBT calls is about 360k calls,
 8x a day's Type 1 A&E; 1% of those as A&E attendances would be +8% A&E, against SD 2.5%.
+
+### Literature: GP access and A&E (full texts read)
+- Cowling et al. 2013, PLoS One, doi 10.1371/journal.pone.0066699. 7,856 practices, 2010-11. Outcome: self-referred,
+  discharged Type 1 visits (39.3% of all 11.5m visits). Most vs least accessible quintile (GP within two weekdays):
+  RR 0.898. Authors' own estimate: bringing the bottom quintile up gives 111,739 fewer visits a year, about 1% of all
+  visits by these practices (about 300 a day nationally).
+- Whittaker et al. 2016, PLoS Med, doi 10.1371/journal.pmed.1002113. 56 Greater Manchester practices with 7-day
+  access vs 469. 33,519 extra appointments used in 2014. Minor patient-initiated visits -26.4% (-38.6 to -14.2),
+  about 10,900 a year; total visits -3.1% (-6.4 to +0.2, p 0.069). Patient-initiated -31.9% while "other referral"
+  +33.8% (Table 3), so part of the fall may be a shift between referral codes.
+- Gaughan et al. 2022, BMJ Open, doi 10.1136/bmjopen-2021-055976. GPs in EDs, 40 EDs, 2018-19: no effect on volume
+  of attendances or 4-hour waits.
+- Ismail et al. 2013 BJGP (abstract only so far): negligible effect on A&E attendance for all primary care interventions.
+- Not yet read in full (hosts blocked): Dolton & Pathania 2016 (J Health Econ), Cecil et al. 2016 (Pediatrics),
+  Jamieson et al. 2025 deposit, Ismail 2013 full text.
