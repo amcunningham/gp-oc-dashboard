@@ -1742,3 +1742,21 @@ Method (`scripts/ed_bank_holidays.py`): expected = week base x normal day-of-wee
 - Consistent with the weekend and Monday findings: ED demand follows the working-week rhythm of daily
   life, not GP opening. Caveat: bank holidays change work, school and travel too, so this does not
   isolate a GP-access effect; Type 1 sentinel EDs only; national, not local.
+
+### Adding GP phone calls (cloud telephony, daily) to the bank holiday analysis
+
+`scripts/ed_bank_holidays_calls.py`: fixed panel of 3,049 practices reporting in every month Apr 2025-Jan 2026
+(of 4,839), so composition change does not drive the results. Normal day-of-week index from 35 clean weeks
+(Monday calls = 1.38 x Tue-Fri mean). Clean-day SD 0.027.
+
+| Tuesday after a Monday BH (4) | ratio to a normal Tuesday |
+|---|---|
+| A&E (Type 1) | 0.98-1.03 |
+| Same-day appointments | 1.22-1.24 |
+| Inbound calls | 1.27-1.40 |
+| Calls abandoned in the queue | 1.50-1.76 |
+| Callbacks requested | 1.65-1.86 |
+
+Share of calls abandoned: 10-12% on those Tuesdays vs 8.8% on a normal Tuesday (10.5% on a normal Monday).
+In Tue-Fri terms the post-BH Tuesday's call volume (1.37-1.51) exceeds a normal Monday (1.38), yet A&E
+stays at a normal Tuesday level. Christmas week: calls fell more than A&E (24 Dec calls 0.48, A&E 0.78).
