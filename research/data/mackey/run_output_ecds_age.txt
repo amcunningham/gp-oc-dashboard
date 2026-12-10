@@ -1,0 +1,8 @@
+               share_2025_pct  share_2026_pct  implied_growth_pct  share_of_rise_pct
+0 - 4 years               8.7             8.9                 9.2               13.3
+5 - 14 years              8.8             9.3                11.7               17.2
+15 - 24 years            11.3            11.8                10.6               20.0
+25 - 44 years            24.2            24.1                 5.8               23.3
+45 - 64 years            20.6            20.5                 5.5               18.8
+65 - 79 years            14.9            14.6                 3.2                8.1
+80+ years                11.4            10.8                -0.2               -0.4

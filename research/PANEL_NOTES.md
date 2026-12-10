@@ -2004,3 +2004,8 @@ growth: r -0.00, slope -0.04 pp per pp (95% CI -0.57 to +0.48), p 0.87; vs same-
 (-0.20 to +0.28); Type 1 incl. booked: r +0.02 / +0.13, slopes 0.00 / +0.07, all CIs span 0. All-types outcome gave
 +0.90 (p 0.03) but is an artefact of UTCs transferring from unmapped independent providers into trusts (Nottingham,
 Birmingham, SE London, Warrington) - not valid. No between-ICB support for GP-access-driven A&E growth.
+ECDS by age (scripts/ecds_age_growth.py): Type 1&2 age shares Sept 2025 (supplementary) vs Sept 2026 (Activity file),
+applied to +6.0% MSitAE Type 1 growth. Implied growth: 0-4 +9.2%, 5-14 +11.7%, 15-24 +10.6%, 25-44 +5.8%, 45-64 +5.5%,
+65-79 +3.2%, 80+ -0.2%. Under-25s are 29% of attendances but ~50% of the rise; 65+ ~8%. Caveats: provider cohorts
+differ between files; ECDS admitted counts not comparable (2026 file -17% vs flat MSitAE admissions); chief complaint
+groups redefined in 2026.
