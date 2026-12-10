@@ -2009,3 +2009,7 @@ applied to +6.0% MSitAE Type 1 growth. Implied growth: 0-4 +9.2%, 5-14 +11.7%, 1
 65-79 +3.2%, 80+ -0.2%. Under-25s are 29% of attendances but ~50% of the rise; 65+ ~8%. Caveats: provider cohorts
 differ between files; ECDS admitted counts not comparable (2026 file -17% vs flat MSitAE admissions); chief complaint
 groups redefined in 2026.
+
+## 2026-12-10: correction to the 40% figure paragraph
+
+The doc and page said the Keogh 2013 "discharged requiring no treatment" count "includes patients who were investigated to exclude serious illness". That is not established. The figure matches the treatment field of the A&E record, whose codes include observation and ECG as treatments as well as "advice/guidance only" and "none"; whether an investigated patient is in the 40% depends on how the department coded the attendance. The review reported 40% discharged with no treatment required and said many could have been helped closer to home; it did not count unnecessary attendances. Added the stricter national count from McHale et al. 2013 (11.7% of 15.06 million attendances in 2011-12: self-referred, no investigation, no treatment or advice only, discharged home). Source of the correction: a separate check of the review wording (via a later paper quoting it), the HES A&E code list and McHale et al. read in full.
