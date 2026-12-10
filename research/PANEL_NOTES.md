@@ -1815,3 +1815,24 @@ contacts on the Tuesday +24-41%, abandoned calls +42-76%.
   no association. Individual factors (age, deprivation, distance) matter far more than practice factors.
   Outcome is the share of attendances that are avoidable, not the attendance rate. Consistent with our
   small/null ICB associations: access effects exist but are small at population level.
+
+### GP out of hours (UKHSA GP OOH syndromic surveillance), 2025 bank holidays
+
+`scripts/extract_ukhsa_gpooh.py` -> `data/ed_icb/ukhsa_gpooh_daily.csv` (2025 weeks 15-17, 19, 22, 35, 50, 52;
+later bulletin kept where dates overlap). `scripts/ed_bank_holidays_ooh.py` -> `ooh_bank_holidays_2025.csv`.
+Normal OOH day-of-week index from only two clean weeks (7-13 Apr, 8-14 Dec): Mon 1.16, Tue-Fri ~1.0,
+Sat 1.52, Sun 1.33. Sentinel providers; contacts include phone consultations.
+
+| | OOH vs normal same day | ED vs normal same day |
+|---|---|---|
+| Monday BHs (4) | 1.26-1.30 (+7.3k to +9.1k contacts) | 0.83-0.87 (-4.8k to -6.5k) |
+| Tuesday after (4) | 1.07-1.08 | 0.98-1.03 |
+| Weekend after a Monday BH | 0.85-0.97 | 0.96-1.00 |
+| Good Friday | 1.65 (+17.1k) | 0.97 |
+| Christmas Day | 0.88 | 0.70 |
+| Boxing Day (Fri) | 1.58 (+16.1k) | 0.95 |
+| Sat 27 Dec | 1.24 | 1.11 |
+
+Bank holiday demand goes to GP OOH (a BH Monday looks like a Saturday for OOH), not ED, matching the Scottish
+NHS 24/OOH analysis. On the Tuesday after, OOH stays slightly raised, presumably that evening's overflow from
+the in-hours catch-up. Christmas Day is quiet for every service.
