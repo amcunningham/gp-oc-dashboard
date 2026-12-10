@@ -1979,3 +1979,14 @@ WLS weighted by list size, HC1, all variables z-scored; `y ~ same_day_share + ap
 
 Sensitivity of capacity -> ae_pop: all controls weighted -0.027 (p 0.22), unweighted -0.053 (p 0.001); IMD only -0.108 / -0.111 (p < 0.001).
 **The 7 Jul figure (-0.070, p < 0.001) was not reproduced: the association depends on weighting and controls (mostly confounded by deprivation).** Capacity is robustly associated with fewer failed contacts and more same-day appointments. Reported in the doc's ICB section with these caveats.
+
+## Mackey claim: A&E +6% in Sept 2026 "related to better access to primary care" (10 Dec 2026)
+
+Reported (secondary source; PAC transcript not reachable from session): Sir Jim Mackey told the Public Accounts
+Committee urgent demand was ~6% higher in Sept 2026 than Sept 2025, "We think it's related to better access to primary care."
+`scripts/gp_vs_ae_yoy.py` -> `data/mackey/`. Type 1 YoY (NHSE commentary, per calendar day) vs GPAD YoY per working day:
+Feb26 2.1 vs 4.2; Mar26 1.9 vs 3.5; Apr26 3.0 vs 6.1; Aug26 3.8 vs 6.1; Sep26 6.0 vs 6.4 (same-day 8.6).
+Emergency admissions flat (-1.6 to +0.5%). GP growth similar in Apr/Aug/Sep but A&E growth 3.0/3.8/6.0.
+ECDS 2025-26: 5.6% of attendances "referred by member of primary health care team" -> GP referrals growing 6%
+would add ~0.3 pp of A&E growth; to explain 6% alone they would have to roughly double. Caveat: patients told by
+their GP to go to A&E may be recorded as self-referred.
