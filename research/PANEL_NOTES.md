@@ -1858,3 +1858,14 @@ On a BH Monday, 111 triaged calls rise by about 16k and OOH contacts by about 8k
 111 online assessments don't rise on BH Mondays (their normal Monday is already high), but do on Good Friday and
 Boxing Day. The weekend after a BH is quiet for 111 and OOH, so some demand is brought forward. Closure demand goes
 to 111 and then OOH, as in Scotland (NHS 24 -> PC OOH).
+
+### Data now in the repo for reruns (Dec 2026)
+
+- `data/ed_icb/gpad_daily_subicb.parquet` (1 MB): GP appointments per sub-ICB per day, May 2024-Oct 2026
+  (all, same-day, GP same-day, attended), built by `scripts/build_gpad_daily_subicb.py` from the NHS England
+  Appointments in General Practice daily zip (Oct 2026 edition; 55 MB zipped, 1.3 GB unzipped, not committed).
+  `gp_dow_2526.py`, `ed_bank_holidays.py` and `ed_bank_holidays_oc.py` read it directly; outputs identical.
+- `data/ed_icb/ecds_national_tables_2526.xlsx`: ECDS National Report Tables 2025-26 (default input of
+  `ed_time_of_week.py`).
+- Not committed: the UKHSA bulletin PDFs (daily figures extracted to the `ukhsa_*_daily.csv` files) and
+  the 61 MB ECDS provider-level CSV (the extract used is `ecds_2526_provider_dow_source.csv`).

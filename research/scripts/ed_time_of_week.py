@@ -3,9 +3,9 @@
 
 Question: when is the Monday and weekend excess in A&E, and is it walk-in or ambulance?
 
-Input: --xlsx AE2526_ECDS_National_Data_Tables.xlsx (NHS England, Hospital A&E Activity 2025-26)
+Input: data/ed_icb/ecds_national_tables_2526.xlsx (NHS England ECDS National Report Tables, Hospital A&E Activity 2025-26); override with --xlsx
 Output: data/ed_icb/ed_hour_dow_2526.csv (long), ed_hour_ratios_2526.csv; printed summary.
-Run from research/:  python scripts/ed_time_of_week.py --xlsx <path>
+Run from research/:  python scripts/ed_time_of_week.py
 """
 import argparse
 
@@ -32,7 +32,7 @@ def load(path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--xlsx", required=True)
+    ap.add_argument("--xlsx", default="data/ed_icb/ecds_national_tables_2526.xlsx")
     d = load(ap.parse_args().xlsx)
     d.to_csv("data/ed_icb/ed_hour_dow_2526.csv", index=False)
 

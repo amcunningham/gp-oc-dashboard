@@ -5,8 +5,7 @@ Fixed panel: practices with submissions in every month Dec 2025-Jun 2026. Normal
 complete clean weeks. Same expected-value method as ed_bank_holidays.py.
 Also: GP phone calls and GPAD appointments for the 2026 spring bank holiday weeks (ED to be added
 when the 2026 UKHSA bulletins are available).
-Run from research/: PYTHONPATH=scripts python scripts/ed_bank_holidays_oc.py --zip GPAD_DAILY.zip"""
-import argparse, zipfile
+Run from research/: PYTHONPATH=scripts python scripts/ed_bank_holidays_oc.py"""
 import pandas as pd
 from ed_bank_holidays import expected
 
@@ -41,7 +40,6 @@ def ratios(g, name):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--zip", required=True); a = ap.parse_args()
     oc = pd.concat(pd.read_parquet(f"data/panel/oc_daytime_{m}.parquet", columns=["gp_code", "date", "CLINICAL", "ADMIN", "TOTAL"])
                    for m in OCM)
     oc["m"] = oc.date.dt.to_period("M")
@@ -62,14 +60,9 @@ def main():
     print(f"CBT practices in all {len(cm)} months: {len(k)}")
     r_c, _ = ratios(cg, "Calls")
 
-    z = zipfile.ZipFile(a.zip); fr = []
-    for m in ["Dec_25", "Jan_26", "Feb_26", "Mar_26", "Apr_26", "May_26", "Jun_26"]:
-        x = pd.read_csv(z.open(f"SUB_ICB_LOCATION_CSV_{m}.csv"),
-                        usecols=["Appointment_Date", "TIME_BETWEEN_BOOK_AND_APPT", "COUNT_OF_APPOINTMENTS"])
-        same = x.TIME_BETWEEN_BOOK_AND_APPT.str.replace(r"\s+", " ", regex=True).str.strip() == "Same Day"
-        x["gp_all"] = x.COUNT_OF_APPOINTMENTS; x["gp_sameday"] = x.COUNT_OF_APPOINTMENTS * same
-        fr.append(x.groupby("Appointment_Date")[["gp_all", "gp_sameday"]].sum())
-    ag = pd.concat(fr).groupby(level=0).sum(); ag.index = pd.to_datetime(ag.index, format="%d%b%Y"); ag = ag.sort_index()
+    ag = pd.read_parquet("data/ed_icb/gpad_daily_subicb.parquet").groupby("date")[["all", "sameday"]].sum()
+    ag.columns = ["gp_all", "gp_sameday"]
+    ag = ag.loc["2025-12-01":"2026-06-30"]
     r_a, _ = ratios(ag, "Appointments")
 
     out = r_oc.join(r_c).join(r_a)

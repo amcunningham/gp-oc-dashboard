@@ -7,9 +7,8 @@ Expected value for each day = week base x normal day-of-week index.
   - Week base: from that week's 'clean' weekdays (not a bank holiday, not the working day after one,
     not 22 Dec-2 Jan). ED uses attendances per reporting ED because the sentinel set changes weekly.
     Christmas/New Year weeks have no clean days: base = mean of the 15-21 Dec and 5-11 Jan weeks.
-Usage: PYTHONPATH=scripts python scripts/ed_bank_holidays.py --zip GPAD_DAILY.zip
+Usage: PYTHONPATH=scripts python scripts/ed_bank_holidays.py  (GP input: data/ed_icb/gpad_daily_subicb.parquet)
 """
-import argparse, zipfile
 import numpy as np, pandas as pd
 
 D = "data/ed_icb/"
@@ -24,19 +23,10 @@ MONTHS = ["Apr_25", "May_25", "Jun_25", "Jul_25", "Aug_25", "Sep_25", "Oct_25", 
           "Jan_26", "Feb_26", "Mar_26", "Apr_26", "May_26", "Jun_26"]
 
 
-def gp_daily(zpath):
-    z = zipfile.ZipFile(zpath); out = []
-    for m in MONTHS:
-        a = pd.read_csv(z.open(f"SUB_ICB_LOCATION_CSV_{m}.csv"),
-                        usecols=["Appointment_Date", "TIME_BETWEEN_BOOK_AND_APPT", "HCP_TYPE", "COUNT_OF_APPOINTMENTS"])
-        same = a.TIME_BETWEEN_BOOK_AND_APPT.str.replace(r"\s+", " ", regex=True).str.strip() == "Same Day"
-        a["gp_all"] = a.COUNT_OF_APPOINTMENTS
-        a["gp_sameday"] = a.COUNT_OF_APPOINTMENTS * same
-        a["gp_gp_sameday"] = a.COUNT_OF_APPOINTMENTS * (same & (a.HCP_TYPE == "GP"))
-        out.append(a.groupby("Appointment_Date")[["gp_all", "gp_sameday", "gp_gp_sameday"]].sum())
-    g = pd.concat(out).groupby(level=0).sum()
-    g.index = pd.to_datetime(g.index, format="%d%b%Y")
-    return g.sort_index()
+def gp_daily(path="data/ed_icb/gpad_daily_subicb.parquet"):
+    g = pd.read_parquet(path).groupby("date")[["all", "sameday", "gp_sameday"]].sum()
+    g.columns = ["gp_all", "gp_sameday", "gp_gp_sameday"]
+    return g.loc["2025-04-01":"2026-06-30"]
 
 
 def gp_normal_idx(g):
@@ -62,13 +52,12 @@ def expected(s, idx, clean_mask, xmas_ref_weeks):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--zip", required=True); a = ap.parse_args()
     ed = pd.read_csv(D + "ukhsa_edss_daily.csv", parse_dates=["date"]).set_index("date")
     ed["rate"] = ed.total / ed.n_eds
     e = pd.read_csv(D + "ed_hour_dow_2526.csv").groupby("day").total.sum().reindex(DOW)
     ed_idx = pd.Series((e / e.iloc[1:5].mean()).values, index=range(7))
 
-    g = gp_daily(a.zip)
+    g = gp_daily()
     gidx, nwk = gp_normal_idx(g)
 
     days = ed.index
