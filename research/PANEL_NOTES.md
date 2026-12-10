@@ -1869,3 +1869,31 @@ to 111 and then OOH, as in Scotland (NHS 24 -> PC OOH).
   `ed_time_of_week.py`).
 - Not committed: the UKHSA bulletin PDFs (daily figures extracted to the `ukhsa_*_daily.csv` files) and
   the 61 MB ECDS provider-level CSV (the extract used is `ecds_2526_provider_dow_source.csv`).
+
+### Practices that keep online consultations open on a bank holiday (2026)
+
+Daily dated OC files start with December 2025 (2025 "By Day and Time" files are month x weekday totals only, so
+the 2025 bank holidays cannot be used). Added `data/panel/oc_daytime_2026-08.parquet` and `oc_daytime_2026-09.parquet`
+(`scripts/build_oc_daytime_month.py`). Analysis: `scripts/oc_open_bank_holiday.py` ->
+`data/ed_icb/oc_open_bank_holiday_practices.csv`, `run_output_oc_open_bank_holiday.txt`.
+
+Events: Monday BHs 6 Apr, 4 May, 25 May, 31 Aug 2026 (primary); New Year's Day -> Fri 2 Jan (secondary).
+Each practice compared with its own normal same-weekday pair (4 nearest clean weeks). Eligible: >= 10 OC on a
+normal Monday and >= 50 calls on a normal Tuesday. "Open" = holiday OC >= 25% of normal (mean 40%); "off" = none.
+
+| Pooled, 4 Monday BHs | Off (11,558 practice-events) | Open (1,105) |
+|---|---|---|
+| Next-day calls, % of normal | 139 | 142 |
+| Next-day abandoned calls | 185 | 191 |
+| Next-day OC | 145 | 137 |
+| Next-day calls + OC | 141 | 142 |
+| Both days calls + OC | 64 | 68 |
+| Normal OC share of contacts | 23% | 9% |
+
+Regression (event FE, OC-share quartile, size; SEs clustered by practice), open vs off:
+next-day calls +0.4% (95% CI -1.6 to +2.4); next-day calls + OC +0.0% (-1.5 to +1.6); both days together +5.3%
+(+4.1 to +6.5). Same pattern within every OC-share quartile and at every holiday.
+Keeping OC open does not reduce the next-day catch-up; holiday submissions add to demand rather than replacing
+Tuesday demand. Open practices are mostly low-OC-use (9% of contacts) and their suppliers vary (PATCHS, Silicon
+Practice, Blinx ~22-26% open; Accurx and TPP ~9%; eConsult 2%), consistent with OC simply left switched on.
+Only 92 practices were open on all 4 holidays. Observational: practices choose whether to stay open.
