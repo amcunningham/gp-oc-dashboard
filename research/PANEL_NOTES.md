@@ -1712,3 +1712,33 @@ ICB: GP Saturday share of weekly appts 0.9-2.6% (GPAD may miss PCN hub activity)
 index correlates POSITIVELY with GP weekend provision (r +0.47), attenuated by adjustment
 (adj p 0.16-0.26) — no sign that weekend GP provision lowers weekend ED share.
 Bank holidays: no public date-level A&E data; cannot be done without daily ECDS (DARS).
+
+## Bank holidays and the day after: ED (UKHSA EDSS) vs GP (GPAD daily), 2025-26
+
+Data: UKHSA ED syndromic surveillance weekly bulletins (Table 2, daily total attendances at the sentinel
+Type 1 EDs, 123-151 a week) for 2025 weeks 15-17, 19, 22, 35, 50-52 and 2026 weeks 1-2, extracted with
+`scripts/extract_ukhsa_edss.py` -> `data/ed_icb/ukhsa_edss_daily.csv`. GP: GPAD daily, national.
+Method (`scripts/ed_bank_holidays.py`): expected = week base x normal day-of-week index (ED from ECDS
+2025-26; GP from 44 clean weeks). ED counts are per reporting ED. Ordinary weekdays come out at
+1.00 (SD 0.028, n = 36), so differences of about 5% or more are beyond noise.
+
+| | ED actual / expected | GP all | GP same-day |
+|---|---|---|---|
+| Spring/summer BH Mondays (4) | 0.83-0.87 | 0 | 0 |
+| Tuesday after (4) | 0.98-1.03 | 1.03-1.05 | 1.22-1.24 |
+| Mon + Tue combined | 0.92-0.95 | ~0.50 | |
+| Good Friday | 0.97 | 0 | 0 |
+| Christmas Day / Boxing Day | 0.70 / 0.95 | 0 | 0 |
+| Sat 27 Dec | 1.11 | | |
+| New Year's Day / Fri 2 Jan | 0.91 / 1.07 | 0 / 0.86 | 0 / 1.07 |
+
+- With general practice closed, ED attendances fell: a bank-holiday Monday looks like a weekend day,
+  not like a normal Monday. The attendances "lost" on the bank holiday were not made up on the Tuesday.
+- On the day after, GP same-day appointments were 22-24% above a normal Tuesday (catch-up). ED showed
+  no matching rise.
+- Christmas: Christmas Day 30% low, Christmas Eve 22% low, Sat 27 Dec the busiest relative day (+11%).
+  The Christmas-week bases are borrowed from adjacent weeks and the sentinel set changed (151 EDs), so
+  treat these as approximate.
+- Consistent with the weekend and Monday findings: ED demand follows the working-week rhythm of daily
+  life, not GP opening. Caveat: bank holidays change work, school and travel too, so this does not
+  isolate a GP-access effect; Type 1 sentinel EDs only; national, not local.
