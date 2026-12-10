@@ -66,5 +66,35 @@ date
 2026-01-07  Wed               NaN      1.10              1.02         0.99             1.00            1.00          0.09
 2026-01-08  Thu               NaN      1.03              1.00         0.99             0.98            0.95          0.09
 2026-01-09  Fri               NaN      1.00              0.98         0.99             0.98            0.95          0.09
+2026-03-23  Mon               NaN      1.04              1.01          NaN              NaN             NaN           NaN
+2026-03-24  Tue               NaN      1.00              1.02          NaN              NaN             NaN           NaN
+2026-03-25  Wed               NaN      0.98              0.99          NaN              NaN             NaN           NaN
+2026-03-26  Thu               NaN      0.99              0.99          NaN              NaN             NaN           NaN
+2026-03-27  Fri               NaN      1.00              0.99          NaN              NaN             NaN           NaN
+2026-03-30  Mon               NaN      0.98              0.98          NaN              NaN             NaN           NaN
+2026-03-31  Tue               NaN      0.98              0.99          NaN              NaN             NaN           NaN
+2026-04-01  Wed               NaN      1.01              1.01          NaN              NaN             NaN           NaN
+2026-04-02  Thu               NaN      1.03              1.03          NaN              NaN             NaN           NaN
+2026-04-03  Fri      bank holiday      0.98              0.00          NaN              NaN             NaN           NaN
+2026-04-06  Mon      bank holiday      0.88              0.00          NaN              NaN             NaN           NaN
+2026-04-07  Tue      day after BH      1.01              1.26          NaN              NaN             NaN           NaN
+2026-04-08  Wed               NaN      0.99              1.01          NaN              NaN             NaN           NaN
+2026-04-09  Thu               NaN      1.02              1.01          NaN              NaN             NaN           NaN
+2026-04-10  Fri               NaN      0.99              0.98          NaN              NaN             NaN           NaN
+2026-04-13  Mon               NaN      0.97              1.00          NaN              NaN             NaN           NaN
+2026-04-14  Tue               NaN      0.96              0.99          NaN              NaN             NaN           NaN
+2026-04-15  Wed               NaN      1.01              0.99          NaN              NaN             NaN           NaN
+2026-04-16  Thu               NaN      1.04              1.00          NaN              NaN             NaN           NaN
+2026-04-17  Fri               NaN      1.03              1.01          NaN              NaN             NaN           NaN
+2026-05-04  Mon      bank holiday      0.85              0.00          NaN              NaN             NaN           NaN
+2026-05-05  Tue      day after BH      1.03              1.26          NaN              NaN             NaN           NaN
+2026-05-06  Wed               NaN      1.01              1.03          NaN              NaN             NaN           NaN
+2026-05-07  Thu               NaN      1.00              1.00          NaN              NaN             NaN           NaN
+2026-05-08  Fri               NaN      1.00              0.97          NaN              NaN             NaN           NaN
+2026-05-25  Mon      bank holiday      0.83              0.00          NaN              NaN             NaN           NaN
+2026-05-26  Tue      day after BH      0.95              1.24          NaN              NaN             NaN           NaN
+2026-05-27  Wed               NaN      0.97              0.98          NaN              NaN             NaN           NaN
+2026-05-28  Thu               NaN      1.02              1.02          NaN              NaN             NaN           NaN
+2026-05-29  Fri               NaN      1.01              1.01          NaN              NaN             NaN           NaN
 
 clean-day calls ratio sd 0.027; abandon rate clean Tue 0.088, clean Mon 0.105

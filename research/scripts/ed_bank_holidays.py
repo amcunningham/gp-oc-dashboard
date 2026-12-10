@@ -3,7 +3,7 @@
 Expected value for each day = week base x normal day-of-week index.
   - Normal day-of-week index (relative to Tue-Fri mean):
       ED: ECDS 2025-26 national totals by day of arrival (ed_hour_dow_2526.csv)
-      GP: GPAD daily, national, 44 complete non-bank-holiday weeks Apr 25-Mar 26
+      GP: GPAD daily, national, 44 complete non-bank-holiday weeks Apr 25-Mar 26 (daily data read to Jun 26)
   - Week base: from that week's 'clean' weekdays (not a bank holiday, not the working day after one,
     not 22 Dec-2 Jan). ED uses attendances per reporting ED because the sentinel set changes weekly.
     Christmas/New Year weeks have no clean days: base = mean of the 15-21 Dec and 5-11 Jan weeks.
@@ -14,12 +14,14 @@ import numpy as np, pandas as pd
 
 D = "data/ed_icb/"
 BH = pd.to_datetime(["2025-04-18", "2025-04-21", "2025-05-05", "2025-05-26", "2025-08-25",
-                     "2025-12-25", "2025-12-26", "2026-01-01"])
-POST = pd.to_datetime(["2025-04-22", "2025-05-06", "2025-05-27", "2025-08-26", "2025-12-29", "2026-01-02"])
+                     "2025-12-25", "2025-12-26", "2026-01-01",
+                     "2026-04-03", "2026-04-06", "2026-05-04", "2026-05-25"])
+POST = pd.to_datetime(["2025-04-22", "2025-05-06", "2025-05-27", "2025-08-26", "2025-12-29", "2026-01-02",
+                       "2026-04-07", "2026-05-05", "2026-05-26"])
 XMAS = pd.date_range("2025-12-22", "2026-01-02")
 DOW = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MONTHS = ["Apr_25", "May_25", "Jun_25", "Jul_25", "Aug_25", "Sep_25", "Oct_25", "Nov_25", "Dec_25",
-          "Jan_26", "Feb_26", "Mar_26"]
+          "Jan_26", "Feb_26", "Mar_26", "Apr_26", "May_26", "Jun_26"]
 
 
 def gp_daily(zpath):
@@ -38,7 +40,7 @@ def gp_daily(zpath):
 
 
 def gp_normal_idx(g):
-    g = g.copy(); g["wk"] = g.index - pd.to_timedelta(g.index.dayofweek, "D")
+    g = g.loc[:"2026-03-31"].copy(); g["wk"] = g.index - pd.to_timedelta(g.index.dayofweek, "D")
     bad = set((BH - pd.to_timedelta(BH.dayofweek, "D")))
     w = g[~g.wk.isin(bad)]
     w = w[w.groupby("wk").gp_all.transform("size") == 7]

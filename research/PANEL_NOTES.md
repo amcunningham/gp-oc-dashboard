@@ -1772,3 +1772,20 @@ Fixed panel of 5,886 practices with submissions every month Dec 2025-Jun 2026. N
   UKHSA bulletins weeks 14, 15, 19, 22).
 - Christmas: OC fell further than ED in the run-up (24 Dec OC 0.38, ED 0.78). Fri 2 Jan OC 1.24, Sat 3/Sun 4 Jan
   OC 1.43/1.37 of a normal weekend day (small base), ED 1.07/1.04/0.97.
+
+### 2026 spring bank holidays: ED added (UKHSA 2026 weeks 13-16, 19, 22)
+
+Replicates 2025. Clean-day ED SD now 0.025 (n = 59).
+
+| | Good Fri 3 Apr | Easter Mon 6 Apr | 4 May | 25 May |
+|---|---|---|---|---|
+| ED on the BH | 0.98 | 0.88 | 0.85 | 0.83 |
+| ED day after (Tue) | | 1.01 | 1.03 | 0.95 |
+| OC day after | | 1.41 | 1.40 | 1.29 |
+| Calls day after | | 1.36 | 1.37 | 1.24 |
+| Abandoned calls day after | | 1.69 | 1.73 | 1.42 |
+| Same-day appts day after | | 1.25 | 1.25 | 1.23 |
+| ED Mon + Tue combined | | 0.94 | 0.94 | 0.89 |
+
+Across 7 Monday bank holidays (2025 + 2026): ED on the BH 0.83-0.88; ED on the Tuesday 0.95-1.03; GP
+contacts on the Tuesday +24-41%, abandoned calls +42-76%.
