@@ -1926,3 +1926,10 @@ GP appointments are about 33 per Type 1 attendance. A 24% Tuesday-after-BH rise 
   London practices open at weekends vs 30 controls: A&E attendances -9.9%, weekends about -18%, non-urgent -19.9%,
   urgent unchanged; admissions after A&E in older patients -8%.
 - Not yet read in full: Dolton & Pathania journal paper, Cecil et al. 2016 (Pediatrics).
+- Jamieson, Gravelle & Santos 2025, author deposit read in full. Additional points: ED attendances and the share
+  avoidable are both highest on weekdays 08:00-18:00 (and around noon at weekends), when practices are open; early
+  morning has the fewest and the lowest avoidable share. 44.3% of attendances were in core practice hours, 40.9%
+  outside core and extended hours, 14.7% in slots where extended access might have been available. Cites Parkinson
+  et al. 2020 (2015/16 practice data): avoidable ED weakly associated with clinical quality and phone access, not
+  with same-day appointments. Conclusion: extended hours overall not associated with avoidable attendance; small
+  reduction when extended hours were running at the time.
