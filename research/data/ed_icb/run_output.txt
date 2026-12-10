@@ -16,6 +16,8 @@ GPPS: went to A&E after failing to get help (% of those failing) 42  0.317 0.041
                                     Workforce: GP FTE per 10,000 42  0.153 0.334     0.216     0.214 -0.123  0.551  0.213              0.042           0.792
                               OC submissions per 1,000 per month 42 -0.001 0.995     0.003     0.125 -0.126  0.376  0.329              0.109           0.399
                               GPPS: sees preferred clinician (%) 42 -0.063 0.694    -0.058     0.038 -0.264  0.340  0.806              0.178           0.273
+                            Workforce: GP partner FTE per 10,000 42 -0.143 0.366    -0.073    -0.086 -0.515  0.343  0.695             -0.166           0.443
+              Workforce: partners' share of qualified GP FTE (%) 42 -0.068 0.667     0.038    -0.081 -0.405  0.242  0.622             -0.109           0.506
 
 Sensitivity (adjusted beta, p):
                           beta_adj                                                   p_adj                                         
@@ -29,6 +31,8 @@ contact_fail                  0.03              -0.11                 -0.11     
 continuity                   -0.04              -0.05                  0.07           0.83               0.78                  0.67
 gp_per10k                     0.27               0.11                  0.08           0.16               0.43                  0.63
 oc_rate_12m                   0.18               0.21                  0.15           0.12               0.18                  0.20
+partner_share                 0.01               0.00                 -0.00           0.93               0.99                  1.00
+partners_per10k               0.11              -0.05                  0.02           0.61               0.82                  0.92
 phone_easy                   -0.06               0.06                  0.08           0.68               0.67                  0.56
 sd_share                      0.29               0.08                  0.19           0.04               0.62                  0.18
 

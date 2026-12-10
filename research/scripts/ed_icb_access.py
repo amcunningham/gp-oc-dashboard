@@ -80,8 +80,15 @@ def load_gp():
     x = x[x.list_size > 0]
     x["icb_key"] = x.icb_name.map(norm)
     x["london"] = (x.region == "LONDON").astype(float)
+    # GP partners (workforce, March 2025): partners per 10,000 and partners' share of qualified GP FTE
+    comp = pd.read_csv("data/gp_composition_mar25.csv")
+    comp["qual_fte"] = comp[["partner_fte", "salaried_fte", "locum_fte"]].sum(axis=1)
+    x = x.merge(comp[["gp_code", "partner_fte", "qual_fte"]], on="gp_code", how="left")
+    x["partners_per10k"] = x.partner_fte / x.list_size * 10000
+    x["partner_share"] = np.where(x.qual_fte > 0, x.partner_fte / x.qual_fte * 100, np.nan)
     wvars = ["access_satisfaction", "phone_easy", "contact_fail", "ae_after_fail", "ae_pop",
              "appts_percap", "sd_share", "gp_per10k", "oc_rate_12m", "continuity",
+             "partners_per10k", "partner_share",
              "imd_score", "pct65plus", "rural", "london"]
 
     def wmean(g):
@@ -105,6 +112,8 @@ LABELS = {
     "gp_per10k": "Workforce: GP FTE per 10,000",
     "oc_rate_12m": "OC submissions per 1,000 per month",
     "continuity": "GPPS: sees preferred clinician (%)",
+    "partners_per10k": "Workforce: GP partner FTE per 10,000",
+    "partner_share": "Workforce: partners' share of qualified GP FTE (%)",
 }
 
 

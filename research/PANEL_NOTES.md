@@ -1953,3 +1953,10 @@ GP appointments are about 33 per Type 1 attendance. A 24% Tuesday-after-BH rise 
 - Cowling et al. 2018 BMJ Qual Saf (abstract): 8,124 practices 2011/12-2013/14; 1 SD (9 points) better appointment
   experience -> 1.8% fewer A&E visits (301,174 a year); "may only have modest effects".
 - Doc updated with these, the 40% origin (Keogh 2013 "discharged requiring no treatment") and TBI/IPPR.
+
+### ICB analysis: continuity and GP partners added to the write-up
+Continuity (GPPS sees preferred clinician) was already in ed_icb_access.py but left out of the doc: r -0.06,
+adjusted +0.04 SD (-0.26 to +0.34), p 0.81. Added partner measures from gp_composition_mar25.csv (practice
+partner FTE; qualified GP FTE = partner + salaried + locum): partner FTE per 10,000 (ICB mean 2.48, range
+1.88-3.11) r -0.14, adjusted -0.09 (-0.52 to +0.34), p 0.70; partners' share of qualified GP FTE (mean 55.7%,
+range 40-69%) r -0.07, adjusted -0.08 (-0.41 to +0.24), p 0.62. Existing results unchanged (max diff 0.0).
