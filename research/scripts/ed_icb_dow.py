@@ -82,6 +82,7 @@ def gp_monday():
 
 
 GP2526 = ["all_mon_idx", "sameday_mon_idx", "gp_sameday_mon_idx", "mon_sameday_share", "sameday_share"]
+GPWKEND = ["sat_share", "wkend_idx"]
 
 
 def gp_monday_2526():
@@ -98,7 +99,7 @@ def gp_monday_2526():
     s.loc[s.SUB_ICB_LOCATION_CODE == "U2G6B", "icb_ons"] = "E54000034"
     assert s.icb_ons.notna().all(), s[s.icb_ons.isna()]
     g = s.groupby("icb_ons").apply(
-        lambda d: pd.Series({c: np.average(d[c], weights=d.appts_year) for c in GP2526}), include_groups=False)
+        lambda d: pd.Series({c: np.average(d[c], weights=d.appts_year) for c in GP2526 + GPWKEND}), include_groups=False)
     return g.reset_index()
 
 
@@ -142,6 +143,11 @@ def main():
                      "gp_period": "2025-26"})
         nl = df[(df.london < 0.5) & (df.icb_code != "QT1")]
         rows.append({**fit(nl, "ed_mon_idx", x), "outcome": "ed_mon_idx_exQT1_exLondon",
+                     "gp_period": "2025-26"})
+    # Weekend: is A&E's weekend share lower where practices offer more weekend appointments?
+    for x in GPWKEND:
+        rows.append({**fit(df, "ed_wkend_idx", x), "gp_period": "2025-26"})
+        rows.append({**fit(df[df.london < 0.5], "ed_wkend_idx", x), "outcome": "ed_wkend_idx_exLondon",
                      "gp_period": "2025-26"})
     # QT1 (Nottingham & Notts): Sherwood Forest (RK5) records fewer Monday than Tuesday
     # arrivals, unlike every other trust -> likely recording artefact; sensitivity excludes it.

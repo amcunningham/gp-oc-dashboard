@@ -63,6 +63,13 @@ def monday_index(d, keys):
     o["mon_sameday_share"] = 100 * g["sameday"].xs(0, level="dow") / g["all"].xs(0, level="dow")
     o["appts_year"] = d.groupby(keys)["all"].sum()
     o["n_weeks"] = len(weeks)
+    # Weekend provision (enhanced access etc.), same non-bank-holiday weeks, all 7 days
+    wk = d[d.wk.isin(weeks)]
+    gw = wk.groupby(keys + ["dow"])["all"].sum().unstack("dow").reindex(columns=range(7), fill_value=0)
+    o["sat_share"] = 100 * gw[5] / gw.sum(axis=1)
+    o["sun_share"] = 100 * gw[6] / gw.sum(axis=1)
+    o["wkend_idx"] = gw[[5, 6]].mean(axis=1) / gw[[1, 2, 3, 4]].mean(axis=1)
+    o["wkend_appts_per_wk"] = (gw[5] + gw[6]) / len(weeks)
     return o.reset_index()
 
 

@@ -1692,3 +1692,23 @@ ex-Notts ex-London r +0.46 (adj p 0.10). Total appointments Monday index and sam
 unrelated. So: replicated with matched year — where GP same-day bookings surge more on Mondays,
 ED Monday peaks are larger; total GP capacity flex is not related. Cannot separate shared Monday
 acute need from overflow with these data. Treat as robust association, mechanism open.
+
+## Weekends and time of day: A&E vs GP (added 10 Dec 2026)
+
+`scripts/ed_time_of_week.py` (ECDS National Tables 2025-26, hour x day, ambulance vs walk-in);
+output `data/ed_icb/run_output_time_of_week.txt`. Weekend GP provision added to
+`gp_dow_2526.py`; ICB weekend fits in `ed_icb_dow.py`.
+
+National (whole day, vs mean Tue-Fri): walk-ins Mon 1.124, Tue 1.059, Wed 0.999, Thu 0.976,
+Fri 0.967, Sat 0.890, Sun 0.900. Ambulance flat (0.99-1.01 every day). Rebased to Mon-Fri mean,
+ED walk-ins Mon->Fri 1.10/1.03/0.98/0.95/0.94 vs GP calls 1.40/1.08/1.00/0.96/0.95: same shape,
+ED about a quarter as steep. Monday walk-in excess = 396k/yr, 84% between 08:00-17:59, peak
+10:00 (+19%), starting at 08:00 (+12%). Weekends: daytime walk-ins (08-18h) 12% BELOW weekdays
+despite practices being shut; weekend excess only overnight (01-05h, +15-26%).
+Reading: ED walk-in demand follows the working-week help-seeking rhythm (and Monday catch-up),
+not GP availability — if ED were mainly the fallback when GP is unavailable, weekend daytime
+would be higher, not lower. Caveat: ECDS includes Type 3 UTC/MIU; some have reduced weekend hours.
+ICB: GP Saturday share of weekly appts 0.9-2.6% (GPAD may miss PCN hub activity). ED weekend
+index correlates POSITIVELY with GP weekend provision (r +0.47), attenuated by adjustment
+(adj p 0.16-0.26) — no sign that weekend GP provision lowers weekend ED share.
+Bank holidays: no public date-level A&E data; cannot be done without daily ECDS (DARS).
