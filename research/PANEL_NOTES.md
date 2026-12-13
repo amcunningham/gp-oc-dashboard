@@ -2032,3 +2032,22 @@ Limits: fieldwork is early in each year, so the 2026 survey precedes most of the
 ## 2026-12-10: NAO 2017 finding checked against the report
 
 Source: NAO, Improving patient access to general practice, HC 913, 11 January 2017 (full PDF supplied by AMC). Para 2.4: 14% of practices opened for 45 core hours or less in October 2015; "On average, there were 22 more A&E attendances per 1,000 registered patients (8%) at practices open for 45 core hours or less per week, after adjusting for differences in patients' age and sex." This is the NAO's own regression analysis (Appendix Two, paras 5-6: opening times October 2014 and 2015, GPPS 2014-15 and 2015-16, payments, staffing; regressions "controlled for patient profiles at each practice, staffing levels and some practice and clinical commissioning group-level characteristics"). The report does not name the A&E dataset. Para 3.9: higher enhanced service funding associated with fewer major A&E attendances (about £1,700 per attendance avoided); para 3.22: more non-GP clinical staff associated with fewer major A&E attendances. Summary para 4: the Department and NHS England "have not fully considered the consequences and cost-effectiveness of their commitment to extend access". The doc previously said "fewer than 45 hours" and "had not evaluated"; corrected.
+
+## 2026-12-13: to follow up — 111 Directory of Services and same-day primary care capacity
+
+Not yet in the analysis; held here to update later. A provider of GP-led urgent care (LinkedIn comment on the
+Substack post, Dec 2026) described its service being oversubscribed about five times its capacity in one month.
+Patients that NHS 111 had triaged as needing same-day treatment, for whom the Directory of Services (DoS) offered
+that service first, were rejected for lack of capacity and usually sent to a UTC or ED instead, although primary
+care would have been suitable. They also reported that commissioners preferred to fund UTC/ED capacity although
+the service's GP appointments cost a third to a tenth as much (not verified), and a 98% "intervention rate" for
+their ARI hub: no GP, 111, UTC or ED appointment within 7 days of an ARI hub appointment (no comparator).
+
+Why it matters: a route from same-day urgent primary care capacity to A&E that the analysis's access measures
+(in-hours appointments, staffing, GPPS, practice calls) do not capture. IUC ADC records the outcome recommended, not
+whether the first DoS service could accept the patient; national/contract-area totals would hide a local
+shortfall; redirected patients going to UTCs are outside the Type 1 counts.
+
+Open questions before adding a limitation: is this a local DoS arrangement or general? Are DoS rejections /
+"no capacity" returns recorded anywhere countable (DoS reporting, IUC ADC, local CAS data)? Ask permission before
+naming the provider.
