@@ -1,4 +1,4 @@
-"""Phone-sized chart: six services on a bank holiday Monday and the Tuesday after, as % of a normal
+"""Phone-sized chart: A&E, NHS 111, out of hours and general practice on a bank holiday Monday and the Tuesday after, as % of a normal
 Monday / Tuesday. 2025 Monday bank holidays (Easter, early May, spring, August), except online
 consultations (2026: Easter, early May, spring; no daily OC data for 2025).
 Inputs: data/ed_icb/ooh_111_bank_holidays_2025.csv, ed_gp_bank_holidays.csv, gp_oc_bank_holidays_2526.csv.
@@ -73,8 +73,8 @@ def main():
     body.append(f'<text class="ax" x="{W - 8}" y="53" text-anchor="end">dashed line = normal day</text>')
     trs = "".join(f"<tr><td>{r.label}</td><td>{r.mon:.1f}%</td><td>{r.tue:.1f}%</td></tr>" for _, r in v.iterrows())
     table = f"<table><tr><th>Service</th><th>BH Monday</th><th>Tuesday after</th></tr>{trs}</table>"
-    html = page("Six services over a bank holiday",
-                "Each day as % of a normal Monday / Tuesday", "\n".join(body),
+    html = page("A&amp;E, NHS 111, out of hours and general practice",
+                "Bank holiday Monday and the Tuesday after, as % of a normal day", "\n".join(body),
                 "Mean of 4 Monday bank hols 2025 (online consults: 3 in 2026).", table)
     open("figures/six_services_bank_holiday.html", "w").write(html)
     print(v.round(1).to_string())
