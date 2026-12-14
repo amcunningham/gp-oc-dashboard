@@ -2093,3 +2093,19 @@ shortfall; redirected patients going to UTCs are outside the Type 1 counts.
 Open questions before adding a limitation: is this a local DoS arrangement or general? Are DoS rejections /
 "no capacity" returns recorded anywhere countable (DoS reporting, IUC ADC, local CAS data)? Ask permission before
 naming the provider.
+
+## 2026-12-14: weekend before bank holidays, growth by department type, questions section
+
+Script: `scripts/ed_weekend_and_type_growth.py`. Added to the A&E analysis (doc rev 462) with a new section,
+"Questions raised in discussion" (commenters not named).
+
+- Easter weekends 2025 and 2026 (only weekends with daily EDSS data around a Monday bank holiday): Type 1 as % of
+  expected — Good Friday 96.8/97.9, Saturday 103.8/103.4, Sunday 98.4/97.8, Monday 83.4/87.7. Ordinary Saturdays
+  median 97.5% (range 94.6–101.6, n=13). Suggestive only.
+- ECDS 2025-26 national day/hour table (source of Monday and weekend figures) covers all department types:
+  26.6m attendances, 64.9% Type 1, 1.9% Type 2, 33.2% Types 3 & 4. The analysis now says so.
+- September 2026 vs 2025, monthly A&E, all providers: Type 1 unbooked +6.5%; Type 1 incl booked +6.0% (the figure
+  in the commentary table); Type 3 unbooked +6.0%; all types +6.4% unbooked, +5.8% incl booked. The rise did not
+  move between department types.
+- ECDS 2024/25 -> 2025/26: Type 1 +1.5% (17.03m -> 17.29m); Types 3 & 4 +6.4% (8.32m -> 8.85m), partly new or
+  reclassified units.
