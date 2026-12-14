@@ -2178,3 +2178,22 @@ Sept 2026 Type 1 = 1,503,149, matching the provider CSVs.
 - CORRECTION NEEDED: the A&E page (Test 3) says ECDS Type 1 rose 1.5% and Types 3 & 4 6.4% from 2024/25 to
   2025/26. ECDS national counts change with provider coverage; the monthly returns give Type 1 +2.1% and
   Type 3 +2.3% for 2025/26 (the faster Type 3 growth was in 2024/25, +8.1%).
+
+## 2026-12-14: ICB totals by department type (NHS England 'System Level Data'), Feb–Jun 2025 and Jan–Jun 2026
+
+Provider .xls files supplied by AMC (`data/ae_provider/`). Their System Level Data sheet gives NHS England's own
+ICB totals, all department types, booked + unbooked; national sums match the Monthly A&E Time Series exactly.
+All Type 3 is assigned (previous provider-code mapping reached 74%; old vs new Type 3 rates r = 0.68).
+ICBs reorganised April 2026 (42 -> 36, with splits of Frimley, Herts & West Essex, Suffolk & NE Essex).
+
+1. Levels, Feb–Jun 2025, 42 ICBs (`scripts/ed_icb_system_type3.py`): Type 3 per 1,000/month 3.0–24.4
+   (Type 3 share of attendances 11–65%). Type 1: no GPPS access measure associated after adjustment (as before).
+   Type 3: % of contacted who went to a UTC after failed contact adj beta +0.63 (0.27 to 0.99), r = 0.45;
+   % of Q15 group +0.67; share failing (asked Q15) +0.32, p = 0.14; contact experience −0.30, p = 0.09;
+   continuity −0.25, p = 0.08; same-day share −0.28, p = 0.10; appointments per head −0.11, p = 0.63.
+   Reading: Type 3 use and reported UTC use after failed contact go together (likely local UTC supply);
+   weak, non-significant hints that Type 3 rates are higher where access experience is worse.
+2. Growth, Feb–Jun 2026 vs Feb–Jun 2025, 32 comparable areas (30 unchanged ICBs + 3 merged groups built from
+   practices' 2025 and 2026 ICBs; `scripts/ed_icb_growth_2026.py`): national Type 1 +2.8%, Type 3 +1.4%,
+   all +2.3%; GP appointments +6.0%, same-day +7.4%. A&E growth (any type) unrelated to GP appointment
+   growth: r −0.26 to +0.12, all p > 0.4. Replaces the single-month (September, Type 1) test as the stronger version.
