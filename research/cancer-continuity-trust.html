@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Continuity, trust and emergency presentation of cancer</title>
+<meta name="description" content="Practice-level analysis for England of GP continuity, trust and waiting time against the share of cancers diagnosed through an emergency presentation, 2024/25.">
+<style>
+  :root { --ink:#1a1a1a; --mut:#667; --line:#ddd; --bg:#fafafa; --card:#fff; --acc:#155fa0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg);
+         margin:0; padding:1.2rem; line-height:1.55; }
+  .wrap { max-width: 880px; margin:0 auto; background:var(--card); border:1px solid var(--line);
+          border-radius:8px; padding:1.2rem 1.6rem 2rem; }
+  h1 { font-size:1.6rem; margin:.2rem 0 .3rem; line-height:1.25; }
+  h2 { font-size:1.2rem; margin:2rem 0 .5rem; border-bottom:1px solid var(--line); padding-bottom:.2rem; }
+  .sub { color:var(--mut); font-size:.92rem; margin:0 0 1rem; }
+  a { color:var(--acc); }
+  table { border-collapse:collapse; width:100%; margin:.8rem 0 1rem; font-size:.9rem; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:.35rem .5rem; text-align:left; vertical-align:top; }
+  th { background:#f1f3f5; }
+  td p, th p, li p { margin:0; }
+  code { overflow-wrap:anywhere; font-size:.85em; background:#f1f3f5; padding:0 .2rem; border-radius:3px; }
+  footer { color:var(--mut); font-size:.85rem; margin-top:2rem; border-top:1px solid var(--line); padding-top:.6rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1 id="continuity-trust-and-emergency-presentation-of-cancer">Continuity, trust and emergency presentation of cancer</h1>
+<p class="sub">Anne Marie Cunningham · 14 December 2026</p>
+<p><em>Replication and extension of Joyce et al. 2021 (J Public Health, <a href="https://doi.org/10.1093/pubmed/fdaa142">doi:10.1093/pubmed/fdaa142</a>). Practice-level analysis for England. Code and notes: <a href="https://github.com/amcunningham/gp-oc-dashboard/tree/main/research">gp-oc-dashboard repository</a>, script <a href="https://github.com/amcunningham/gp-oc-dashboard/blob/main/research/scripts/cancer_emergency_presentation_continuity.py"><code>research/scripts/cancer_emergency_presentation_continuity.py</code></a>.</em></p>
+<h2 id="data">Data</h2>
+<ul><li><p><strong>Outcome:</strong> share of new cancers diagnosed through an emergency presentation, by practice, 2024/25 (Fingertips, National Disease Registration Service). 5,951 practices with at least 5 cases; about 327,600 new cancers; 17.0% diagnosed as emergencies.</p></li><li><p><strong>Exposures (GP Patient Survey 2025, fieldwork January–March 2025; 2026 as a check):</strong></p><ul><li><p>continuity: % who usually get to see their preferred GP (Q7)</p></li><li><p>trust: % who &quot;definitely&quot; had confidence and trust in the healthcare professional at their last appointment (Q28)</p></li><li><p>same-day appointment (Q20); felt they waited too long (Q21); immediate next step after contact (Q13)</p></li><li><p>overall experience of contacting the practice (Q16)</p></li></ul></li><li><p><strong>Adjusted for:</strong> deprivation (IMD), % aged 65+, list size (log), rurality.</p></li><li><p><strong>Model:</strong> quasi-binomial regression weighted by number of cases (variation between practices about 1.3 times what chance alone would give). Odds ratios are per 10 percentage points of the survey measure.</p></li></ul>
+<h2 id="share-of-cancers-diagnosed-as-emergencies-by-fifth-of-practices-unadjusted">Share of cancers diagnosed as emergencies, by fifth of practices (unadjusted)</h2>
+<table><thead><tr><th>Fifth</th><th>Continuity (GPPS 2025)</th><th>Trust, &quot;yes, definitely&quot; (GPPS 2025)</th></tr></thead><tbody><tr><td>Lowest</td><td>17.7%</td><td>18.4%</td></tr><tr><td>2</td><td>17.6%</td><td>18.0%</td></tr><tr><td>3</td><td>17.0%</td><td>16.8%</td></tr><tr><td>4</td><td>16.5%</td><td>16.1%</td></tr><tr><td>Highest</td><td>15.9%</td><td>15.8%</td></tr></tbody></table>
+<p>Practices with high continuity and high trust serve less deprived areas (mean IMD for trust falls from 27.4 in the lowest fifth to 19.3 in the highest), so part of each gap is deprivation.</p>
+<h2 id="continuity">Continuity</h2>
+<table><thead><tr><th>Model</th><th>Continuity OR (95% CI)</th></tr></thead><tbody><tr><td>Unadjusted</td><td>0.974 (0.967–0.980)</td></tr><tr><td>Adjusted</td><td>0.984 (0.977–0.990)</td></tr><tr><td>Adjusted, GPPS 2026</td><td>0.986 (0.979–0.992)</td></tr><tr><td>Adjusted, 3-year mean</td><td>0.978 (0.970–0.985)</td></tr></tbody></table>
+<h2 id="waiting-time">Waiting time</h2>
+<table><thead><tr><th>Model (all adjusted)</th><th>Continuity</th><th>Waiting measure</th></tr></thead><tbody><tr><td>+ same-day appointment</td><td>0.983 (0.977–0.990)</td><td>1.010 (0.995–1.026)</td></tr><tr><td>+ felt they waited too long</td><td>0.990 (0.983–0.997)</td><td>1.020 (1.011–1.030)</td></tr><tr><td>+ immediate next step</td><td>0.983 (0.976–0.990)</td><td>1.005 (0.998–1.012)</td></tr><tr><td>+ same-day and waited too long</td><td>0.989 (0.982–0.996)</td><td>same-day 1.017 (1.002–1.033); too long 1.022 (1.013–1.032)</td></tr></tbody></table>
+<p>How quickly patients are seen is not associated with fewer emergency diagnoses, and does not explain the continuity association. Feeling the wait was too long is associated with more, and reduces the continuity association by about a third.</p>
+<h2 id="trust">Trust</h2>
+<table><thead><tr><th>Model (all adjusted)</th><th>Continuity</th><th>Trust</th><th>Other</th></tr></thead><tbody><tr><td>Trust alone, GPPS 2025</td><td>–</td><td>0.955 (0.945–0.966)</td><td>–</td></tr><tr><td>Trust alone, GPPS 2026</td><td>–</td><td>0.963 (0.953–0.974)</td><td>–</td></tr><tr><td>Continuity + trust</td><td>0.996 (0.989–1.004)</td><td>0.958 (0.946–0.971)</td><td>–</td></tr><tr><td>+ waited too long</td><td>0.997</td><td>0.964 (0.951–0.978)</td><td>1.009 (0.999–1.019)</td></tr><tr><td>+ contact experience</td><td>1.001</td><td>0.973 (0.957–0.988)</td><td>0.980 (0.968–0.992)</td></tr></tbody></table>
+<p>Trust is the strongest and most robust association tested. With trust in the model, continuity adds nothing, which fits continuity working partly through trust: patients who see their own GP are more likely to trust whoever they saw. At practice level the two cannot be separated.</p>
+<h2 id="contact-experience">Contact experience</h2>
+<p>Adding overall experience of contacting the practice (Q16) to continuity: continuity 0.998 (0.990–1.006); contact experience 0.966 (0.958–0.974). Contact experience may partly reflect getting the preferred clinician, so this adjustment may remove part of the continuity effect.</p>
+<h2 id="correlations-between-practice-measures-gpps-2025">Correlations between practice measures (GPPS 2025)</h2>
+<table><thead><tr><th></th><th>Trust</th><th>Contact experience</th><th>Overall satisfaction</th><th>Waited too long</th></tr></thead><tbody><tr><td>Continuity</td><td>0.57</td><td>0.64</td><td>–</td><td>−0.49</td></tr><tr><td>Trust</td><td>1</td><td>0.74</td><td>0.80</td><td>−0.61</td></tr></tbody></table>
+<h2 id="caveats">Caveats</h2>
+<ul><li><p>Ecological and cross-sectional: practices, not patients. Survey respondents are mostly not the patients later diagnosed with cancer.</p></li><li><p>Trust correlates 0.80 with overall satisfaction, so it may partly be a general &quot;well-regarded practice&quot; signal.</p></li><li><p>The GPPS continuity measure is noisy (year-to-year correlation about 0.65), which weakens associations.</p></li><li><p>Trust is measured for the last professional seen, not for &quot;my GP&quot;. Trust in a patient&#39;s own GP is not measured anywhere.</p></li></ul>
+
+<footer>I write here in a personal capacity. This analysis is not produced, endorsed or reviewed by NHS England or any organisation I work with.</footer>
+</div>
+</body>
+</html>

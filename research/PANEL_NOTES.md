@@ -245,7 +245,7 @@ domain-level QOF might still differ. File `xsec_qof.csv`.
 Fingertips 91355 (NDRS): emergency admissions WITH cancer, crude rate/100k registered, practice
 level, 2024/25 (mean 522). NOTE: measures any emergency admission of a cancer patient — mixes
 route-to-diagnosis with crisis care of known cancer; NOT the same as % diagnosed via emergency
-presentation (not published at practice level). Added % 65+ (workforce census age bands) as
+presentation (now available: see 2026-12-14 note below). Added % 65+ (workforce census age bands) as
 control — dominates (β≈20/100k per pp, model R²=0.48). File `xsec_cancer_em.csv`.
 
 - GP same-day % : full model −0.36/100k per pp (p=0.03) — 10pp more GP same-day ≈ −3.6/100k
@@ -255,6 +255,48 @@ No evidence same-day-dominant models increase cancer emergency admissions.
 
 General ED attendance/admissions NOT published below sub-ICB (patient side) / provider (hospital
 side); ECDS holds GP_PRACTICE_CODE_TRACED so practice tabulations need DARS, OpenSAFELY, or CPRD.
+
+## 2026-12-14: continuity and emergency presentation of cancer (Joyce et al. 2021 replicated; not for the A&E analysis)
+
+Placed with the July cancer sections. Not pertinent to the A&E question (it concerns route to cancer diagnosis, not attendance volume), so kept here only.
+Joyce et al. 2021, J Public Health, doi:10.1093/pubmed/fdaa142 (practice level, England 2017/18).
+
+Correction to the note above: Fingertips now publishes practice-level counts of cancers diagnosed via emergency
+presentation (and other routes), 2024/25 (`data/fingertips_cancer_emergency_practice.csv`).
+Script: `scripts/cancer_emergency_presentation_continuity.py`.
+
+- 5,951 practices (≥5 cases), ~327,600 new cancers; 17.0% diagnosed via emergency presentation.
+- By fifth of GPPS 2025 continuity (lowest to highest): 17.7%, 17.6%, 17.0%, 16.5%, 15.9%. GPPS 2026: 17.8% to 15.9%.
+- Quasi-binomial GLM (Pearson scale ~1.28), OR per 10pp continuity:
+  unadjusted 0.974 (0.967–0.980); adjusted for IMD, % 65+, log list size, rurality 0.984 (0.977–0.990);
+  GPPS 2026 0.986 (0.979–0.992); 3-year mean 0.978 (0.970–0.985).
+- Adding overall experience of contacting the practice (GPPS Q16, `access_satisfaction`): continuity 0.998
+  (0.990–1.006); contact experience 0.966 (0.958–0.974) per 10pp. Correlation with continuity r = 0.64. Q16 may
+  partly reflect getting the preferred clinician (a mediator), so this adjustment may remove part of the
+  continuity effect; it does not show continuity adds nothing.
+- Waiting-time measures (GPPS 2025, each per 10pp, alongside continuity and the base covariates):
+  - same-day appointment (Q20, `pt_same_day`): 1.010 (0.995–1.026); continuity 0.983 (0.977–0.990)
+  - felt they waited too long (Q21, `wait_too_long`): 1.020 (1.011–1.030); continuity 0.990 (0.983–0.997)
+    (r = −0.49 with continuity)
+  - immediate next step after contact (Q13, `nextstep_immediate`): 1.005 (0.998–1.012); continuity 0.983 (0.976–0.990)
+  - both Q20 and Q21: continuity 0.989 (0.982–0.996); same-day 1.017 (1.002–1.033); waited too long 1.022 (1.013–1.032)
+  Speed of being seen is not associated with fewer emergency presentations (same-day slightly higher in the joint model); the continuity association is not
+  explained by it. Feeling the wait was too long is associated, and attenuates continuity by about a third.
+- Caveats: ecological, cross-sectional; GPPS continuity noisy (year-to-year r ~0.65), which attenuates.
+- Trust (GPPS Q28, "Did you have confidence and trust in the healthcare professional?" at the last appointment;
+  extract `data/gpps_trust_practice.csv` from the GPPS 2025 and 2026 practice files, gp-patient.co.uk).
+  `trust_def` = % "Yes, definitely" (mean 64.4%, SD 10.5); `trust_any` = % any yes (mean 92.6%, ceiling).
+  Correlations of trust_def with continuity 0.57, contact experience 0.74, overall satisfaction 0.80, waited too long −0.61.
+  - EP share by fifth of trust_def 2025 (lowest to highest): 18.4%, 18.0%, 16.8%, 16.1%, 15.8% (mean IMD 27.4 to 19.3).
+  - OR per 10pp, adjusted for base covariates: trust_def 2025 0.955 (0.945–0.966); trust_def 2026 0.963 (0.953–0.974);
+    trust_any 2025 0.910 (0.888–0.931).
+  - With continuity: trust_def 0.958 (0.946–0.971), continuity 0.996 (0.989–1.004).
+  - + waited too long: trust_def 0.964 (0.951–0.978), continuity 0.997, waited too long 1.009 (0.999–1.019).
+  - + contact experience: trust_def 0.973 (0.957–0.988), contact experience 0.980 (0.968–0.992), continuity 1.001.
+  Trust is the strongest and most robust association tested; with it in the model, continuity adds nothing,
+  consistent with continuity working partly through trust (the two cannot be separated at practice level).
+  Caveat: trust correlates 0.80 with overall satisfaction, so it may partly be a general "well-regarded practice"
+  signal; survey respondents are mostly not the patients later diagnosed with cancer.
 
 ## Critique: Jamieson, Gravelle & Santos (Health Policy 2025) — avoidable ED attendance (added 7 Jul 2026, per AMC)
 
