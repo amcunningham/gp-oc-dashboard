@@ -2109,3 +2109,115 @@ Script: `scripts/ed_weekend_and_type_growth.py`. Added to the A&E analysis (doc 
   move between department types.
 - ECDS 2024/25 -> 2025/26: Type 1 +1.5% (17.03m -> 17.29m); Types 3 & 4 +6.4% (8.32m -> 8.85m), partly new or
   reclassified units.
+
+## 2026-12-14: GPPS Q15 — what people did after failed contact (scripts/gpps_q15.py)
+
+Prompted by discussion (failed GP contact and UTC/Type 3 use). Extract `data/gpps_q15_practice.csv` (GPPS 2025
+and 2026 practice files, weighted counts); output `data/run_output_gpps_q15.txt`.
+
+Q15 "What did you do when you couldn't contact your GP practice or didn't know what the next step would be?"
+(multi) is asked of Q11 phone dropouts/unanswered AND all three non-"Yes" Q12 answers (No; told to contact
+again; couldn't contact): base matches within 2% both years. NB the earlier ICB `contact_fail` measure
+(Q12 told again + couldn't contact) covers under half of the Q15 group.
+
+1. National. Asked Q15: 20.0% of those who contacted (2025), 17.9% (2026). Q15 group mix 2025 -> 2026: phone
+   dropouts 12.9 -> 9.5%, didn't know next step 39.6 -> 47.0%, told to contact again 41.6 -> 37.1%,
+   couldn't contact 5.9 -> 6.3%. Went to A&E: 6.7% of Q15 group = 1.34% of everyone who contacted (2025),
+   1.22% (2026); UTC 0.88% -> 0.76%; phoned 111 2.02% -> 1.70%. Self-reported, last contact (any reason, up to
+   12+ months earlier). Comparable to Cowling 2014's 1.6% (GPPS 2012/13). Fell while A&E attendances rose.
+2. ICB levels (2025, n=42; Type 3 n=39 with mapped Type 3): nothing associated with Type 1 after adjustment.
+   Type 3 rate vs % of Q15 group saying UTC: r +0.27, adj beta +0.29 (−0.01 to 0.59), p=0.05; vs % of
+   contacted saying UTC p=0.10. Share failing / asked Q15 not associated with Type 3 (r 0.02). Reading: where
+   UTCs are available, people who fail use them (supply), not more failure -> more Type 3.
+   ICB range: asked Q15 13.6–27.5%; A&E per contacted 0.39–2.73%; UTC 0.17–2.21%.
+3. ICB change 2025 -> 2026 vs Type 1 growth Sept 25 -> Sept 26 (n=40; E54000052/53 vs 63/64 code change
+   unmatched): change in A&E-after-failure r +0.22 (p=0.17) with Type 1 incl booked growth; asked Q15
+   r +0.07; UTC r +0.06. No relationship.
+4. Practice level (2025, n=5,078 with >=50 weighted contacts; WLS by contacted; per 1 SD): going to A&E after
+   failure (mean 1.25 per 100 contacted) higher with deprivation (+0.31) and lower with % 65+ (−0.35) and
+   continuity (−0.42); same-day share −0.07 (p=0.04); appointments per head and OC volume null. UTC similar
+   (continuity −0.29, deprivation +0.22, OC volume −0.05, same-day −0.06). Continuity and Q15 come from the same
+   survey respondents, so part of the continuity association is shared measurement (people who get their
+   preferred GP rarely fail to get help): asked Q15 −4.9 per SD continuity.
+
+## 2026-12-14: GPPS series 2018–2026 — went to A&E after not getting an appointment / help
+(scripts/gpps_ae_after_fail_series.py -> data/gpps_ae_after_fail_series.csv)
+
+Share of everyone who tried to get an appointment / contacted the practice who said they went to A&E afterwards.
+Three question versions, not comparable across the breaks:
+
+| Year | Version | Asked (% of all who tried) | Went to A&E (% of all) | UTC (% of all) | 111 / NHS helpline (% of all) |
+|---|---|---|---|---|---|
+| 2018 | A: declined an offered appointment | 5.5 | 0.61 | – | 0.40 |
+| 2019 | A | 5.8 | 0.69 | – | 0.45 |
+| 2020 | A | 6.2 | 0.78 | – | 0.50 |
+| 2021 | B: not offered or declined | 10.1 | 0.77 | – | 0.85 |
+| 2022 | B | 15.1 | 1.66 | – | 1.65 |
+| 2023 | B | 15.7 | 1.92 | – | 1.90 |
+| 2024 | C: couldn't contact / didn't know next step | 21.0 | 1.37 | 0.86 | 2.13 |
+| 2025 | C | 20.0 | 1.34 | 0.88 | 2.02 |
+| 2026 | C | 18.0 | 1.22 | 0.76 | 1.70 |
+
+Within each version: rising 2018–2020 and 2021–2023 (largely because more people were asked: those not getting
+an appointment rose), falling 2024–2026. 2021 fieldwork Jan–Apr 2021 (pandemic). Version A asked only people who
+declined an offered appointment, so it misses those not offered one. Sources: 2020 Results and Trends PDF
+(2018–2020), 2023 Results and Trends xlsx (2021–2023), 2024 National Results xlsx, 2025–26 practice sums;
+files in data/gpps_national/. Self-reported; "A&E" is the respondent's description.
+
+## 2026-12-14: Monthly A&E Time Series to November 2026, by type (scripts/ae_timeseries_by_type.py)
+
+Source: NHS England Monthly A&E Time Series, published 10 Dec 2026 (supplied by AMC; england.nhs.uk blocks
+automated download from the sandbox), `data/ae_timeseries/`. England, booked + unbooked, provider basis.
+Sept 2026 Type 1 = 1,503,149, matching the provider CSVs.
+
+- Year-on-year by month, 2026: Type 1 +1.9% to +6.2% (Jan 5.6, Feb 2.1, Mar 1.9, Apr 3.1, May 2.7, Jun 4.1, Jul 3.2,
+  Aug 3.8, Sep 6.0, Oct 4.5, Nov 6.2); Type 3 +0.0% to +5.2%; total emergency admissions −2.2% to +2.6%.
+  "5–6%" growth fits Sept–Nov 2026 only. Jan–Nov 2026: Type 1 +3.9%, Type 3 +2.6%, all +3.5%, admissions −0.4%.
+- In 2026 Type 1 grew faster than Type 3; Type 3 share of attendances 35.6–37.1%, slightly falling.
+- Financial years: 2024/25 Type 1 +1.4%, Type 3 +8.1%; 2025/26 Type 1 +2.1%, Type 3 +2.3%, admissions −1.1%.
+- CORRECTION NEEDED: the A&E page (Test 3) says ECDS Type 1 rose 1.5% and Types 3 & 4 6.4% from 2024/25 to
+  2025/26. ECDS national counts change with provider coverage; the monthly returns give Type 1 +2.1% and
+  Type 3 +2.3% for 2025/26 (the faster Type 3 growth was in 2024/25, +8.1%).
+
+## 2026-12-14: ICB totals by department type (NHS England 'System Level Data'), Feb–Jun 2025 and Jan–Jun 2026
+
+Provider .xls files supplied by AMC (`data/ae_provider/`). Their System Level Data sheet gives NHS England's own
+ICB totals, all department types, booked + unbooked; national sums match the Monthly A&E Time Series exactly.
+All Type 3 is assigned (previous provider-code mapping reached 74%; old vs new Type 3 rates r = 0.68).
+ICBs reorganised April 2026 (42 -> 36, with splits of Frimley, Herts & West Essex, Suffolk & NE Essex).
+
+1. Levels, Feb–Jun 2025, 42 ICBs (`scripts/ed_icb_system_type3.py`): Type 3 per 1,000/month 3.0–24.4
+   (Type 3 share of attendances 11–65%). Type 1: no GPPS access measure associated after adjustment (as before).
+   Type 3: % of contacted who went to a UTC after failed contact adj beta +0.63 (0.27 to 0.99), r = 0.45;
+   % of Q15 group +0.67; share failing (asked Q15) +0.32, p = 0.14; contact experience −0.30, p = 0.09;
+   continuity −0.25, p = 0.08; same-day share −0.28, p = 0.10; appointments per head −0.11, p = 0.63.
+   Reading: Type 3 use and reported UTC use after failed contact go together (likely local UTC supply);
+   weak, non-significant hints that Type 3 rates are higher where access experience is worse.
+2. Growth, Feb–Jun 2026 vs Feb–Jun 2025, 32 comparable areas (30 unchanged ICBs + 3 merged groups built from
+   practices' 2025 and 2026 ICBs; `scripts/ed_icb_growth_2026.py`): national Type 1 +2.8%, Type 3 +1.4%,
+   all +2.3%; GP appointments +6.0%, same-day +7.4%. A&E growth (any type) unrelated to GP appointment
+   growth: r −0.26 to +0.12, all p > 0.4. Replaces the single-month (September, Type 1) test as the stronger version.
+- (update) Full Test 2 measure list against NHS England ICB totals, Feb–Jun 2025 (Type 1 / Type 3 / all types).
+  All types: no measure associated after adjustment except reported UTC use after failed contact (+0.53, p<0.01).
+  Type 3: GP partner FTE per 10,000 −0.46 (p = 0.03) — one of 16 measures x 3 outcomes, so could be chance;
+  contact experience −0.30 (p = 0.09), continuity −0.25 (0.08), same-day share −0.28 (0.10), asked Q15 +0.32 (0.14).
+  Type 1 with system totals reproduces the earlier Type 1 results (no association).
+
+## 2026-12-14: change in GPPS Q15 (2025 -> 2026) vs A&E growth by type (Feb–Jun 2026), 32 areas
+(scripts/gpps_q15_change_vs_ae_growth.py -> data/ed_icb/q15_change_vs_ae_growth.csv, run_output_q15_change.txt)
+
+Rates per 100 who contacted their practice; area Q15 bases 800–(median 2,618) unweighted respondents in 2025.
+- Change in "went to UTC after failing" vs Type 3 growth: r = +0.40, WLS slope +13.9 pp growth per pp
+  (3.7 to 24.1), p = 0.01; Spearman +0.39. Excluding 5 areas with |Type 3 growth| > 10% (likely
+  reclassification, e.g. Dorset Type 3 −11%, Type 1 +12%): r = +0.39, p = 0.05.
+- Change in "went to A&E after failing" vs all-types growth r = +0.54 (p < 0.01); vs Type 3 +0.38 (p = 0.03);
+  vs Type 1 +0.36 (p = 0.08; excl. extremes +0.18, p = 0.36).
+- Change in the share failing (asked Q15) vs any growth: r 0.03–0.20, all p > 0.3.
+Reading: areas where people who failed to get help increasingly said they went to A&E or a UTC saw more
+attendance growth, but the share failing to get help did not change more there. Self-reports track where
+people go; this is about destination, not more failure. Whether the size fits a direct effect depends on
+how many contacts each survey answer stands for: counted per person, a 0.1 pp change is far too small to add
+~1.4% to Type 3 attendances; scaled per contact attempt (as Cowling et al. 2014, ~360m attempts a year) it would
+be about 3% of Type 3 attendances, so a direct effect is not ruled out. Direction is not established: local
+changes (e.g. UTC opening, hours, streaming) could raise both reported use and recorded attendances. Supersedes the 40-ICB
+Sept-only Type 1 change test (r = +0.22, p = 0.17) now on the page.

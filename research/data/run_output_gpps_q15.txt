@@ -1,0 +1,99 @@
+1. NATIONAL
+                   2025        2026
+contacted    668960.707  623523.341
+asked_q15        20.033      17.949
+base_check        0.980       0.984
+grp_phone        12.930       9.534
+grp_no           39.608      47.028
+grp_again        41.558      37.116
+grp_couldnt       5.904       6.323
+
+% of the Q15 group / % of everyone who contacted:
+                       2025 % of Q15 group  2026 % of Q15 group  2025 % of contacted  2026 % of contacted
+tried again                          51.42                49.64                10.30                 8.91
+self-treated                         11.72                11.69                 2.35                 2.10
+friend/family                         7.06                 7.40                 1.41                 1.33
+pharmacy                             11.03                10.95                 2.21                 1.97
+phoned 111                           10.11                 9.48                 2.02                 1.70
+111 online                            2.68                 3.02                 0.54                 0.54
+looked online                        11.98                13.14                 2.40                 2.36
+A&E                                   6.69                 6.80                 1.34                 1.22
+UTC                                   4.38                 4.25                 0.88                 0.76
+different NHS service                 2.89                 2.91                 0.58                 0.52
+advice elsewhere                     11.16                12.24                 2.24                 2.20
+nothing                              16.91                18.87                 3.39                 3.39
+
+2. ICB LEVELS (GPPS 2025) vs A&E attendance rates (Jan-May 2025)
+ICBs matched: 42
+      asked_q15  per_contacted_A&E  per_contacted_UTC  pct_A&E  pct_UTC  per_contacted_phoned 111
+mean      19.66               1.27               0.83     6.29     4.01                      2.01
+min       13.58               0.39               0.17     2.91     1.21                      0.99
+25%       16.50               1.01               0.44     5.17     2.53                      1.46
+50%       19.55               1.19               0.73     5.98     3.91                      1.85
+75%       21.53               1.58               1.12     7.42     5.11                      2.40
+max       27.52               2.73               2.21    10.34     8.02                      4.32
+ outcome                      measure  n     r  beta_adj  ci_lo  ci_hi  p_adj
+t1_per1k   asked Q15 (% of contacted) 42  0.21     -0.06  -0.42   0.30   0.73
+t1_per1k went to A&E (% of contacted) 42  0.28      0.15  -0.30   0.60   0.52
+t1_per1k went to UTC (% of contacted) 42  0.22      0.06  -0.26   0.39   0.70
+t1_per1k went to A&E (% of Q15 group) 42  0.30      0.27  -0.14   0.68   0.20
+t1_per1k went to UTC (% of Q15 group) 42  0.20      0.05  -0.26   0.37   0.75
+t1_per1k  phoned 111 (% of contacted) 42  0.09     -0.05  -0.34   0.23   0.71
+t3_per1k   asked Q15 (% of contacted) 39  0.02     -0.14  -0.59   0.30   0.52
+t3_per1k went to A&E (% of contacted) 39  0.06     -0.08  -0.63   0.47   0.76
+t3_per1k went to UTC (% of contacted) 39  0.24      0.25  -0.05   0.56   0.10
+t3_per1k went to A&E (% of Q15 group) 39  0.04     -0.06  -0.56   0.45   0.82
+t3_per1k went to UTC (% of Q15 group) 39  0.27      0.29  -0.01   0.59   0.05
+t3_per1k  phoned 111 (% of contacted) 39 -0.00     -0.11  -0.51   0.29   0.58
+
+3. ICB CHANGE: GPPS 2025 -> 2026 against Type 1 growth Sept 2025 -> Sept 2026
+ICBs matched: 40 of 42 growth rows and 42 GPPS ICBs
+      d_asked_q15  d_per_contacted_A&E  d_per_contacted_UTC  ae_t1b_growth
+mean        -2.05                -0.11                -0.13           6.10
+min         -6.07                -1.15                -1.05          -5.22
+25%         -2.74                -0.25                -0.26           4.01
+50%         -1.80                -0.04                -0.08           6.07
+75%         -1.18                 0.05                 0.03           8.66
+max          0.30                 0.41                 0.27          14.70
+d_asked_q15            vs ae_t1b_growth  n=40 r=+0.07 (p=0.69) spearman=+0.02 (p=0.90)
+d_asked_q15            vs ae_t1_growth   n=40 r=+0.16 (p=0.33) spearman=+0.13 (p=0.43)
+d_per_contacted_A&E    vs ae_t1b_growth  n=40 r=+0.22 (p=0.17) spearman=+0.24 (p=0.14)
+d_per_contacted_A&E    vs ae_t1_growth   n=40 r=+0.09 (p=0.58) spearman=+0.13 (p=0.43)
+d_per_contacted_UTC    vs ae_t1b_growth  n=40 r=+0.06 (p=0.73) spearman=+0.05 (p=0.76)
+d_per_contacted_UTC    vs ae_t1_growth   n=40 r=-0.08 (p=0.64) spearman=-0.07 (p=0.67)
+
+4. PRACTICE LEVEL (GPPS 2025): going to A&E / UTC after failed contact, per 100 who contacted
+practices: 5078 | mean per 100 contacted: A&E 1.25 UTC 0.82
+
+asked_c: R2=0.412; coefficient = change in outcome (per 100 contacted) per 1 SD
+               coef     lo     hi      p
+imd_score     2.604  2.299  2.910  0.000
+pct65plus    -1.561 -1.888 -1.234  0.000
+rural        -0.093 -0.350  0.165  0.481
+log_list      0.599  0.324  0.875  0.000
+sd_share      0.044 -0.236  0.325  0.757
+appts_percap -0.714 -1.010 -0.418  0.000
+oc_rate_12m  -0.856 -1.094 -0.619  0.000
+continuity   -4.887 -5.141 -4.633  0.000
+
+ae_c: R2=0.163; coefficient = change in outcome (per 100 contacted) per 1 SD
+               coef     lo     hi      p
+imd_score     0.311  0.243  0.380  0.000
+pct65plus    -0.350 -0.430 -0.270  0.000
+rural        -0.011 -0.058  0.036  0.660
+log_list      0.000 -0.058  0.059  0.993
+sd_share     -0.066 -0.128 -0.004  0.037
+appts_percap -0.026 -0.095  0.042  0.449
+oc_rate_12m   0.006 -0.046  0.059  0.809
+continuity   -0.417 -0.466 -0.368  0.000
+
+utc_c: R2=0.097; coefficient = change in outcome (per 100 contacted) per 1 SD
+               coef     lo     hi      p
+imd_score     0.217  0.160  0.274  0.000
+pct65plus    -0.170 -0.237 -0.104  0.000
+rural         0.003 -0.041  0.047  0.884
+log_list      0.044 -0.015  0.103  0.141
+sd_share     -0.063 -0.116 -0.009  0.021
+appts_percap -0.025 -0.087  0.036  0.420
+oc_rate_12m  -0.052 -0.096 -0.008  0.020
+continuity   -0.294 -0.340 -0.247  0.000

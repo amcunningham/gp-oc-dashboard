@@ -1,0 +1,10 @@
+year,version,denominator,asked_pct,ae_pct_of_asked,ae_pct_of_all,utc_pct_of_all,nhs111_pct_of_all
+2018,A: declined an offered appointment,704845.0,5.54,11.1,0.61,,0.4
+2019,A: declined an offered appointment,714393.0,5.84,11.8,0.69,,0.45
+2020,A: declined an offered appointment,679476.0,6.22,12.5,0.78,,0.5
+2021,B: not offered or declined an appointment,764383.78,10.08,7.65,0.77,,0.85
+2022,B: not offered or declined an appointment,662657.51,15.12,10.97,1.66,,1.65
+2023,B: not offered or declined an appointment,703821.38,15.69,12.21,1.92,,1.9
+2024,C: couldn't contact / didn't know next step,659628.0,20.95,6.55,1.37,0.86,2.13
+2025,C: couldn't contact / didn't know next step,668960.71,20.03,6.69,1.34,0.88,2.02
+2026,C: couldn't contact / didn't know next step,623523.34,17.95,6.8,1.22,0.76,1.7

@@ -1,0 +1,74 @@
+Months: 5; ICBs: 42
+Old partly mapped Type 3 vs system Type 3, r = 0.68 | Type 1 old vs system r = 0.99
+      t1_sys_per1k  t3_sys_per1k  all_sys_per1k  t3_share
+mean          22.1          13.2           36.0      36.3
+min           11.2           3.0           20.5      11.4
+25%           19.7           9.4           32.0      28.4
+50%           22.6          12.7           34.8      36.6
+75%           24.5          16.3           38.3      43.0
+max           32.3          24.4           55.1      65.1
+      outcome                                                      measure  n     r  beta_adj  ci_lo  ci_hi  p_adj
+ t1_sys_per1k                    good experience contacting practice (Q16) 42 -0.16     -0.09  -0.40   0.22   0.58
+ t1_sys_per1k                     told to contact again / couldn't contact 42  0.25      0.12  -0.22   0.46   0.50
+ t1_sys_per1k                               asked Q15 (any failed contact) 42  0.19     -0.02  -0.39   0.36   0.93
+ t1_sys_per1k            went to A&E after failed contact (% of contacted) 42  0.24      0.17  -0.28   0.62   0.47
+ t1_sys_per1k            went to UTC after failed contact (% of contacted) 42  0.24      0.13  -0.21   0.46   0.46
+ t1_sys_per1k                                 went to UTC (% of Q15 group) 42  0.22      0.11  -0.22   0.44   0.51
+ t1_sys_per1k                                     GP appointments per head 42 -0.08      0.12  -0.33   0.56   0.61
+ t1_sys_per1k                               same-day share of appointments 42  0.19      0.05  -0.30   0.39   0.79
+ t1_sys_per1k                                                   continuity 42 -0.06      0.01  -0.30   0.33   0.93
+ t1_sys_per1k                                 easy to get through by phone 42 -0.13     -0.11  -0.38   0.16   0.41
+ t1_sys_per1k went to A&E after failing (% of respondents, Test 2 measure) 42  0.25      0.22  -0.20   0.63   0.31
+ t1_sys_per1k                                            GP FTE per 10,000 42  0.19      0.23  -0.11   0.57   0.19
+ t1_sys_per1k                                    GP partner FTE per 10,000 42 -0.11     -0.10  -0.54   0.35   0.68
+ t1_sys_per1k                               online consultations per 1,000 42 -0.04      0.08  -0.17   0.34   0.52
+ t1_sys_per1k                                 calls to practices per 1,000 42  0.09     -0.05  -0.56   0.47   0.86
+ t1_sys_per1k                                 calls abandoned in queue (%) 42  0.09      0.14  -0.17   0.45   0.38
+ t3_sys_per1k                    good experience contacting practice (Q16) 42 -0.23     -0.30  -0.64   0.04   0.09
+ t3_sys_per1k                     told to contact again / couldn't contact 42  0.16      0.18  -0.22   0.58   0.38
+ t3_sys_per1k                               asked Q15 (any failed contact) 42  0.19      0.32  -0.10   0.73   0.14
+ t3_sys_per1k            went to A&E after failed contact (% of contacted) 42  0.10      0.24  -0.30   0.78   0.39
+ t3_sys_per1k            went to UTC after failed contact (% of contacted) 42  0.45      0.63   0.27   0.99   0.00
+ t3_sys_per1k                                 went to UTC (% of Q15 group) 42  0.51      0.67   0.36   0.99   0.00
+ t3_sys_per1k                                     GP appointments per head 42  0.07     -0.11  -0.55   0.33   0.63
+ t3_sys_per1k                               same-day share of appointments 42 -0.22     -0.28  -0.62   0.06   0.10
+ t3_sys_per1k                                                   continuity 42 -0.24     -0.25  -0.54   0.03   0.08
+ t3_sys_per1k                                 easy to get through by phone 42 -0.15     -0.16  -0.49   0.17   0.35
+ t3_sys_per1k went to A&E after failing (% of respondents, Test 2 measure) 42  0.07      0.08  -0.42   0.59   0.75
+ t3_sys_per1k                                            GP FTE per 10,000 42 -0.07     -0.29  -0.69   0.10   0.15
+ t3_sys_per1k                                    GP partner FTE per 10,000 42 -0.10     -0.46  -0.87  -0.05   0.03
+ t3_sys_per1k                               online consultations per 1,000 42 -0.09      0.01  -0.25   0.26   0.97
+ t3_sys_per1k                                 calls to practices per 1,000 42  0.18     -0.07  -0.57   0.44   0.80
+ t3_sys_per1k                                 calls abandoned in queue (%) 42 -0.05     -0.01  -0.36   0.35   0.97
+all_sys_per1k                    good experience contacting practice (Q16) 42 -0.29     -0.27  -0.61   0.07   0.12
+all_sys_per1k                     told to contact again / couldn't contact 42  0.30      0.20  -0.19   0.60   0.30
+all_sys_per1k                               asked Q15 (any failed contact) 42  0.30      0.21  -0.20   0.62   0.31
+all_sys_per1k            went to A&E after failed contact (% of contacted) 42  0.25      0.23  -0.27   0.73   0.37
+all_sys_per1k            went to UTC after failed contact (% of contacted) 42  0.50      0.53   0.20   0.87   0.00
+all_sys_per1k                                 went to UTC (% of Q15 group) 42  0.54      0.56   0.27   0.85   0.00
+all_sys_per1k                                     GP appointments per head 42 -0.04     -0.01  -0.46   0.44   0.95
+all_sys_per1k                               same-day share of appointments 42 -0.01     -0.17  -0.53   0.19   0.35
+all_sys_per1k                                                   continuity 42 -0.22     -0.17  -0.46   0.13   0.27
+all_sys_per1k                                 easy to get through by phone 42 -0.20     -0.18  -0.47   0.11   0.24
+all_sys_per1k went to A&E after failing (% of respondents, Test 2 measure) 42  0.24      0.18  -0.27   0.62   0.43
+all_sys_per1k                                            GP FTE per 10,000 42  0.06     -0.04  -0.43   0.34   0.83
+all_sys_per1k                                    GP partner FTE per 10,000 42 -0.19     -0.42  -0.90   0.05   0.08
+all_sys_per1k                               online consultations per 1,000 42 -0.11      0.04  -0.20   0.27   0.76
+all_sys_per1k                                 calls to practices per 1,000 42  0.17     -0.08  -0.58   0.42   0.76
+all_sys_per1k                                 calls abandoned in queue (%) 42  0.01      0.06  -0.26   0.39   0.70
+     t3_share                    good experience contacting practice (Q16) 42 -0.09     -0.19  -0.51   0.13   0.25
+     t3_share                     told to contact again / couldn't contact 42 -0.02      0.05  -0.30   0.40   0.79
+     t3_share                               asked Q15 (any failed contact) 42  0.03      0.23  -0.16   0.62   0.24
+     t3_share            went to A&E after failed contact (% of contacted) 42 -0.06      0.09  -0.46   0.64   0.75
+     t3_share            went to UTC after failed contact (% of contacted) 42  0.25      0.47   0.13   0.80   0.01
+     t3_share                                 went to UTC (% of Q15 group) 42  0.32      0.51   0.18   0.85   0.00
+     t3_share                                     GP appointments per head 42  0.15     -0.08  -0.51   0.35   0.72
+     t3_share                               same-day share of appointments 42 -0.26     -0.22  -0.54   0.09   0.16
+     t3_share                                                   continuity 42 -0.16     -0.21  -0.49   0.07   0.13
+     t3_share                                 easy to get through by phone 42 -0.05     -0.07  -0.40   0.27   0.69
+     t3_share went to A&E after failing (% of respondents, Test 2 measure) 42 -0.10     -0.08  -0.60   0.44   0.76
+     t3_share                                            GP FTE per 10,000 42 -0.12     -0.33  -0.71   0.05   0.09
+     t3_share                                    GP partner FTE per 10,000 42  0.02     -0.28  -0.65   0.10   0.15
+     t3_share                               online consultations per 1,000 42 -0.03     -0.00  -0.27   0.27   1.00
+     t3_share                                 calls to practices per 1,000 42  0.10     -0.11  -0.63   0.40   0.66
+     t3_share                                 calls abandoned in queue (%) 42 -0.08     -0.06  -0.44   0.31   0.74
