@@ -2202,3 +2202,20 @@ ICBs reorganised April 2026 (42 -> 36, with splits of Frimley, Herts & West Esse
   Type 3: GP partner FTE per 10,000 −0.46 (p = 0.03) — one of 16 measures x 3 outcomes, so could be chance;
   contact experience −0.30 (p = 0.09), continuity −0.25 (0.08), same-day share −0.28 (0.10), asked Q15 +0.32 (0.14).
   Type 1 with system totals reproduces the earlier Type 1 results (no association).
+
+## 2026-12-14: change in GPPS Q15 (2025 -> 2026) vs A&E growth by type (Feb–Jun 2026), 32 areas
+(scripts/gpps_q15_change_vs_ae_growth.py -> data/ed_icb/q15_change_vs_ae_growth.csv, run_output_q15_change.txt)
+
+Rates per 100 who contacted their practice; area Q15 bases 800–(median 2,618) unweighted respondents in 2025.
+- Change in "went to UTC after failing" vs Type 3 growth: r = +0.40, WLS slope +13.9 pp growth per pp
+  (3.7 to 24.1), p = 0.01; Spearman +0.39. Excluding 5 areas with |Type 3 growth| > 10% (likely
+  reclassification, e.g. Dorset Type 3 −11%, Type 1 +12%): r = +0.39, p = 0.05.
+- Change in "went to A&E after failing" vs all-types growth r = +0.54 (p < 0.01); vs Type 3 +0.38 (p = 0.03);
+  vs Type 1 +0.36 (p = 0.08; excl. extremes +0.18, p = 0.36).
+- Change in the share failing (asked Q15) vs any growth: r 0.03–0.20, all p > 0.3.
+Reading: areas where people who failed to get help increasingly said they went to A&E or a UTC saw more
+attendance growth, but the share failing to get help did not change more there. Self-reports track where
+people go; this is about destination, not more failure. Slopes are too large for a direct effect of these
+few extra visits (a 0.1 pp change of those contacting a practice cannot add ~1.4% to attendances), so it more
+likely reflects local changes (e.g. UTC opening hours/capacity) that affect both. Supersedes the 40-ICB
+Sept-only Type 1 change test (r = +0.22, p = 0.17) now on the page.
