@@ -2163,3 +2163,18 @@ an appointment rose), falling 2024–2026. 2021 fieldwork Jan–Apr 2021 (pandem
 declined an offered appointment, so it misses those not offered one. Sources: 2020 Results and Trends PDF
 (2018–2020), 2023 Results and Trends xlsx (2021–2023), 2024 National Results xlsx, 2025–26 practice sums;
 files in data/gpps_national/. Self-reported; "A&E" is the respondent's description.
+
+## 2026-12-14: Monthly A&E Time Series to November 2026, by type (scripts/ae_timeseries_by_type.py)
+
+Source: NHS England Monthly A&E Time Series, published 10 Dec 2026 (supplied by AMC; england.nhs.uk blocks
+automated download from the sandbox), `data/ae_timeseries/`. England, booked + unbooked, provider basis.
+Sept 2026 Type 1 = 1,503,149, matching the provider CSVs.
+
+- Year-on-year by month, 2026: Type 1 +1.9% to +6.2% (Jan 5.6, Feb 2.1, Mar 1.9, Apr 3.1, May 2.7, Jun 4.1, Jul 3.2,
+  Aug 3.8, Sep 6.0, Oct 4.5, Nov 6.2); Type 3 +0.0% to +5.2%; total emergency admissions −2.2% to +2.6%.
+  "5–6%" growth fits Sept–Nov 2026 only. Jan–Nov 2026: Type 1 +3.9%, Type 3 +2.6%, all +3.5%, admissions −0.4%.
+- In 2026 Type 1 grew faster than Type 3; Type 3 share of attendances 35.6–37.1%, slightly falling.
+- Financial years: 2024/25 Type 1 +1.4%, Type 3 +8.1%; 2025/26 Type 1 +2.1%, Type 3 +2.3%, admissions −1.1%.
+- CORRECTION NEEDED: the A&E page (Test 3) says ECDS Type 1 rose 1.5% and Types 3 & 4 6.4% from 2024/25 to
+  2025/26. ECDS national counts change with provider coverage; the monthly returns give Type 1 +2.1% and
+  Type 3 +2.3% for 2025/26 (the faster Type 3 growth was in 2024/25, +8.1%).
