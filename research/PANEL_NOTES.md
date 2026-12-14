@@ -2197,3 +2197,8 @@ ICBs reorganised April 2026 (42 -> 36, with splits of Frimley, Herts & West Esse
    practices' 2025 and 2026 ICBs; `scripts/ed_icb_growth_2026.py`): national Type 1 +2.8%, Type 3 +1.4%,
    all +2.3%; GP appointments +6.0%, same-day +7.4%. A&E growth (any type) unrelated to GP appointment
    growth: r −0.26 to +0.12, all p > 0.4. Replaces the single-month (September, Type 1) test as the stronger version.
+- (update) Full Test 2 measure list against NHS England ICB totals, Feb–Jun 2025 (Type 1 / Type 3 / all types).
+  All types: no measure associated after adjustment except reported UTC use after failed contact (+0.53, p<0.01).
+  Type 3: GP partner FTE per 10,000 −0.46 (p = 0.03) — one of 16 measures x 3 outcomes, so could be chance;
+  contact experience −0.30 (p = 0.09), continuity −0.25 (0.08), same-day share −0.28 (0.10), asked Q15 +0.32 (0.14).
+  Type 1 with system totals reproduces the earlier Type 1 results (no association).

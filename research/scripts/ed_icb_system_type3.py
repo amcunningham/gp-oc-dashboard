@@ -64,7 +64,11 @@ M = {"access_satisfaction": "good experience contacting practice (Q16)", "contac
      "asked_q15": "asked Q15 (any failed contact)", "ae_after_fail_c": "went to A&E after failed contact (% of contacted)",
      "utc_after_fail_c": "went to UTC after failed contact (% of contacted)",
      "utc_after_fail_grp": "went to UTC (% of Q15 group)", "appts_percap": "GP appointments per head",
-     "sd_share": "same-day share of appointments", "continuity": "continuity"}
+     "sd_share": "same-day share of appointments", "continuity": "continuity",
+     "phone_easy": "easy to get through by phone", "ae_pop": "went to A&E after failing (% of respondents, Test 2 measure)",
+     "gp_per10k": "GP FTE per 10,000", "partners_per10k": "GP partner FTE per 10,000",
+     "oc_rate_12m": "online consultations per 1,000", "calls_per1k": "calls to practices per 1,000",
+     "abandon_pct": "calls abandoned in queue (%)"}
 rows = []
 for y in ["t1_sys_per1k", "t3_sys_per1k", "all_sys_per1k", "t3_share"]:
     for v, lab in M.items():
