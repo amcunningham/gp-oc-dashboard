@@ -9,14 +9,20 @@ body = open(src, encoding="utf-8").read()
 REPO = "https://github.com/amcunningham/gp-oc-dashboard"
 TREE = REPO + "/tree/main/research"
 
-# Byline: the export shows the author mention as a user id. Replace it with the
-# author's name and the date of this build.
+# Byline: the export shows the author mention as a user id. Replace it with the author's name, the date
+# of first publication (the doc's date block) and, if later, the date of this build.
+def _byline(m):
+    first = datetime.date.fromisoformat(m.group(1))
+    today = datetime.date.today()
+    s = '<p class="sub">Anne Marie Cunningham · First published ' + first.strftime("%-d %B %Y")
+    if today > first:
+        s += ' · Updated ' + today.strftime("%-d %B %Y")
+    return s + '</p>'
+
+
 body = re.sub(
-    r'<p><time data-atom="date"[^>]*>[^<]*</time> · <span data-atom="mention"[^>]*>[^<]*</span></p>',
-    lambda m: '<p class="sub">Anne Marie Cunningham · '
-    + datetime.date.today().strftime("%-d %B %Y") + '</p>',
-    body,
-)
+    r'<p><time data-atom="date" datetime="([0-9-]+)"[^>]*>[^<]*</time> · <span data-atom="mention"[^>]*>[^<]*</span></p>',
+    _byline, body)
 
 # Reproducibility: point to main, with links.
 body = body.replace(
