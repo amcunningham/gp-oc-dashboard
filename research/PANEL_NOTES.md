@@ -2215,7 +2215,9 @@ Rates per 100 who contacted their practice; area Q15 bases 800–(median 2,618) 
 - Change in the share failing (asked Q15) vs any growth: r 0.03–0.20, all p > 0.3.
 Reading: areas where people who failed to get help increasingly said they went to A&E or a UTC saw more
 attendance growth, but the share failing to get help did not change more there. Self-reports track where
-people go; this is about destination, not more failure. Slopes are too large for a direct effect of these
-few extra visits (a 0.1 pp change of those contacting a practice cannot add ~1.4% to attendances), so it more
-likely reflects local changes (e.g. UTC opening hours/capacity) that affect both. Supersedes the 40-ICB
+people go; this is about destination, not more failure. Whether the size fits a direct effect depends on
+how many contacts each survey answer stands for: counted per person, a 0.1 pp change is far too small to add
+~1.4% to Type 3 attendances; scaled per contact attempt (as Cowling et al. 2014, ~360m attempts a year) it would
+be about 3% of Type 3 attendances, so a direct effect is not ruled out. Direction is not established: local
+changes (e.g. UTC opening, hours, streaming) could raise both reported use and recorded attendances. Supersedes the 40-ICB
 Sept-only Type 1 change test (r = +0.22, p = 0.17) now on the page.
