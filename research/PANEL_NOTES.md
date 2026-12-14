@@ -245,7 +245,7 @@ domain-level QOF might still differ. File `xsec_qof.csv`.
 Fingertips 91355 (NDRS): emergency admissions WITH cancer, crude rate/100k registered, practice
 level, 2024/25 (mean 522). NOTE: measures any emergency admission of a cancer patient — mixes
 route-to-diagnosis with crisis care of known cancer; NOT the same as % diagnosed via emergency
-presentation (not published at practice level). Added % 65+ (workforce census age bands) as
+presentation (now available: see 2026-12-14 note below). Added % 65+ (workforce census age bands) as
 control — dominates (β≈20/100k per pp, model R²=0.48). File `xsec_cancer_em.csv`.
 
 - GP same-day % : full model −0.36/100k per pp (p=0.03) — 10pp more GP same-day ≈ −3.6/100k
@@ -2051,3 +2051,22 @@ shortfall; redirected patients going to UTCs are outside the Type 1 counts.
 Open questions before adding a limitation: is this a local DoS arrangement or general? Are DoS rejections /
 "no capacity" returns recorded anywhere countable (DoS reporting, IUC ADC, local CAS data)? Ask permission before
 naming the provider.
+
+## 2026-12-14: continuity and emergency presentation of cancer (Joyce et al. 2021 replicated; not for the A&E analysis)
+
+Not pertinent to the A&E question (it concerns route to cancer diagnosis, not attendance volume), so kept here only.
+Joyce et al. 2021, J Public Health, doi:10.1093/pubmed/fdaa142 (practice level, England 2017/18).
+
+Correction to the note above: Fingertips now publishes practice-level counts of cancers diagnosed via emergency
+presentation (and other routes), 2024/25 (`data/fingertips_cancer_emergency_practice.csv`).
+Script: `scripts/cancer_emergency_presentation_continuity.py`.
+
+- 5,951 practices (≥5 cases), ~327,600 new cancers; 17.0% diagnosed via emergency presentation.
+- By fifth of GPPS 2025 continuity (lowest to highest): 17.7%, 17.6%, 17.0%, 16.5%, 15.9%. GPPS 2026: 17.8% to 15.9%.
+- Quasi-binomial GLM (Pearson scale ~1.28), OR per 10pp continuity:
+  unadjusted 0.974 (0.967–0.980); adjusted for IMD, % 65+, log list size, rurality 0.984 (0.977–0.990);
+  GPPS 2026 0.986 (0.979–0.992); 3-year mean 0.978 (0.970–0.985).
+- Adding access satisfaction: continuity 0.998 (0.990–1.006); access satisfaction 0.966 (0.958–0.974) per 10pp.
+  Continuity and access satisfaction correlate r = 0.64 across practices, so the data cannot separate
+  seeing the preferred GP from being an easy practice to get into.
+- Caveats: ecological, cross-sectional; GPPS continuity noisy (year-to-year r ~0.65), which attenuates.
