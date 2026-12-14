@@ -279,7 +279,8 @@ Script: `scripts/cancer_emergency_presentation_continuity.py`.
   - felt they waited too long (Q21, `wait_too_long`): 1.020 (1.011–1.030); continuity 0.990 (0.983–0.997)
     (r = −0.49 with continuity)
   - immediate next step after contact (Q13, `nextstep_immediate`): 1.005 (0.998–1.012); continuity 0.983 (0.976–0.990)
-  Speed of being seen is not associated with emergency presentation; the continuity association is not
+  - both Q20 and Q21: continuity 0.989 (0.982–0.996); same-day 1.017 (1.002–1.033); waited too long 1.022 (1.013–1.032)
+  Speed of being seen is not associated with fewer emergency presentations (same-day slightly higher in the joint model); the continuity association is not
   explained by it. Feeling the wait was too long is associated, and attenuates continuity by about a third.
 - Caveats: ecological, cross-sectional; GPPS continuity noisy (year-to-year r ~0.65), which attenuates.
 
