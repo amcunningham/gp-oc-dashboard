@@ -3,6 +3,9 @@
 Outcome: share of new cancers diagnosed via emergency presentation (Fingertips, NDRS 2024/25).
 Exposure: GPPS continuity (ability to see preferred GP), 2025; sensitivity 2026 and 3-year mean.
 Quasi-binomial GLM (var_weights = cases, Pearson scale), adjusted for IMD, % 65+, log list size, rurality.
+Also: trust (GPPS Q28 'confidence and trust in the healthcare professional' at the last appointment;
+extract data/gpps_trust_practice.csv from the GPPS 2025 and 2026 practice files, gp-patient.co.uk;
+trust_def = % 'Yes, definitely', trust_any = % any yes, of evaluable responses).
 Also: waiting-time measures (GPPS Q20, Q21, Q13) and EP share by continuity fifth.
 Not part of the A&E analysis. Notes: PANEL_NOTES.md, section 2026-12-14. Run from research/data:
   python3 -I ../scripts/cancer_emergency_presentation_continuity.py xsec_master_2026.csv fingertips_cancer_emergency_practice.csv
@@ -11,6 +14,8 @@ import pandas as pd, numpy as np, statsmodels.api as sm, sys
 x=pd.read_csv(sys.argv[1]); f=pd.read_csv(sys.argv[2])
 f=f[['gp_code','emerg_presentations_count','other_nonemerg_presentations_count','emerg_adm_cancer_note','emerg_presentations_rate_per100k']]
 d=x.merge(f,on='gp_code',how='inner')
+tr=pd.read_csv(sys.argv[3] if len(sys.argv)>3 else 'gpps_trust_practice.csv')
+d=d.merge(tr[['gp_code','trust_def_2025','trust_any_2025','trust_def_2026']],on='gp_code',how='left')
 d['cases']=d.emerg_presentations_count+d.other_nonemerg_presentations_count
 d=d[d.cases>=5].copy()
 d['ep_pct']=100*d.emerg_presentations_count/d.cases
@@ -49,3 +54,14 @@ for c in ['continuity','continuity_2026']:
     e=d.dropna(subset=[c]); q=pd.qcut(e[c],5,labels=False)
     g=e.groupby(q).agg(lo=(c,'min'),hi=(c,'max'),ep=('emerg_presentations_count','sum'),n=('cases','sum'))
     g['ep_pct']=100*g.ep/g.n; print(c); print(g.round(1).to_string())
+
+
+# Trust in the healthcare professional at the last appointment (GPPS Q28)
+for w in ['trust_def_2025','trust_any_2025','trust_def_2026']: fit(w)
+fit('continuity',['trust_def_2025']); fit('continuity',['trust_any_2025'])
+fit('continuity',['trust_def_2025','wait_too_long'])
+fit('continuity',['trust_def_2025','access_satisfaction'])
+print(d[['trust_def_2025','continuity','access_satisfaction','satisfaction','wait_too_long']].corr().round(2)['trust_def_2025'].to_string())
+e=d.dropna(subset=['trust_def_2025']); q=pd.qcut(e.trust_def_2025,5,labels=False)
+g=e.groupby(q).agg(lo=('trust_def_2025','min'),hi=('trust_def_2025','max'),ep=('emerg_presentations_count','sum'),n=('cases','sum'),imd=('imd_score','mean'))
+g['ep_pct']=100*g.ep/g.n; print('trust_def_2025'); print(g.round(1).to_string())

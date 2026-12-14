@@ -283,6 +283,20 @@ Script: `scripts/cancer_emergency_presentation_continuity.py`.
   Speed of being seen is not associated with fewer emergency presentations (same-day slightly higher in the joint model); the continuity association is not
   explained by it. Feeling the wait was too long is associated, and attenuates continuity by about a third.
 - Caveats: ecological, cross-sectional; GPPS continuity noisy (year-to-year r ~0.65), which attenuates.
+- Trust (GPPS Q28, "Did you have confidence and trust in the healthcare professional?" at the last appointment;
+  extract `data/gpps_trust_practice.csv` from the GPPS 2025 and 2026 practice files, gp-patient.co.uk).
+  `trust_def` = % "Yes, definitely" (mean 64.4%, SD 10.5); `trust_any` = % any yes (mean 92.6%, ceiling).
+  Correlations of trust_def with continuity 0.57, contact experience 0.74, overall satisfaction 0.80, waited too long −0.61.
+  - EP share by fifth of trust_def 2025 (lowest to highest): 18.4%, 18.0%, 16.8%, 16.1%, 15.8% (mean IMD 27.4 to 19.3).
+  - OR per 10pp, adjusted for base covariates: trust_def 2025 0.955 (0.945–0.966); trust_def 2026 0.963 (0.953–0.974);
+    trust_any 2025 0.910 (0.888–0.931).
+  - With continuity: trust_def 0.958 (0.946–0.971), continuity 0.996 (0.989–1.004).
+  - + waited too long: trust_def 0.964 (0.951–0.978), continuity 0.997, waited too long 1.009 (0.999–1.019).
+  - + contact experience: trust_def 0.973 (0.957–0.988), contact experience 0.980 (0.968–0.992), continuity 1.001.
+  Trust is the strongest and most robust association tested; with it in the model, continuity adds nothing,
+  consistent with continuity working partly through trust (the two cannot be separated at practice level).
+  Caveat: trust correlates 0.80 with overall satisfaction, so it may partly be a general "well-regarded practice"
+  signal; survey respondents are mostly not the patients later diagnosed with cancer.
 
 ## Critique: Jamieson, Gravelle & Santos (Health Policy 2025) — avoidable ED attendance (added 7 Jul 2026, per AMC)
 
