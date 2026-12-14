@@ -2139,3 +2139,27 @@ again; couldn't contact): base matches within 2% both years. NB the earlier ICB 
    (continuity −0.29, deprivation +0.22, OC volume −0.05, same-day −0.06). Continuity and Q15 come from the same
    survey respondents, so part of the continuity association is shared measurement (people who get their
    preferred GP rarely fail to get help): asked Q15 −4.9 per SD continuity.
+
+## 2026-12-14: GPPS series 2018–2026 — went to A&E after not getting an appointment / help
+(scripts/gpps_ae_after_fail_series.py -> data/gpps_ae_after_fail_series.csv)
+
+Share of everyone who tried to get an appointment / contacted the practice who said they went to A&E afterwards.
+Three question versions, not comparable across the breaks:
+
+| Year | Version | Asked (% of all who tried) | Went to A&E (% of all) | UTC (% of all) | 111 / NHS helpline (% of all) |
+|---|---|---|---|---|---|
+| 2018 | A: declined an offered appointment | 5.5 | 0.61 | – | 0.40 |
+| 2019 | A | 5.8 | 0.69 | – | 0.45 |
+| 2020 | A | 6.2 | 0.78 | – | 0.50 |
+| 2021 | B: not offered or declined | 10.1 | 0.77 | – | 0.85 |
+| 2022 | B | 15.1 | 1.66 | – | 1.65 |
+| 2023 | B | 15.7 | 1.92 | – | 1.90 |
+| 2024 | C: couldn't contact / didn't know next step | 21.0 | 1.37 | 0.86 | 2.13 |
+| 2025 | C | 20.0 | 1.34 | 0.88 | 2.02 |
+| 2026 | C | 18.0 | 1.22 | 0.76 | 1.70 |
+
+Within each version: rising 2018–2020 and 2021–2023 (largely because more people were asked: those not getting
+an appointment rose), falling 2024–2026. 2021 fieldwork Jan–Apr 2021 (pandemic). Version A asked only people who
+declined an offered appointment, so it misses those not offered one. Sources: 2020 Results and Trends PDF
+(2018–2020), 2023 Results and Trends xlsx (2021–2023), 2024 National Results xlsx, 2025–26 practice sums;
+files in data/gpps_national/. Self-reported; "A&E" is the respondent's description.
