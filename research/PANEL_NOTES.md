@@ -2109,3 +2109,33 @@ Script: `scripts/ed_weekend_and_type_growth.py`. Added to the A&E analysis (doc 
   move between department types.
 - ECDS 2024/25 -> 2025/26: Type 1 +1.5% (17.03m -> 17.29m); Types 3 & 4 +6.4% (8.32m -> 8.85m), partly new or
   reclassified units.
+
+## 2026-12-14: GPPS Q15 — what people did after failed contact (scripts/gpps_q15.py)
+
+Prompted by discussion (failed GP contact and UTC/Type 3 use). Extract `data/gpps_q15_practice.csv` (GPPS 2025
+and 2026 practice files, weighted counts); output `data/run_output_gpps_q15.txt`.
+
+Q15 "What did you do when you couldn't contact your GP practice or didn't know what the next step would be?"
+(multi) is asked of Q11 phone dropouts/unanswered AND all three non-"Yes" Q12 answers (No; told to contact
+again; couldn't contact): base matches within 2% both years. NB the earlier ICB `contact_fail` measure
+(Q12 told again + couldn't contact) covers under half of the Q15 group.
+
+1. National. Asked Q15: 20.0% of those who contacted (2025), 17.9% (2026). Q15 group mix 2025 -> 2026: phone
+   dropouts 12.9 -> 9.5%, didn't know next step 39.6 -> 47.0%, told to contact again 41.6 -> 37.1%,
+   couldn't contact 5.9 -> 6.3%. Went to A&E: 6.7% of Q15 group = 1.34% of everyone who contacted (2025),
+   1.22% (2026); UTC 0.88% -> 0.76%; phoned 111 2.02% -> 1.70%. Self-reported, last contact (any reason, up to
+   12+ months earlier). Comparable to Cowling 2014's 1.6% (GPPS 2012/13). Fell while A&E attendances rose.
+2. ICB levels (2025, n=42; Type 3 n=39 with mapped Type 3): nothing associated with Type 1 after adjustment.
+   Type 3 rate vs % of Q15 group saying UTC: r +0.27, adj beta +0.29 (−0.01 to 0.59), p=0.05; vs % of
+   contacted saying UTC p=0.10. Share failing / asked Q15 not associated with Type 3 (r 0.02). Reading: where
+   UTCs are available, people who fail use them (supply), not more failure -> more Type 3.
+   ICB range: asked Q15 13.6–27.5%; A&E per contacted 0.39–2.73%; UTC 0.17–2.21%.
+3. ICB change 2025 -> 2026 vs Type 1 growth Sept 25 -> Sept 26 (n=40; E54000052/53 vs 63/64 code change
+   unmatched): change in A&E-after-failure r +0.22 (p=0.17) with Type 1 incl booked growth; asked Q15
+   r +0.07; UTC r +0.06. No relationship.
+4. Practice level (2025, n=5,078 with >=50 weighted contacts; WLS by contacted; per 1 SD): going to A&E after
+   failure (mean 1.25 per 100 contacted) higher with deprivation (+0.31) and lower with % 65+ (−0.35) and
+   continuity (−0.42); same-day share −0.07 (p=0.04); appointments per head and OC volume null. UTC similar
+   (continuity −0.29, deprivation +0.22, OC volume −0.05, same-day −0.06). Continuity and Q15 come from the same
+   survey respondents, so part of the continuity association is shared measurement (people who get their
+   preferred GP rarely fail to get help): asked Q15 −4.9 per SD continuity.
