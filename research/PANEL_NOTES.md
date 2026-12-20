@@ -2221,3 +2221,35 @@ how many contacts each survey answer stands for: counted per person, a 0.1 pp ch
 be about 3% of Type 3 attendances, so a direct effect is not ruled out. Direction is not established: local
 changes (e.g. UTC opening, hours, streaming) could raise both reported use and recorded attendances. Supersedes the 40-ICB
 Sept-only Type 1 change test (r = +0.22, p = 0.17) now on the page.
+
+## 2026-12-15: how uniform is the 2026 rise? Trusts and age by month
+
+`scripts/ae_trust_growth_variation.py` (Type 1 incl booked, 120 trusts present both years; totals checked against
+the time series) and `scripts/ecds_age_by_month_2526.py` (ECDS national tables, age x month, 2025/26).
+
+- Trust growth, same month 2026 vs 2025 (median; p10–p90; % of trusts > +5%; % < 0):
+  Feb +2.8 (−4.6 to +8.7; 34%; 23%), Mar +2.5 (−4.9 to +8.6; 22%; 32%), Apr +3.0 (−3.8 to +10.3; 38%; 28%),
+  May +2.9 (−4.2 to +8.1; 35%; 23%), Jun +4.4 (−3.0 to +9.7; 45%; 22%), Sep +6.1 (+0.4 to +12.3; 62%; 9%).
+  September: the whole distribution moved up — 91% of trusts grew. Not a few trusts.
+- Trust growth persists: correlation between months r 0.51–0.88 within Feb–Jun, 0.34–0.68 with Sept, so trust-
+  specific factors (local reconfiguration, streaming, reporting) carry over; spread p10–p90 ~12 points each month.
+- Age seasonality (all types, 2025/26, attendances per day indexed to each group's annual mean): 0–4 ranges
+  75 (Aug) to 128 (Dec); 5–14 72 (Aug) to 116 (Jun, Mar); 15–24 93 to 109; adults 94–105. Under-25 share of
+  attendances 26.7% (Aug) to 34.5% (Nov). September is the transition month (school return, respiratory season,
+  university start), so small shifts in timing move the under-25 share. The Sept 2025 -> Sept 2026 rise in the
+  under-25 share of Type 1/2 (28.8% -> 30.0%) is small beside this seasonal swing.
+- Annual ECDS (coverage-dependent): 2025/26 vs 2024/25 0–4 +0.1%, 5–14 −2.3%, 15–24 +5.3%, 25–44 +2.9%,
+  45–64 +3.9%, 65–79 +6.0%, 80+ +4.3%.
+- Not available: age by month for 2026 after March (ECDS supplementary files would give it), respiratory
+  diagnoses by age (UKHSA bulletins).
+
+## 2026-12-20: Metcalfe et al. 2026 (Christmas Day ED attendances) added to Test 1 and Published evidence
+
+Metcalfe D, Madia J, Novak A, Boyle AA, Hughes TC, Ray J, Nicodemo C. A Christmas miracle? Estimating discretionary
+attendances at emergency departments in England. Emerg Med J 2027;44(1):4–11. doi:10.1136/emermed-2026-216728
+(checked on PubMed). 8.7m adult ECDS attendances, Oct 2024–Feb 2025, all department types; adjusted Christmas Day
+−25.1%, Christmas Eve −11.2%, Boxing Day −6.1%, NYE −5.3%, NYD −10.0%; walk-ins −38.3%, P5 −44.8%, P4 −35.5%;
+ambulance little change; rebound did not offset. Ours (sentinel Type 1, 2025/26): Christmas Day 70%, Boxing Day
+95%, NYD 91% of expected. Mortality method (deviation from centred 7-day average, 21 days before vs after) cannot
+detect a short spike whose neighbours fall in the same window — criticism by Beardsell (St Emlyn's, 19 Dec 2026)
+looks right; not relied on.

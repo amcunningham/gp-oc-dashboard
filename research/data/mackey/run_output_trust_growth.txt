@@ -1,0 +1,15 @@
+Month 02: trusts 120, like-for-like national +2.1%; trust growth p10 -4.6, p25 +0.1, median +2.8, p75 +6.7, p90 +8.7; share of trusts above +5%: 34%, below 0: 23%
+Month 03: trusts 120, like-for-like national +1.9%; trust growth p10 -4.9, p25 -1.2, median +2.5, p75 +4.5, p90 +8.6; share of trusts above +5%: 22%, below 0: 32%
+Month 04: trusts 120, like-for-like national +3.1%; trust growth p10 -3.8, p25 -0.3, median +3.0, p75 +6.8, p90 +10.3; share of trusts above +5%: 38%, below 0: 28%
+Month 05: trusts 120, like-for-like national +2.7%; trust growth p10 -4.2, p25 +0.5, median +2.9, p75 +5.9, p90 +8.1; share of trusts above +5%: 35%, below 0: 23%
+Month 06: trusts 120, like-for-like national +4.1%; trust growth p10 -3.0, p25 +1.1, median +4.4, p75 +7.0, p90 +9.7; share of trusts above +5%: 45%, below 0: 22%
+Month 09: trusts 120, like-for-like national +6.0%; trust growth p10 +0.4, p25 +3.4, median +6.1, p75 +9.1, p90 +12.3; share of trusts above +5%: 62%, below 0: 9%
+
+Correlation of trust growth between months (same trusts):
+      02    03    04    05    06    09
+02  1.00  0.78  0.56  0.52  0.51  0.34
+03  0.78  1.00  0.57  0.57  0.54  0.34
+04  0.56  0.57  1.00  0.76  0.70  0.54
+05  0.52  0.57  0.76  1.00  0.88  0.64
+06  0.51  0.54  0.70  0.88  1.00  0.68
+09  0.34  0.34  0.54  0.64  0.68  1.00
