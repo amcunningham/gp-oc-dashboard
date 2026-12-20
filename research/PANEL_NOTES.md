@@ -2242,3 +2242,14 @@ the time series) and `scripts/ecds_age_by_month_2526.py` (ECDS national tables, 
   45–64 +3.9%, 65–79 +6.0%, 80+ +4.3%.
 - Not available: age by month for 2026 after March (ECDS supplementary files would give it), respiratory
   diagnoses by age (UKHSA bulletins).
+
+## 2026-12-20: Metcalfe et al. 2026 (Christmas Day ED attendances) added to Test 1 and Published evidence
+
+Metcalfe D, Madia J, Novak A, Boyle AA, Hughes TC, Ray J, Nicodemo C. A Christmas miracle? Estimating discretionary
+attendances at emergency departments in England. Emerg Med J 2027;44(1):4–11. doi:10.1136/emermed-2026-216728
+(checked on PubMed). 8.7m adult ECDS attendances, Oct 2024–Feb 2025, all department types; adjusted Christmas Day
+−25.1%, Christmas Eve −11.2%, Boxing Day −6.1%, NYE −5.3%, NYD −10.0%; walk-ins −38.3%, P5 −44.8%, P4 −35.5%;
+ambulance little change; rebound did not offset. Ours (sentinel Type 1, 2025/26): Christmas Day 70%, Boxing Day
+95%, NYD 91% of expected. Mortality method (deviation from centred 7-day average, 21 days before vs after) cannot
+detect a short spike whose neighbours fall in the same window — criticism by Beardsell (St Emlyn's, 19 Dec 2026)
+looks right; not relied on.
