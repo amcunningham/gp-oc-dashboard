@@ -2269,3 +2269,11 @@ with Jan 2026 as a same-season check (125 vs 1,073). Per 1,000 patients per week
 - Wider group added (stopped any time by 4pm, Sep 2026: 386 vs 1,055): all OC +0.78, calls -1.87, calls + OC -0.84
   (CI just includes 0), OC 8-10am share -20.6pp, over 7 days -0.1pp. Same direction with 100+ OC (508) and in Jan 2026
   (333). Reads as phone-to-OC switching, not new demand. Practice counts: `data/oc_hours_sep26/four_pm_funnel.csv`.
+- (update) Added By Day and Time files for Feb, Mar, Sep, Nov 2025 (`data/oc_daytime_*25.zip`) and Oct 2026
+  (`data/panel/oc_daytime_2026-10.parquet`, suppliers in `data/oc_suppliers_2026-10.csv`). Timeline:
+  `data/oc_hours_sep26/four_pm_timeline.csv`. Almost no OC after 4pm: 23% Jan, 21% Mar, 1% Nov 2025 (1,559 practices).
+- September 2025: Accurx, eConsult, Continuum, Klinik, Silicon and Sensely record times in UTC. Two-hour bands cannot be
+  shifted, so that month is compared after 5pm local only (68% of early stoppers <1%; Dec 14%).
+- Stricter group (by 4pm in Jan, Feb and Mar 2025, 223-224 practices): all OC +0.53 (CI includes 0) Sep, +1.10
+  (0.56 to 1.66) Oct 2026; calls -1.8 and -1.9; calls + OC not raised. No October appointments file held yet.
+- Stability of the January groups in February: any time by 4pm 364/421; about 4pm 103/147.

@@ -10,7 +10,12 @@ Groups (weekday OC, 300+ in both months; share = 16:00-17:59 / all weekday OC):
   shut4  : <1% in January 2025, with >=3% at 14:00-15:59 (so shut at about 4pm, not earlier); >=4% now
   open   : >=4% in both months
 Wider group ('any time before 4pm'): <1% after 4pm in January 2025 whatever the 14:00-15:59 share, >=4% now;
-run with 300+ and with 100+ OC in both months. Practice counts at each step go to four_pm_funnel.csv.
+run with 300+ and with 100+ OC in both months.
+Stricter check ('by 4pm in Jan, Feb and Mar 2025'): as the wider group, but the rule must hold in all three
+months; compared with practices at >=4% in all three.
+2026-10 has no appointments file yet, so appointment measures are blank for that month.
+Timeline of the share of practices with almost no OC after 4pm: four_pm_timeline.csv (see end of script for
+September 2025, when Accurx and most other suppliers recorded times in UTC). Practice counts at each step go to four_pm_funnel.csv.
 Rates are per 1,000 patients per working weekday (registered list January 2025 in both months).
 Changes are means after limiting each measure to its 2nd-98th percentile within group; 95% CI from
 2,000 bootstrap resamples of practices. 'adj' = OLS on group, adjusted for
@@ -29,7 +34,7 @@ p.add_argument("--data", default="research/data")
 p.add_argument("--out", required=True)
 a = p.parse_args()
 R = a.data
-WDAYS = {"2025-01": 22, "2026-01": 21, "2026-09": 22}     # weekdays less bank holidays
+WDAYS = {"2025-01": 22, "2026-01": 21, "2026-09": 22, "2026-10": 22}     # weekdays less bank holidays
 BANDS = ["00", "06", "08", "10", "12", "14", "16", "18"]
 
 
@@ -40,9 +45,13 @@ def wide(gp, band, val):
     return x.pivot_table(index="gp", columns="h", values="v", aggfunc="sum", fill_value=0).reindex(columns=BANDS, fill_value=0)
 
 
-def oc_old():
-    with zipfile.ZipFile(f"{R}/oc_daytime_jan25.zip") as z:
-        d = pd.concat([pd.read_csv(io.BytesIO(z.read(n))) for n in z.namelist() if n.endswith(".csv")])
+def read_old(tag):
+    with zipfile.ZipFile(f"{R}/oc_daytime_{tag}.zip") as z:
+        return pd.concat([pd.read_csv(io.BytesIO(z.read(n)), low_memory=False) for n in z.namelist() if n.endswith(".csv")])
+
+
+def oc_old(tag="jan25"):
+    d = read_old(tag)
     d = d[~d.WEEKDAY.isin(["Saturday", "Sunday"]) & (d.SUBMISSION_TIME != "Unknown")]
     return wide(d.GP_CODE, d.SUBMISSION_TIME, d.VALUE)
 
@@ -66,6 +75,8 @@ def calls(m):
 
 def appts(m):
     """total, GP, same-day, over 7 and over 14 days (of appointments with a known booking gap)."""
+    if m == "2026-10":
+        return pd.DataFrame(index=ls.index, columns=["total", "gp", "same", "known", "o7", "o14"], dtype=float)
     if m != "2026-09":
         w = pd.read_parquet(f"{R}/waits_panel.parquet"); w = w[w.month == m].set_index("gp_code")
         return pd.DataFrame({"total": w.total, "gp": w.gp, "same": w.same_day, "known": w.total - w.unk,
@@ -124,22 +135,32 @@ def boot(v, B=2000):
 
 o0 = outcomes("2025-01", oc_old())
 rows, funnel = [], []
-for m in ["2026-09", "2026-01"]:
+E = {"2025-01": oc_old(), "2025-02": oc_old("feb25"), "2025-03": oc_old("mar25")}
+SH = {m: pd.DataFrame({"n": w.sum(axis=1), "l": w["16"] / w.sum(axis=1) * 100}) for m, w in E.items()}
+for m in ["2026-09", "2026-01", "2026-10"]:
     o1 = outcomes(m, oc_new(m))
-    sup1 = pm[pm.month == m].set_index("gp_code").supplier if m != "2026-09" else oc_timefix.supplier_lookup(m)
+    sup1 = pm[pm.month == m].set_index("gp_code").supplier if m < "2026-06" else oc_timefix.supplier_lookup(m)
     for lab, th, wider, same_only in (("all", 300, False, False), ("same supplier", 300, False, True),
-                                      ("any time before 4pm, 300+", 300, True, False), ("any time before 4pm, 100+", 100, True, False)):
+                                      ("any time before 4pm, 300+", 300, True, False), ("any time before 4pm, 100+", 100, True, False),
+                                      ("by 4pm in Jan, Feb and Mar 2025", 300, True, False)):
         i = o0.index[o0.n_oc >= th].intersection(o1.index[o1.n_oc >= th])
+        strict = lab.startswith("by 4pm in")
+        if strict:
+            for x in SH.values():
+                i = i.intersection(x.index[x.n >= th])
         b, n = o0.loc[i], o1.loc[i]
         early, late_now = b.oc_share_16_18 < 1, n.oc_share_16_18 >= 4
         s4 = early & (b.oc_share_14_16 >= 3)
         g = pd.Series(None, index=i, dtype=object)
         g[(early if wider else s4) & late_now] = "shut4"
         g[(b.oc_share_16_18 >= 4) & late_now] = "open"
+        if strict:
+            for x in SH.values():
+                g[((g == "shut4") & (x.l.reindex(i) >= 1)) | ((g == "open") & (x.l.reindex(i) < 4))] = None
         keep = pd.Series(True, index=i)
         if same_only:
             keep = base.supplier.reindex(i).str.upper() == sup1.reindex(i).str.upper()
-        if not same_only and not (wider and th == 300):
+        if not same_only and not strict and not (wider and th == 300):
             funnel.append(dict(month=m, min_oc=th, enough_jan25=(o0.n_oc >= th).sum(), enough_now=(o1.n_oc >= th).sum(), enough_both=len(i),
                                under1pct_after4_jan25=early.sum(), under1pct_after4_now=(n.oc_share_16_18 < 1).sum(),
                                stopped_about_4pm=s4.sum(), stopped_about_4pm_now_later=(s4 & late_now).sum(),
@@ -148,6 +169,8 @@ for m in ["2026-09", "2026-01"]:
         for c in MEAS:
             d = (n[c] - b[c]).replace([np.inf, -np.inf], np.nan)
             Tr, Co = d[(g == "shut4") & keep].dropna(), d[(g == "open") & keep].dropna()
+            if not len(Tr):
+                continue
             q = np.percentile(boot(Tr.values) - boot(Co.values), [2.5, 97.5])
             r = pd.DataFrame({"d": d, "boc": b.oc_all, "T": (g == "shut4") * 1, "imd": base.imd_score, "lls": np.log(ls), "reg": base.region}).loc[i][g.notna() & keep].dropna()
             r["d"] = r.d.clip(*r.d.quantile([.01, .99]))
@@ -163,3 +186,41 @@ pd.DataFrame(funnel).to_csv(f"{a.out}/four_pm_funnel.csv", index=False)
 print(pd.DataFrame(funnel).T.to_string())
 pd.set_option("display.width", 250, "display.max_columns", 30)
 print(res.round(2).to_string(index=False))
+
+# ------------------------------------------------ when did early stopping end?
+def shares(w):
+    t = w.sum(axis=1)
+    return pd.DataFrame({"n": t, "l": w["16"] / t * 100})
+
+
+def after5(m):
+    """share of weekday OC from 17:00 on, hourly files"""
+    d = pd.read_parquet(f"{R}/panel/oc_daytime_{m}.parquet", columns=["gp_code", "date", "band", "TOTAL"])
+    d = oc_timefix.fix(d, oc_timefix.supplier_lookup(m), label=m)
+    d = d[pd.to_datetime(d.date).dt.dayofweek < 5]
+    t = d.groupby("gp_code").TOTAL.sum()
+    return (d[d.band.str[:2].isin(["17", "18"])].groupby("gp_code").TOTAL.sum().reindex(t.index).fillna(0) / t * 100)
+
+
+TL = {m: shares(w) for m, w in E.items()}
+TL["2025-11"] = shares(oc_old("nov25"))
+for m in ["2025-12", "2026-03", "2026-06", "2026-09", "2026-10"]:
+    TL[m] = shares(oc_new(m))
+pan = None
+for x in TL.values():
+    k = x.index[x.n >= 300]; pan = k if pan is None else pan.intersection(k)
+tl = pd.DataFrame({m: {"n": len(pan), "pct_under1_after4": (x.l.loc[pan] < 1).mean() * 100, "pct_4plus_after4": (x.l.loc[pan] >= 4).mean() * 100} for m, x in TL.items()}).T.round(1)
+tl.to_csv(f"{a.out}/four_pm_timeline.csv"); print("\ntimeline, same practices with 300+ in every month"); print(tl.to_string())
+
+# September 2025: suppliers in UTC, so the recorded 16:00+ bands are 17:00+ local for them. Compare 'almost no OC
+# after 5pm' in September with December, among January 2025 early stoppers with one flagged supplier in September.
+s25 = read_old("sep25"); bad, _ = oc_timefix.flag_old(s25); bad = {x[1] for x in bad}
+sup = s25.drop_duplicates("GP_CODE").set_index("GP_CODE").SUPPLIER.fillna("").str.upper()
+w = oc_old("sep25"); t = w.sum(axis=1); late = (w["16"] + w["18"]) / t * 100; aft = w["14"] / t * 100
+j = TL["2025-01"]; stop = j.index[(j.n >= 300) & (j.l < 1)]
+a5 = {m: after5(m) for m in ["2025-12", "2026-01"]}
+utc = stop.intersection(t.index[t >= 300]).intersection(sup.index[sup.isin(bad)]).intersection(a5["2025-12"].index)
+ok = stop.intersection(t.index[t >= 300]).intersection(sup.index[~sup.isin(bad) & ~sup.str.contains(",")])
+print(f"\nSeptember 2025: January stoppers with a UTC supplier n={len(utc)}: <1% after 5pm local: Sep {(late[utc] < 1).mean():.1%}, "
+      f"Dec {(a5['2025-12'][utc] < 1).mean():.1%}; median share after 5pm Sep {late[utc].median():.1f}, Dec {a5['2025-12'][utc].median():.1f}")
+print(f"other suppliers n={len(ok)}: <1% 4-6pm local: Sep {(w['16'][ok] / t[ok] * 100 < 1).mean():.1%}, Nov {(TL['2025-11'].l.reindex(ok) < 1).mean():.1%}")
