@@ -2266,3 +2266,6 @@ with Jan 2026 as a same-season check (125 vs 1,073). Per 1,000 patients per week
   about 9% of the practices that shut early.
 - The adjusted model leaves out the measure's own baseline, because baseline after-4pm OC defines the groups.
 - Not measurable: requests waiting to be triaged; staff time lost for clearing requests.
+- Wider group added (stopped any time by 4pm, Sep 2026: 386 vs 1,055): all OC +0.78, calls -1.87, calls + OC -0.84
+  (CI just includes 0), OC 8-10am share -20.6pp, over 7 days -0.1pp. Same direction with 100+ OC (508) and in Jan 2026
+  (333). Reads as phone-to-OC switching, not new demand. Practice counts: `data/oc_hours_sep26/four_pm_funnel.csv`.

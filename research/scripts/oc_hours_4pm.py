@@ -9,6 +9,8 @@ January 2025 'By Day and Time' file (2-hour bands, break at 16:00) against
 Groups (weekday OC, 300+ in both months; share = 16:00-17:59 / all weekday OC):
   shut4  : <1% in January 2025, with >=3% at 14:00-15:59 (so shut at about 4pm, not earlier); >=4% now
   open   : >=4% in both months
+Wider group ('any time before 4pm'): <1% after 4pm in January 2025 whatever the 14:00-15:59 share, >=4% now;
+run with 300+ and with 100+ OC in both months. Practice counts at each step go to four_pm_funnel.csv.
 Rates are per 1,000 patients per working weekday (registered list January 2025 in both months).
 Changes are means after limiting each measure to its 2nd-98th percentile within group; 95% CI from
 2,000 bootstrap resamples of practices. 'adj' = OLS on group, adjusted for
@@ -121,21 +123,28 @@ def boot(v, B=2000):
 
 
 o0 = outcomes("2025-01", oc_old())
-rows = []
+rows, funnel = [], []
 for m in ["2026-09", "2026-01"]:
     o1 = outcomes(m, oc_new(m))
-    i = o0.index[(o0.n_oc >= 300)].intersection(o1.index[o1.n_oc >= 300])
-    b, n = o0.loc[i], o1.loc[i]
-    g = pd.Series(None, index=i, dtype=object)
-    early = b.oc_share_16_18 < 1
-    g[early & (b.oc_share_14_16 >= 3) & (n.oc_share_16_18 >= 4)] = "shut4"
-    g[(b.oc_share_16_18 >= 4) & (n.oc_share_16_18 >= 4)] = "open"
-    s4 = early & (b.oc_share_14_16 >= 3)
-    print(f"\n=== {m}: 300+ in both months {len(i)}; <1% after 4pm Jan 2025: {early.sum()} (now {(n.oc_share_16_18 < 1).sum()}); "
-          f"shut ~4pm {s4.sum()}, of which now >=4%: {(g == 'shut4').sum()}, 1-4%: {(s4 & n.oc_share_16_18.between(1, 4, inclusive='left')).sum()}, <1%: {(s4 & (n.oc_share_16_18 < 1)).sum()}")
-    sup1 = pm[pm.month == min(m, pm.month.max())].set_index("gp_code").supplier.reindex(i) if m != "2026-09" else oc_timefix.supplier_lookup(m).reindex(i)
-    same = base.supplier.reindex(i).str.upper() == sup1.str.upper()
-    for lab, keep in (("all", pd.Series(True, index=i)), ("same supplier", same)):
+    sup1 = pm[pm.month == m].set_index("gp_code").supplier if m != "2026-09" else oc_timefix.supplier_lookup(m)
+    for lab, th, wider, same_only in (("all", 300, False, False), ("same supplier", 300, False, True),
+                                      ("any time before 4pm, 300+", 300, True, False), ("any time before 4pm, 100+", 100, True, False)):
+        i = o0.index[o0.n_oc >= th].intersection(o1.index[o1.n_oc >= th])
+        b, n = o0.loc[i], o1.loc[i]
+        early, late_now = b.oc_share_16_18 < 1, n.oc_share_16_18 >= 4
+        s4 = early & (b.oc_share_14_16 >= 3)
+        g = pd.Series(None, index=i, dtype=object)
+        g[(early if wider else s4) & late_now] = "shut4"
+        g[(b.oc_share_16_18 >= 4) & late_now] = "open"
+        keep = pd.Series(True, index=i)
+        if same_only:
+            keep = base.supplier.reindex(i).str.upper() == sup1.reindex(i).str.upper()
+        if not same_only and not (wider and th == 300):
+            funnel.append(dict(month=m, min_oc=th, enough_jan25=(o0.n_oc >= th).sum(), enough_now=(o1.n_oc >= th).sum(), enough_both=len(i),
+                               under1pct_after4_jan25=early.sum(), under1pct_after4_now=(n.oc_share_16_18 < 1).sum(),
+                               stopped_about_4pm=s4.sum(), stopped_about_4pm_now_later=(s4 & late_now).sum(),
+                               stopped_earlier=(early & ~s4).sum(), stopped_earlier_now_later=(early & ~s4 & late_now).sum(),
+                               after4_1to4pct_jan25=b.oc_share_16_18.between(1, 4, inclusive="left").sum(), open_both=(g == "open").sum()))
         for c in MEAS:
             d = (n[c] - b[c]).replace([np.inf, -np.inf], np.nan)
             Tr, Co = d[(g == "shut4") & keep].dropna(), d[(g == "open") & keep].dropna()
@@ -150,5 +159,7 @@ for m in ["2026-09", "2026-01"]:
                              adj=f.params["T"], adj_lo=ci[0], adj_hi=ci[1]))
 res = pd.DataFrame(rows).round(3)
 res.to_csv(f"{a.out}/four_pm_changers.csv", index=False)
+pd.DataFrame(funnel).to_csv(f"{a.out}/four_pm_funnel.csv", index=False)
+print(pd.DataFrame(funnel).T.to_string())
 pd.set_option("display.width", 250, "display.max_columns", 30)
 print(res.round(2).to_string(index=False))

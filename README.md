@@ -13,7 +13,7 @@ Interactive dashboard analysing the online consultation (OC) platform market in 
   2. `python research/scripts/oc_hours_extra.py --groups research/data/oc_hours_sep26/practice_groups.csv --oc research/data/oc_daytime_sep26.zip --cbt research/data/cbt_daytime_sep26.zip --oc-gpps research/data/panel/oc_daytime_2026-03.parquet --gpad research/data/gpad_crosstab_sep26.zip --gpad-month Sep_26 --out research/data/oc_hours_sep26` — day of week, phone answering, GP Patient Survey, appointments
   3. `python research/scripts/oc_hours_switchers.py --out research/data/oc_hours_sep26` — monthly groups and practices that switched
   4. `python research/scripts/oc_hours_history.py --old research/data/oc_daytime_jan25.zip --out research/data/oc_hours_sep26` — trend since January 2025 and before-and-after with calls
-  5. `python research/scripts/oc_hours_4pm.py --out research/data/oc_hours_sep26` — practices that stopped taking OC at about 4pm in January 2025 and now take it later
+  5. `python research/scripts/oc_hours_4pm.py --out research/data/oc_hours_sep26` — practices that stopped taking OC by 4pm in January 2025 and now take it later
 
   All five use `research/scripts/oc_timefix.py`, which corrects OC submission times recorded in UTC during British Summer Time and leaves out practices whose call times are recorded in UTC.
 - **[Workforce & Appointments](https://amcunningham.github.io/gp-oc-dashboard/workforce_appts.html)** — Staffing, appointment modes, GP workload per session, lead times, DNA rates (6,018 practices)
