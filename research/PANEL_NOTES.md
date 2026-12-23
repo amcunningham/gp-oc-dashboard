@@ -2253,3 +2253,27 @@ ambulance little change; rebound did not offset. Ours (sentinel Type 1, 2025/26)
 95%, NYD 91% of expected. Mortality method (deviation from centred 7-day average, 21 days before vs after) cannot
 detect a short spike whose neighbours fall in the same window — criticism by Beardsell (St Emlyn's, 19 Dec 2026)
 looks right; not relied on.
+
+## 2026-12-23: practices that stopped OC at about 4pm in January 2025 and now take it later (OC Hours page)
+
+`scripts/oc_hours_4pm.py` -> `data/oc_hours_sep26/four_pm_changers.csv`. Jan 2025 vs Sep 2026 (136 vs 1,055 practices),
+with Jan 2026 as a same-season check (125 vs 1,073). Per 1,000 patients per weekday, difference in change:
+- OC after 4pm +0.64 (0.54 to 0.75); all OC -0.12 (-0.92 to +0.81); share of OC 8-10am -11.0pp (-13.1 to -8.8);
+  same-day share -1.4pp (-3.2 to +0.3); over 7 days -0.1pp (-1.6 to +1.4).
+- Total OC is sensitive to sample: Jan 2026 +0.62 (-0.10 to +1.42); same supplier only +1.22 (+0.40 to +2.29) Sep 2026,
+  +0.93 (-0.01 to +2.01) Jan 2026. So "extra or moved" is unresolved.
+- Use the 'By Day and Time' file for Jan 2025 OC volume, not panel_merged: oc_total is missing or zero there for
+  about 9% of the practices that shut early.
+- The adjusted model leaves out the measure's own baseline, because baseline after-4pm OC defines the groups.
+- Not measurable: requests waiting to be triaged; staff time lost for clearing requests.
+- Wider group added (stopped any time by 4pm, Sep 2026: 386 vs 1,055): all OC +0.78, calls -1.87, calls + OC -0.84
+  (CI just includes 0), OC 8-10am share -20.6pp, over 7 days -0.1pp. Same direction with 100+ OC (508) and in Jan 2026
+  (333). Reads as phone-to-OC switching, not new demand. Practice counts: `data/oc_hours_sep26/four_pm_funnel.csv`.
+- (update) Added By Day and Time files for Feb, Mar, Sep, Nov 2025 (`data/oc_daytime_*25.zip`) and Oct 2026
+  (`data/panel/oc_daytime_2026-10.parquet`, suppliers in `data/oc_suppliers_2026-10.csv`). Timeline:
+  `data/oc_hours_sep26/four_pm_timeline.csv`. Almost no OC after 4pm: 23% Jan, 21% Mar, 1% Nov 2025 (1,559 practices).
+- September 2025: Accurx, eConsult, Continuum, Klinik, Silicon and Sensely record times in UTC. Two-hour bands cannot be
+  shifted, so that month is compared after 5pm local only (68% of early stoppers <1%; Dec 14%).
+- Stricter group (by 4pm in Jan, Feb and Mar 2025, 223-224 practices): all OC +0.53 (CI includes 0) Sep, +1.10
+  (0.56 to 1.66) Oct 2026; calls -1.8 and -1.9; calls + OC not raised. No October appointments file held yet.
+- Stability of the January groups in February: any time by 4pm 364/421; about 4pm 103/147.

@@ -48,6 +48,9 @@ def supplier_lookup(month, sep_zip="research/data/oc_daytime_sep26.zip", jun_zip
                     fr.append(pd.read_csv(io.BytesIO(zz.read(n)), usecols=["GP_CODE", "SUPPLIER"]).drop_duplicates())
         s = pd.concat(fr).drop_duplicates("GP_CODE").set_index("GP_CODE").SUPPLIER
         return s.fillna("").str.upper()
+    f = f"research/data/oc_suppliers_{month}.csv"          # months held as parquet only
+    if os.path.exists(f):
+        return pd.read_csv(f).set_index("GP_CODE").SUPPLIER.fillna("").str.upper()
     pm = pd.read_parquet(panel, columns=["month", "gp_code", "supplier"])
     m = month if month in set(pm.month) else max(x for x in pm.month.unique() if x <= month)
     return pm[pm.month == m].set_index("gp_code").supplier.fillna("").str.upper()
