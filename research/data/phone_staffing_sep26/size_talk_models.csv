@@ -1,0 +1,34 @@
+outcome,model,size,lo,hi,r2,talk_per30s,talk_se
+u2,size only,-8.81,-9.4,-8.23,0.14,,
+u2,size + talk,-7.05,-7.73,-6.38,0.17,-3.86,0.4
+u2,size + mix,-9.44,-10.06,-8.82,0.17,,
+u2,size + mix + talk,-7.59,-8.29,-6.89,0.21,-4.4,0.42
+u2,size + mix + talk (curved),-7.18,-7.83,-6.52,0.23,-6.17,0.32
+u2,size + mix + calls + admin,-9.69,-10.35,-9.03,0.17,,
+u2,size + mix + calls + admin + talk,-7.89,-8.61,-7.16,0.21,-5.0,0.46
+u2,EXPLAINED size + talk vs size only,19.99,16.04,24.4,,,
+u2,EXPLAINED size + mix + talk vs size + mix,19.59,15.86,23.59,,,
+u2,EXPLAINED size + mix + talk (curved) vs size + mix,23.97,20.8,27.25,,,
+u2,EXPLAINED size + mix + calls + admin + talk vs size + mix + calls + admin,18.62,14.99,22.13,,,
+aband,size only,2.17,1.87,2.46,0.04,,
+aband,size + talk,1.31,0.99,1.63,0.07,1.88,0.18
+aband,size + mix,2.36,2.05,2.67,0.09,,
+aband,size + mix + talk,1.42,1.08,1.75,0.14,2.25,0.19
+aband,size + mix + talk (curved),1.3,0.98,1.62,0.15,2.74,0.17
+aband,size + mix + calls + admin,3.09,2.71,3.46,0.13,,
+aband,size + mix + calls + admin + talk,2.04,1.66,2.42,0.2,2.89,0.22
+aband,EXPLAINED size + talk vs size only,39.46,31.6,48.14,,,
+aband,EXPLAINED size + mix + talk vs size + mix,39.98,33.22,48.24,,,
+aband,EXPLAINED size + mix + talk (curved) vs size + mix,44.89,38.05,52.75,,,
+aband,EXPLAINED size + mix + calls + admin + talk vs size + mix + calls + admin,33.86,28.45,39.92,,,
+ans,size only,-6.58,-7.09,-6.08,0.12,,
+ans,size + talk,-5.19,-5.73,-4.64,0.15,-3.07,0.3
+ans,size + mix,-7.1,-7.63,-6.57,0.17,,
+ans,size + mix + talk,-5.51,-6.06,-4.95,0.2,-3.79,0.32
+ans,size + mix + talk (curved),-5.35,-5.89,-4.82,0.21,-4.45,0.27
+ans,size + mix + calls + admin,-8.26,-8.86,-7.66,0.2,,
+ans,size + mix + calls + admin + talk,-6.52,-7.13,-5.91,0.26,-4.82,0.37
+ans,EXPLAINED size + talk vs size only,21.26,17.43,25.73,,,
+ans,EXPLAINED size + mix + talk vs size + mix,22.43,18.72,26.33,,,
+ans,EXPLAINED size + mix + talk (curved) vs size + mix,24.6,21.19,28.47,,,
+ans,EXPLAINED size + mix + calls + admin + talk vs size + mix + calls + admin,21.06,17.65,24.53,,,
