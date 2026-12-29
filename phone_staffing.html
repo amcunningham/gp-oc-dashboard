@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How many people does a practice need on the phones?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column (~760px), charts full column width, summary strip after the lede */
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --ink:#14181f; --ink-2:#4a5260; --ink-3:#6d7583; --rule:#dfe3ea; --grid:#e9ecf1;
+  --accent:#1f5fae;
+  --s-d:#2a78d6; --s-a:#eb6834; --s-b:#1baf7a; --s-c:#eda100;
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12151a; --surface:#1a1e25; --ink:#eef0f3; --ink-2:#b9c0cb; --ink-3:#8e96a3; --rule:#2c323c; --grid:#262b34;
+  --accent:#7fb0ef; --s-d:#3987e5; --s-a:#d95926; --s-b:#199e70; --s-c:#c98500; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151a; --surface:#1a1e25; --ink:#eef0f3; --ink-2:#b9c0cb; --ink-3:#8e96a3; --rule:#2c323c; --grid:#262b34;
+  --accent:#7fb0ef; --s-d:#3987e5; --s-a:#d95926; --s-b:#199e70; --s-c:#c98500; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(28px,5vw,40px);line-height:1.15;margin:6px 0 10px;text-wrap:balance}
+h3.sub{font-family:var(--body);font-size:15px;font-weight:600;margin:10px 0 0}
+h2{font-family:var(--display);font-weight:600;font-size:22px;line-height:1.25;margin:0 0 6px;text-wrap:balance}
+p{margin:0 0 10px;max-width:68ch}
+.lede{font-size:17px;color:var(--ink-2)}
+.answer{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:18px 20px}
+.answer p:last-child{margin:0}
+.answer strong{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.stat{border-top:2px solid var(--ink);padding-top:8px}
+.stat .n{font-family:var(--mono);font-size:26px;font-weight:500;font-variant-numeric:tabular-nums}
+.stat .l{font-size:13px;color:var(--ink-2);line-height:1.4}
+section{display:flex;flex-direction:column;gap:8px}
+.note{font-size:13px;color:var(--ink-3)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.chart{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:12px 8px 6px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--mono);font-size:11px;fill:var(--ink-3)}
+.chart .lab{fill:var(--ink-2);font-size:11.5px}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.12);min-width:160px;z-index:2}
+.tip b{font-weight:600}
+.tip .r{display:flex;justify-content:space-between;gap:12px;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--rule);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:520px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--rule);text-align:right;font-variant-numeric:tabular-nums}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);font-weight:600}
+td:first-child,th:first-child,.rules td:nth-child(5),.rules th:nth-child(5){text-align:left}
+tr:last-child td{border-bottom:0}
+tr.key td{font-weight:600}
+td.num{font-family:var(--mono)}
+ul{margin:0;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.hist td:last-child,.hist th:last-child{text-align:left;font-family:var(--body)}
+footer{font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--rule);padding-top:14px}
+</style>
+<style>
+.site-nav{background:#1b2838;padding:0 max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.site-nav a{color:rgba(255,255,255,0.65);text-decoration:none;padding:10px 16px}
+.site-nav a:hover{color:#fff;background:rgba(255,255,255,0.08)}
+.site-nav a.current{color:#fff;background:rgba(255,255,255,0.12);font-weight:600}
+</style>
+<style>body{margin:0}</style>
+<style>
+.ctl{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:16px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.ctl label{display:flex;flex-direction:column;gap:6px;font-size:13.5px;font-weight:600}
+.ctl .full{grid-column:1/-1}
+.ctl input[type=search],.ctl select{font:inherit;font-weight:400;font-size:16px;padding:9px 10px;border:1px solid var(--ink-3);border-radius:6px;background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box}
+.ctl input[type=range]{accent-color:var(--accent);width:100%;height:28px;margin:0}
+.ctl output{font-family:var(--mono);font-weight:500}
+.ctl small{font-weight:400;color:var(--ink-3);font-size:12.5px;line-height:1.4}
+.hits{list-style:none;margin:0;padding:0;max-width:none;max-height:240px;overflow:auto;border:1px solid var(--rule);border-radius:6px}
+.hits:empty{display:none}.hits li{margin:0;border-bottom:1px solid var(--rule)}.hits li:last-child{border:0}
+.hits button,.link{font:inherit;background:none;border:0;color:var(--ink);cursor:pointer;text-align:left}
+.hits button{width:100%;padding:10px}.hits button:hover{background:var(--grid)}
+.link{color:var(--accent);text-decoration:underline;padding:0;font-size:13.5px}
+.ctl input:focus-visible,.ctl select:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+td:first-child{white-space:nowrap}tr.met td{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+<a href="index.html">Dashboard</a>
+<a href="rush_analysis.html">8am Rush</a>
+<a href="oc_hours.html">OC Hours</a>
+<a href="monday.html">Mondays</a>
+<a href="phone_staffing.html" class="current">Phone Staffing</a>
+<a href="workforce_appts.html">Workforce &amp; Appointments</a>
+<a href="satisfaction.html">Satisfaction</a>
+<a href="outcomes.html">Outcomes</a>
+</nav>
+<div class="wrap">
+<header>
+  <div class="eyebrow">English general practice · telephony · September 2026</div>
+  <h1>How many people does a practice need on the phones?</h1>
+  <p class="lede">An estimate for each practice, by time of day, from the number of calls that reach staff and how long each call takes. Call numbers are published. Call length is your assumption to set.</p>
+</header>
+
+<div class="answer">
+  <p><strong>With 3-minute calls, the median practice needs 3 people answering phones from 8 to 10am on a Monday.</strong> Four in five practices need between 2 and 5. The aim is to answer 80% of calls within 2 minutes.</p>
+  <p>Call length matters a great deal: the median rises to 4 people if calls take 4 minutes and 5 people if they take 5.</p>
+</div>
+
+<section>
+  <h2>Estimate for a practice</h2>
+  <div class="ctl">
+    <div class="full"><label>Find a practice<input type="search" id="q" placeholder="Name or practice code" autocomplete="off"></label><ul class="hits" id="hits"></ul></div>
+    <label>Handling time per call<input type="range" id="aht" min="1" max="10" step="0.5" value="3"><output id="aht-o"></output><small>Talking plus any work straight after the call. 3 minutes is an example, not a measured figure.</small></label>
+    <label>Answering target<select id="tgt"><option value="0.8,120">80% within 2 minutes</option><option value="0.9,120">90% within 2 minutes</option><option value="0.8,60">80% within 1 minute</option><option value="0.8,20">80% within 20 seconds</option></select><small>Not a national standard. NHS England reports the share answered in under 2 minutes.</small></label>
+    <label>Share of 8–10am calls that come before 9am<input type="range" id="early" min="50" max="80" step="5" value="50"><output id="early-o"></output><small>The published data cannot show this. 50% means evenly spread, which probably understates the 8am need.</small></label>
+  </div>
+  <h3 class="sub" id="who" aria-live="polite">Loading…</h3>
+  <div id="res">
+    <div class="legend" id="lg"></div>
+    <div class="chart" id="c1"></div>
+    <div class="tbl" style="margin-top:12px"><table><thead><tr><th>Time</th><th>People needed</th><th>Calls / hour reaching staff</th><th>Answered / hour now</th><th>Work (Erlangs)</th><th>Time on calls</th></tr></thead><tbody id="tb"></tbody></table></div>
+    <p class="note">“Answered now” is what the practice answered in September 2026. An Erlang is one person on calls for a full hour.</p>
+    <p id="rep"></p>
+    <h3 class="sub" id="wh"></h3>
+    <div class="tbl"><table><thead><tr><th>People on phones</th><th>Callers who wait</th><th>Average wait</th><th>Answered within target time</th><th>Time on calls</th></tr></thead><tbody id="tw"></tbody></table></div>
+    <p class="note">The shaded row is the smallest number of people that meets the target.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Small practices need more people for their size</h2>
+  <p>Practices grouped into fifths by list size, Monday 8–10am, 3-minute calls.</p>
+  <div class="tbl"><table><thead><tr><th>List size</th><th>Calls / hour reaching staff</th><th>People needed (mean)</th><th>Calls / hour per 10,000</th><th>People per 10,000</th></tr></thead><tbody><tr><td>Up to 5,540</td><td class="num">19.2</td><td class="num">2.4</td><td class="num">48.7</td><td class="num">5.9</td></tr><tr><td>5,546–7,815</td><td class="num">28.4</td><td class="num">3.0</td><td class="num">43.1</td><td class="num">4.4</td></tr><tr><td>7,818–10,357</td><td class="num">33.9</td><td class="num">3.4</td><td class="num">37.6</td><td class="num">3.5</td></tr><tr><td>10,360–14,102</td><td class="num">38.1</td><td class="num">3.7</td><td class="num">31.2</td><td class="num">2.9</td></tr><tr><td>14,103 or more</td><td class="num">51.5</td><td class="num">4.7</td><td class="num">25.7</td><td class="num">2.1</td></tr></tbody></table></div>
+  <p class="note">Calls and people per 10,000 patients are medians. Two things drive the difference: smaller practices receive more calls per patient, and a small team has less room to absorb several calls at once.</p>
+</section>
+
+<section>
+  <h2>How it works, and what it misses</h2>
+  <ul>
+    <li><strong>Calls counted.</strong> Calls answered, abandoned in the queue or turned into a callback request. Calls that ended in the recorded menu are left out.</li>
+    <li><strong>Method.</strong> Erlang C, the standard call-centre formula. It gives the smallest number of people who would meet the answering target.</li>
+    <li><strong>Average days.</strong> Figures are averages for Mondays and for Tuesday to Friday, so busier days need more people.</li>
+    <li><strong>Repeat calls.</strong> Someone who gives up and rings again is counted twice. Better answering could reduce the calls, so the estimate may be too high where many callers give up. In about one in five practices (999 of 4,900), fewer than half the calls reaching staff on Monday from 8 to 10am were answered. Treat their figures with most caution.</li>
+    <li><strong>Callers hanging up.</strong> The formula assumes nobody does, which also pushes the estimate up.</li>
+    <li><strong>The first few minutes.</strong> Calls are published in two-hour blocks. A surge at 8am exactly needs more people than shown.</li>
+    <li><strong>People on phones, not staff employed.</strong> Allow extra for breaks, leave, sickness, the front desk and online requests.</li>
+    <li><strong>Appointments.</strong> Answering faster does not create more of them.</li>
+    <li><strong>Practices left out.</strong> 94 practices whose call times appear to be recorded an hour out, and 8 with too little data. Practices that do not appear in the published telephony data are also missing.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Source: NHS England, Cloud Based Telephony Data in General Practice, September 2026 (by day and time); list sizes July 2026. 4,900 practices. NHS England also publishes answered calls by length, which could replace the handling-time assumption but is not yet used here. To reproduce: <code>research/scripts/phone_staffing.py</code>.</p>
+</footer>
+</div>
+<script>
+const $=i=>document.getElementById(i),css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim(),NS='http://www.w3.org/2000/svg';
+let D=null,code=null;
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x,y},a||{}),p);t.textContent=s;return t}
+function erlangC(n,A){let b=1;for(let k=1;k<=n;k++)b=A*b/(k+A*b);return b/(1-A/n*(1-b))}
+function perf(n,A,aht,T){if(n<=A)return null;const c=erlangC(n,A);return{wait:c,asa:c*aht*60/(n-A),sl:1-c*Math.exp(-(n-A)*T/(aht*60)),occ:A/n}}
+function need(cph,aht,sl,T){const A=cph*aht/60;if(A<=0)return 0;let n=Math.floor(A)+1;while(perf(n,A,aht,T).sl<sl)n++;return n}
+const pct=v=>{const p=v*100;return p>0&&p<1?'<1%':Math.round(p)+'%'};
+const secs=s=>s<60?Math.round(s)+' sec':(s/60).toFixed(1)+' min';
+const ROWS=['8–9am','9–10am','10am–12','12–2pm','2–4pm','4–6pm','6–6.30pm'];
+function expand(a,e){return[a[0]*2*e,a[0]*2*(1-e),...a.slice(1)]}
+function current(){return code?D.practices[code].slice(2):D.typical}
+function render(){
+  if(!D)return;
+  const aht=+$('aht').value,e=+$('early').value/100,[sl,T]=$('tgt').value.split(',').map(Number);
+  $('aht-o').textContent=aht+(aht===1?' minute':' minutes');$('early-o').textContent=(e*100).toFixed(0)+'%';
+  const left=code&&!D.practices[code];$('res').hidden=!!left;const w=$('who');
+  if(left){const [n,why]=D.left_out[code];w.textContent=n+' ('+code+'): no estimate. '+(why==='utc'?'Its call times appear to be recorded an hour out during British Summer Time, so calls cannot be placed at the right time of day.':'It has too little call data for September 2026.');return}
+  if(code){const p=D.practices[code];w.textContent=p[0]+' ('+code+')'+(p[1]?', '+p[1].toLocaleString('en-GB')+' patients. ':'. ');const b=document.createElement('button');b.className='link';b.textContent='Show typical practice';b.onclick=()=>pick(null);w.appendChild(b)}
+  else w.textContent='Typical practice (median calls per hour at each time of day)';
+  const [mq,ma,tq,ta]=current().map(a=>expand(a,e));
+  const mn=mq.map(c=>need(c,aht,sl,T)),tn=tq.map(c=>need(c,aht,sl,T));
+  $('tb').innerHTML=[['Monday',mq,ma,mn],['Tuesday–Friday',tq,ta,tn]].map(([d,q,a,n])=>`<tr class="key"><td colspan="6">${d}</td></tr>`+ROWS.map((r,i)=>`<tr><td>${r}</td><td class="num"><b>${n[i]}</b></td><td class="num">${q[i].toFixed(1)}</td><td class="num">${a[i].toFixed(1)}</td><td class="num">${(q[i]*aht/60).toFixed(1)}</td><td class="num">${n[i]?pct(q[i]*aht/60/n[i]):'–'}</td></tr>`).join('')).join('');
+  const A=mq[0]*aht/60,n0=mn[0];
+  const lo=need(ma[0],aht,sl,T),sh=mq[0]?ma[0]/mq[0]:1;
+  $('rep').innerHTML=n0?`On Mondays from 8 to 9am, <strong>${lo===n0?`the estimate is ${n0}`:`the estimate runs from ${lo} to ${n0}`}</strong>. The ${lo===n0?'figure is the same whether you count':'lower figure counts'} only the calls answered now${lo===n0?' or':'; the higher counts'} every call that reached staff, including people who gave up and may have rung again.`+(sh<.5?` Only ${pct(sh)} of these calls were answered, so repeat calls could be inflating the higher figure a lot.`:''):'';
+  $('wh').textContent='Monday 8–9am: what each extra person changes';
+  $('tw').innerHTML=n0?Array.from({length:5},(_,i)=>n0-2+i).filter(n=>n>0).map(n=>{const p=perf(n,A,aht,T);return`<tr class="${n===n0?'met':''}"><td>${n}</td>`+(p?`<td class="num">${pct(p.wait)}</td><td class="num">${secs(p.asa)}</td><td class="num">${pct(p.sl)}</td><td class="num">${pct(p.occ)}</td>`:'<td colspan="4">Not enough: calls arrive faster than they can be answered</td>')+'</tr>'}).join(''):'<tr><td colspan="5">No calls reach staff at this time</td></tr>';
+  chart(mn,tn);
+}
+function chart(m,t){
+  const W=Math.max(330,Math.min(720,$('c1').clientWidth-16)),H=270,ml=36,mr=8,mt=20,mb=30,iw=W-ml-mr,ih=H-mt-mb,top=Math.max(4,...m,...t),box=$('c1');box.innerHTML='';
+  $('lg').innerHTML='<span><i class="sw" style="background:var(--s-a)"></i>Monday</span><span><i class="sw" style="background:var(--s-d)"></i>Tuesday–Friday</span><span>People needed on phones</span>';
+  const s=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'People needed on phones by time of day, Monday and Tuesday to Friday. Values are in the table below.'},box);
+  const y=v=>mt+ih*(1-v/top),st=Math.ceil(top/5);
+  for(let v=0;v<=top;v+=st){el('line',{x1:ml,x2:W-mr,y1:y(v),y2:y(v),stroke:css(v?'--grid':'--ink-3')},s);txt(s,ml-8,y(v)+4,v,{'text-anchor':'end'})}
+  const g=iw/ROWS.length,b=Math.min(30,g*.36),short=['8am','9am','10am','12pm','2pm','4pm','6pm'];
+  ROWS.forEach((r,i)=>{const cx=ml+g*(i+.5);txt(s,cx,H-10,W<560?short[i]:r,{'text-anchor':'middle'});
+    [[m[i],'--s-a',cx-b-1],[t[i],'--s-d',cx+1]].forEach(([v,c,x])=>{if(v)el('rect',{x,y:y(v),width:b,height:y(0)-y(v),rx:2,fill:css(c)},s);txt(s,x+b/2,y(v)-5,v,{'text-anchor':'middle',class:'lab'})})});
+}
+function pick(c){code=c;$('hits').innerHTML='';$('q').value='';const u=new URL(location);c?u.searchParams.set('p',c):u.searchParams.delete('p');try{history.replaceState(null,'',u)}catch(e){}render()}
+$('q').addEventListener('input',()=>{const h=$('hits'),v=$('q').value.trim().toLowerCase();h.innerHTML='';if(!D||v.length<2)return;
+  const all=D.all.filter(([c,n])=>c.toLowerCase().startsWith(v)||n.toLowerCase().includes(v)).slice(0,30);
+  if(!all.length){const li=document.createElement('li');li.style.padding='10px';li.textContent='No match. The practice may not be in the published telephony data.';h.appendChild(li)}
+  all.forEach(([c,n])=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=n+' · '+c;b.onclick=()=>pick(c);li.appendChild(b);h.appendChild(li)})});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=$('hits').querySelector('button');if(b)b.click()}});
+['aht','early','tgt'].forEach(i=>$(i).addEventListener('input',render));
+fetch('phone_staffing.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;
+  D.all=[...Object.entries(d.practices),...Object.entries(d.left_out)].map(([c,p])=>[c,p[0]]).sort((a,b)=>a[1].localeCompare(b[1]));
+  const p=(new URL(location).searchParams.get('p')||'').toUpperCase();if(d.practices[p]||d.left_out[p])code=p;render()})
+ .catch(()=>{$('who').textContent='Could not load the practice data. If you opened this file from disk, view it on the live site instead.';$('res').hidden=true});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(render,150)});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',render);
+new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+</script>
+</body>
+</html>
