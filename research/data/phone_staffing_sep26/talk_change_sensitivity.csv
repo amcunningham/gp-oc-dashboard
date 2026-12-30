@@ -1,0 +1,12 @@
+sample,n,u2,u2_se,ans,ans_se,aband,aband_se
+no exclusions,4210,-1.62,0.65,-1.98,0.43,1.84,0.28
+only list size,4187,-1.58,0.65,-1.98,0.43,1.86,0.28
+only calls,4096,-1.91,0.69,-2.24,0.45,1.99,0.29
+only menu,4072,-2.47,0.65,-2.49,0.4,2.04,0.29
+"list+calls+menu, any talk change",3965,-2.65,0.69,-2.82,0.42,2.24,0.3
+"list+calls+menu, talk change <= 120s",3960,-3.46,0.65,-3.21,0.41,2.56,0.29
+"list+calls+menu, talk change <= 90s",3949,-4.74,0.63,-3.98,0.41,3.09,0.29
+"list+calls+menu, talk change <= 60s",3926,-6.58,0.47,-4.85,0.37,3.81,0.25
+"list+calls+menu, talk change <= 45s",3895,-7.2,0.46,-5.29,0.37,3.94,0.25
+"list+calls+menu, talk change <= 30s",3751,-7.87,0.51,-5.64,0.43,4.03,0.27
+"all practices, ranks (Spearman)",4210,-0.23,,-0.22,,0.26,
