@@ -103,4 +103,5 @@ def main():
     T = pd.DataFrame(rows).round(2); T.to_csv(f"{OUT}/talk_change_models.csv", index=False); print(T.to_string())
 
 
-main()
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,20 @@
+model,n,outcome,coef,lo,hi,r2
+"talk per +100 OC/1k/month, unadjusted",4853,talk1,10.13,9.5,10.77,0.18
+"  + size, mix, region",4853,talk1,7.51,6.89,8.14,0.31
+  + calls per patient,4853,talk1,6.92,6.12,7.72,0.31
+"  + size, mix, region, OC supplier (single-supplier)",4289,talk1,7.5,6.82,8.18,0.34
+"size: sec per doubling, mix+region",4853,talk1,13.03,12.04,14.01,0.22
+"size: sec per doubling, + OC",4853,talk1,9.94,8.95,10.93,0.31
+"size: sec per doubling, + OC + calls per patient",4853,talk1,9.59,8.56,10.61,0.31
+"OC per +100, mix (no talk)",4853,u21,-0.43,-0.89,0.02,0.17
+"OC per +100, mix + talk",4853,u21,0.74,0.26,1.22,0.2
+"OC per +100, mix (no talk)",4853,ans1,0.98,0.62,1.35,0.16
+"OC per +100, mix + talk",4853,ans1,2.13,1.76,2.51,0.22
+"OC per +100, mix (no talk)",4853,aband1,0.33,0.12,0.55,0.09
+"OC per +100, mix + talk",4853,aband1,-0.27,-0.49,-0.05,0.14
+"CHANGE talk per +100 OC, all matched",4151,d_talk,6.26,5.2,7.32,0.06
+"CHANGE + calls, all matched",4151,d_talk,6.57,5.37,7.78,0.06
+"CHANGE talk per +100 OC, exclusions",3909,d_talk,5.62,4.49,6.75,0.04
+"CHANGE + calls, exclusions",3909,d_talk,6.59,5.31,7.86,0.05
+"CHANGE talk per +100 OC, exclusions, talk <=60s",3871,d_talk,4.96,4.07,5.85,0.05
+"CHANGE + calls, exclusions, talk <=60s",3871,d_talk,5.06,4.07,6.05,0.05
