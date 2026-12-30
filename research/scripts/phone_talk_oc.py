@@ -3,8 +3,9 @@ Is phone call length related to online consultation (OC) use? Cross-section Oct 
 
     python research/scripts/phone_talk_oc.py --before "<By Durations - October 2025.zip>" --after "<... October 2026.zip>"
 
-OC is all submissions in the month per 1,000 registered patients. The published count does not say who filled in the form,
-so staff-entered requests ("total triage") cannot be identified; high OC use is only a proxy. Calls by length per
+OC is all submissions in the month per 1,000 registered patients. Forms completed by receptionists for callers are not
+in the published count (AMC, Dec 2026), so total triage cannot be measured directly. High OC use is taken as a
+marker of practices where receptionists also complete forms by phone. Calls by length per
 1,000 patients separate two explanations: fewer short calls (quick queries moved online) or more long calls
 (staff taking histories by phone).
 """
