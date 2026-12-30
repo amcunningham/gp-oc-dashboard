@@ -50,3 +50,16 @@ print("random comparison practices\n", ctl[["name", "pc", "list", "sup", "u20", 
 k = J[J.name.str.contains("Merrow Park|Hereford Medical|Yardley Wood|Fakenham|Bentley|St Paul.?s Surgery|St Paul.?S Surgery|Healthbridge", case=False, regex=True)]
 print("known users\n", k[["name", "pc", "list", "oc1", "calls%", "u20", "u21", "ans0", "ans1", "inst0", "inst1", "talk0", "talk1"]].round(0).to_string())
 h = J[hi]; print("high OC: talk up >=30s", (h.d_talk >= 30).sum(), "of which improved", (imp[hi] & (h.d_talk >= 30)).sum(), "| improvers", len(C), "with talk up >=30s", (C.talk1 - C.talk0 >= 30).sum())
+# matched comparison: high OC, neither measure up by 5 points or more, 1:1 without replacement on starting
+# answering, list size and OC rate (standardised), with a penalty for a different main OC supplier
+J["ms"] = J["sup"].fillna("").str.upper().str.split(",").str[0].str.split().str[0].fillna("")
+F = pd.DataFrame({"u": J.u20, "a": J.ans0, "l": np.log(J["list"]), "o": J.oc1}); F = (F - F[hi].mean()) / F[hi].std()
+pool = J[hi & (J.d_u2 < 5) & (J.d_ans < 5)].index.tolist(); npool = len(pool); pairs = []
+for c in np.random.default_rng(3).permutation(C.index):
+    d = ((F.loc[pool] - F.loc[c]) ** 2).sum(axis=1) + 2.0 * (J.ms[pool] != J.ms[c])
+    m = d.idxmin(); pool.remove(m); pairs.append((c, m))
+Q = J.loc[[m for _, m in pairs]].copy(); Q.insert(0, "matched_to", [c for c, _ in pairs])
+Q[["matched_to"] + cols].round(1).to_csv(f"{OUT}/high_oc_matched_non_improvers.csv")
+print("matched", len(Q), "from pool of", npool, "| same main supplier", sum(J.ms[a] == J.ms[b] for a, b in pairs))
+print(pd.DataFrame({"improvers": J.loc[C.index, ["list", "oc1", "u20", "ans0", "u21", "ans1", "d_talk"]].median(), "matched": Q[["list", "oc1", "u20", "ans0", "u21", "ans1", "d_talk"]].median()}).round(1).to_string())
+print("LIST"); print("\n".join(f"{i} | {n} | {p}" for i, n, p in sorted(zip(Q.index, Q.name, Q.pc))))
