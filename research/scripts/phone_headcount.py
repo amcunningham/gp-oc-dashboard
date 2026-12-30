@@ -241,6 +241,12 @@ d = O25; D = pd.concat([d[["lh_clin", "lh_admin", "lf_clin", "lf_admin", "size",
 for v in WV: wadd("BETWEEN practices, Oct 2025, for comparison", len(d), d[v], D, d.pcn.fillna("none"), ["lh_clin", "lh_admin", "lf_clin", "lf_admin"], v)
 if a.before and a.after:
     from phone_talk_change import load
-    change("Oct 2025 to Oct 2026, By Durations files", wave("2025-10", 202509, load(a.before)), wave("2026-10", 202603, load(a.after)), ["talk", "over5", "u2", "ans", "aband"])
+    D25, D26 = wave("2025-10", 202509, load(a.before)), wave("2026-10", 202603, load(a.after)); DV = ["talk", "over5", "mins1k", "u2", "ans", "aband"]
+    for d in (D25, D26): d["mins1k"] = d.q * d.ans / 100 * d.talk / 60 / d.patients * 1000
+    change("By Durations, Oct 2025 to Oct 2026", D25, D26, DV)
+    i = D25.index.intersection(D26.index); i = i[(D26.talk[i] - D25.talk[i]).abs() <= 60]; change("By Durations, talk change within 60 sec", D25.loc[i], D26.loc[i], DV)
+    for lab, d in (("Oct 2025", D25), ("Oct 2026", D26)):
+        D = pd.concat([d[["lh_clin", "lh_admin", "lf_clin", "lf_admin", "size", "oc"]].assign(oc2=d.oc ** 2 / 1000), dum(d.region), XM.loc[d.index, MIXV]], axis=1).dropna()
+        for v in DV: wadd("BETWEEN practices, By Durations, " + lab, len(D), d.loc[D.index, v], D, d.pcn[D.index].fillna("none"), ["lh_clin", "lh_admin", "lf_clin", "lf_admin"], v)
 else: print("No By Durations files given: change in talk time and 2-minute answering NOT tested")
 WR = pd.DataFrame(wr).round(3); WR.to_csv(f"{OUT}/within_practice.csv", index=False); print(WR.assign(c=fmt(WR)).pivot_table(index=["design", "n", "term"], columns="outcome", values="c", aggfunc="first", sort=False).to_string())

@@ -6,11 +6,11 @@ For discussion. No page has been changed.
 
 ## Findings
 
-1. **Clinical headcount does not predict call length or the share of calls answered, independently of clinical FTE.** With 20% more clinical people at the same FTE (about 3 more in the median practice of 14), talk time differs by −0.1 seconds (95% CI −1.0 to +0.8) and calls answered by 0.0 percentage points (−0.4 to +0.5). These intervals rule out all but small differences.
+1. **Clinical headcount does not predict call length or the share of calls answered, independently of clinical FTE.** With 20% more clinical people at the same FTE (about 3 more in the median practice of 14), talk time differs by −0.1 seconds (95% CI −1.0 to +0.8) and calls answered by 0.0 percentage points (−0.4 to +0.5). These intervals rule out all but small differences. October 2026 agrees, but in October 2025 talk time was 1.0 second longer (0.2 to 1.8), so the talk-time result is not the same in every month. Calls answered showed no clear association in any month.
 2. **Admin headcount has a small association in the direction of the coordination hypothesis.** With 20% more admin people at the same FTE (15 to 18 in the median practice), talk time is 1.6 seconds longer (0.6 to 2.5) and 1.3 points fewer calls are answered (0.8 to 1.8).
-3. **The admin association does not appear within practices.** When a practice's own admin headcount rose at the same FTE, calls answered changed by −0.2 points (−0.8 to +0.4), quarterly from October 2024 to April 2026. This interval excludes the 1.3-point difference seen between practices.
+3. **Within practices, the admin association with answering does not appear, and the one with talk time is unresolved.** When a practice's own admin headcount rose at the same FTE, calls answered changed by −0.2 points (−0.8 to +0.4), quarterly from October 2024 to April 2026. This interval excludes the 1.3-point difference seen between practices. Talk time rose by 1.3 seconds (−0.9 to +3.5) between the two Octobers: similar to the difference between practices, but also compatible with no change.
 4. **Headcount per FTE does not explain why larger practices do worse on the phone.** Larger practices have *fewer* people per FTE, so allowing for it leaves the size association slightly larger (105% of its original value for talk time, 106% for calls answered).
-5. **Talk time and 2-minute answering have not been tested within practices.** That needs the October 2025 and October 2026 "By Durations" files, which are not in the repository.
+5. **Rises in clinical headcount were not followed by a clear change in talk time or 2-minute answering** between the two Octobers, in total or for GPs, nurses or DPC staff.
 
 Overall, this gives little support for coordination costs as an explanation of the size gap. The admin result could reflect part-time working, or unmeasured differences between practices.
 
@@ -109,6 +109,31 @@ Change in calls answered, points, for a 20% rise in headcount at the same FTE:
 - **This is not proof of no effect.** Changes in FTE show no clear association with answering either, so these changes may be too small, too recent or too noisily recorded to detect an effect of staffing.
 - Staff changes for 2025 to 2026 cover only the first half of the period.
 
+### Talk time and 2-minute answering, October 2025 to October 2026
+
+From the "By Durations" files, for a 20% rise in headcount at the same FTE. Staff changes are September 2025 to March 2026.
+
+| Change within practices (3,611) | Admin | Clinical |
+|---|---|---|
+| Talk time, seconds | +1.3 (−0.9 to +3.5) | +0.1 (−1.5 to +1.7) |
+| Calls over 5 minutes, points | +0.2 (−0.2 to +0.6) | 0.0 (−0.3 to +0.3) |
+| Phone minutes per 1,000 patients per weekday | +0.8 (−0.1 to +1.7) | +0.2 (−0.4 to +0.9) |
+| Answered within 2 minutes, points | +0.8 (−0.9 to +2.4) | −0.6 (−1.6 to +0.5) |
+
+- **Without the 29 practices whose talk time changed by more than 60 seconds:** admin talk time +1.6 (−0.3 to +3.5), clinical −0.2 (−1.7 to +1.3). Admin phone minutes become +0.8 (+0.1 to +1.6), one of many comparisons.
+- **Low and steady OC (948 practices):** admin +1.4 seconds (−2.0 to +4.9), clinical +0.2 (−2.1 to +2.5).
+- **By group (2,911 practices), talk time:** GPs −1.1 (−2.7 to +0.5), nurses −0.2 (−1.2 to +0.8), DPC +0.8 (−0.4 to +1.9). In this smaller sample the admin estimate is 0.0 (−2.2 to +2.3), so it is not stable.
+
+The differences *between* practices, by month:
+
+| 20% more people, same FTE | Oct 2025 | Oct 2026 |
+|---|---|---|
+| Admin: talk time, seconds | +1.3 (+0.3 to +2.2) | +1.6 (+0.6 to +2.5) |
+| Admin: calls answered, points | −1.2 (−1.7 to −0.6) | −1.1 (−1.6 to −0.5) |
+| Admin: answered within 2 minutes, points | −1.2 (−1.9 to −0.5) | −0.7 (−1.4 to −0.1) |
+| Clinical: talk time, seconds | +1.0 (+0.2 to +1.8) | 0.0 (−0.9 to +0.9) |
+| Clinical: calls answered, points | −0.3 (−0.7 to +0.2) | +0.1 (−0.3 to +0.5) |
+
 ## Alternative explanations checked
 
 The admin association with answering stayed between −0.8 and −1.8 points, with intervals excluding zero, in every check. No check gave a clinical interval that excluded zero, though the larger half of practices was imprecise (−0.5, −1.7 to +0.6).
@@ -139,12 +164,12 @@ Admin FTE itself is barely associated with answering before headcount is added (
 
 ## To finish
 
-1. "By Durations" zips for October 2025 and October 2026, for within-practice change in talk time and 2-minute answering. The code is written and was run on made-up files. It also needs `phone_talk_change.py` from the unmerged branch `claude/vibrant-galileo-riufak`.
-2. The September 2026 workforce practice-level zip, so staff changes match the October 2025 to October 2026 period. This needs small edits to the scripts.
+The September 2026 workforce practice-level zip, so that staff changes match the October 2025 to October 2026 period. This needs small edits to the scripts.
 
 ## Files
 
 - `research/scripts/build_headcount_panel.py` makes `research/data/workforce_headcount_panel.parquet` (seven quarters; FTE matches the existing rebuilt panel exactly)
-- `research/scripts/phone_headcount.py` makes `research/data/phone_headcount/*.csv`
+- `research/scripts/phone_headcount.py` makes `research/data/phone_headcount/*.csv`. The "By Durations" zips are not committed; pass them with `--before` and `--after`
+- `research/scripts/phone_talk_change.py` is copied unchanged from `claude/vibrant-galileo-riufak`, for its file loader
 
 Sources: NHS England, General Practice Workforce; Cloud Based Telephony Data in General Practice; Submissions via Online Consultation Systems in General Practice.

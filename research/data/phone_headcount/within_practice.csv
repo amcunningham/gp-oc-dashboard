@@ -143,3 +143,195 @@ Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,calls1k,lf_admin,0.149,-0
 "BETWEEN practices, Oct 2025, for comparison",4021,calls1k,lh_admin,0.292,-0.224,0.807
 "BETWEEN practices, Oct 2025, for comparison",4021,calls1k,lf_clin,-0.003,-0.235,0.228
 "BETWEEN practices, Oct 2025, for comparison",4021,calls1k,lf_admin,-0.179,-0.683,0.325
+"By Durations, Oct 2025 to Oct 2026",3611,talk,lh_clin,0.097,-1.467,1.661
+"By Durations, Oct 2025 to Oct 2026",3611,talk,lh_admin,1.315,-0.872,3.503
+"By Durations, Oct 2025 to Oct 2026",3611,talk,lf_clin,-0.357,-1.788,1.074
+"By Durations, Oct 2025 to Oct 2026",3611,talk,lf_admin,-1.654,-3.775,0.466
+"By Durations, Oct 2025 to Oct 2026",3611,over5,lh_clin,0.011,-0.265,0.286
+"By Durations, Oct 2025 to Oct 2026",3611,over5,lh_admin,0.211,-0.208,0.631
+"By Durations, Oct 2025 to Oct 2026",3611,over5,lf_clin,-0.055,-0.314,0.205
+"By Durations, Oct 2025 to Oct 2026",3611,over5,lf_admin,-0.264,-0.662,0.133
+"By Durations, Oct 2025 to Oct 2026",3611,mins1k,lh_clin,0.246,-0.372,0.864
+"By Durations, Oct 2025 to Oct 2026",3611,mins1k,lh_admin,0.768,-0.136,1.672
+"By Durations, Oct 2025 to Oct 2026",3611,mins1k,lf_clin,-0.221,-0.799,0.358
+"By Durations, Oct 2025 to Oct 2026",3611,mins1k,lf_admin,-0.305,-1.207,0.597
+"By Durations, Oct 2025 to Oct 2026",3611,u2,lh_clin,-0.561,-1.628,0.505
+"By Durations, Oct 2025 to Oct 2026",3611,u2,lh_admin,0.783,-0.867,2.433
+"By Durations, Oct 2025 to Oct 2026",3611,u2,lf_clin,0.511,-0.544,1.566
+"By Durations, Oct 2025 to Oct 2026",3611,u2,lf_admin,-0.481,-2.118,1.155
+"By Durations, Oct 2025 to Oct 2026",3611,ans,lh_clin,-0.408,-1.33,0.514
+"By Durations, Oct 2025 to Oct 2026",3611,ans,lh_admin,0.478,-0.759,1.715
+"By Durations, Oct 2025 to Oct 2026",3611,ans,lf_clin,0.341,-0.516,1.198
+"By Durations, Oct 2025 to Oct 2026",3611,ans,lf_admin,-0.394,-1.596,0.809
+"By Durations, Oct 2025 to Oct 2026",3611,aband,lh_clin,-0.001,-0.595,0.593
+"By Durations, Oct 2025 to Oct 2026",3611,aband,lh_admin,-0.2,-1.014,0.613
+"By Durations, Oct 2025 to Oct 2026",3611,aband,lf_clin,-0.097,-0.656,0.461
+"By Durations, Oct 2025 to Oct 2026",3611,aband,lf_admin,0.277,-0.504,1.059
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,talk,lh_clin,0.203,-2.072,2.479
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,talk,lh_admin,1.429,-2.018,4.875
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,talk,lf_clin,-1.023,-2.96,0.913
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,talk,lf_admin,-1.405,-5.067,2.257
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,over5,lh_clin,0.038,-0.384,0.46
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,over5,lh_admin,0.01,-0.604,0.624
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,over5,lf_clin,-0.072,-0.368,0.224
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,over5,lf_admin,0.045,-0.6,0.69
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,mins1k,lh_clin,0.726,-0.305,1.757
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,mins1k,lh_admin,0.256,-1.19,1.703
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,mins1k,lf_clin,-0.71,-1.652,0.231
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,mins1k,lf_admin,0.357,-1.236,1.95
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,u2,lh_clin,-0.338,-1.935,1.259
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,u2,lh_admin,-0.743,-2.801,1.315
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,u2,lf_clin,1.107,-0.569,2.784
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,u2,lf_admin,1.701,-0.541,3.944
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,ans,lh_clin,-0.042,-1.345,1.262
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,ans,lh_admin,0.078,-1.517,1.672
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,ans,lf_clin,0.737,-0.476,1.95
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,ans,lf_admin,0.3,-1.318,1.917
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,aband,lh_clin,0.274,-0.618,1.166
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,aband,lh_admin,0.117,-1.054,1.288
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,aband,lf_clin,-0.635,-1.511,0.242
+"By Durations, Oct 2025 to Oct 2026, low and steady OC",948,aband,lf_admin,-0.133,-1.311,1.045
+"By Durations, Oct 2025 to Oct 2026, by group",2911,talk,lh_gp,-1.116,-2.738,0.505
+"By Durations, Oct 2025 to Oct 2026, by group",2911,talk,lh_nurse,-0.204,-1.155,0.748
+"By Durations, Oct 2025 to Oct 2026, by group",2911,talk,lh_dpc,0.753,-0.422,1.927
+"By Durations, Oct 2025 to Oct 2026, by group",2911,talk,lh_admin,0.052,-2.199,2.302
+"By Durations, Oct 2025 to Oct 2026, by group",2911,over5,lh_gp,-0.219,-0.52,0.081
+"By Durations, Oct 2025 to Oct 2026, by group",2911,over5,lh_nurse,-0.021,-0.218,0.176
+"By Durations, Oct 2025 to Oct 2026, by group",2911,over5,lh_dpc,0.149,-0.076,0.373
+"By Durations, Oct 2025 to Oct 2026, by group",2911,over5,lh_admin,0.081,-0.334,0.496
+"By Durations, Oct 2025 to Oct 2026, by group",2911,mins1k,lh_gp,0.237,-0.465,0.94
+"By Durations, Oct 2025 to Oct 2026, by group",2911,mins1k,lh_nurse,0.037,-0.329,0.403
+"By Durations, Oct 2025 to Oct 2026, by group",2911,mins1k,lh_dpc,0.153,-0.343,0.648
+"By Durations, Oct 2025 to Oct 2026, by group",2911,mins1k,lh_admin,0.155,-0.727,1.037
+"By Durations, Oct 2025 to Oct 2026, by group",2911,u2,lh_gp,-0.179,-1.199,0.841
+"By Durations, Oct 2025 to Oct 2026, by group",2911,u2,lh_nurse,0.294,-0.491,1.08
+"By Durations, Oct 2025 to Oct 2026, by group",2911,u2,lh_dpc,-0.198,-1.114,0.718
+"By Durations, Oct 2025 to Oct 2026, by group",2911,u2,lh_admin,0.683,-1.182,2.548
+"By Durations, Oct 2025 to Oct 2026, by group",2911,ans,lh_gp,0.124,-0.764,1.012
+"By Durations, Oct 2025 to Oct 2026, by group",2911,ans,lh_nurse,0.064,-0.437,0.565
+"By Durations, Oct 2025 to Oct 2026, by group",2911,ans,lh_dpc,-0.444,-1.181,0.293
+"By Durations, Oct 2025 to Oct 2026, by group",2911,ans,lh_admin,0.716,-0.637,2.07
+"By Durations, Oct 2025 to Oct 2026, by group",2911,aband,lh_gp,0.003,-0.497,0.504
+"By Durations, Oct 2025 to Oct 2026, by group",2911,aband,lh_nurse,-0.164,-0.56,0.231
+"By Durations, Oct 2025 to Oct 2026, by group",2911,aband,lh_dpc,0.232,-0.217,0.681
+"By Durations, Oct 2025 to Oct 2026, by group",2911,aband,lh_admin,-0.322,-1.19,0.545
+"By Durations, talk change within 60 sec",3582,talk,lh_clin,-0.212,-1.73,1.306
+"By Durations, talk change within 60 sec",3582,talk,lh_admin,1.585,-0.314,3.484
+"By Durations, talk change within 60 sec",3582,talk,lf_clin,-0.33,-1.72,1.061
+"By Durations, talk change within 60 sec",3582,talk,lf_admin,-1.708,-3.632,0.217
+"By Durations, talk change within 60 sec",3582,over5,lh_clin,-0.052,-0.307,0.203
+"By Durations, talk change within 60 sec",3582,over5,lh_admin,0.282,-0.056,0.62
+"By Durations, talk change within 60 sec",3582,over5,lf_clin,-0.059,-0.304,0.186
+"By Durations, talk change within 60 sec",3582,over5,lf_admin,-0.283,-0.619,0.052
+"By Durations, talk change within 60 sec",3582,mins1k,lh_clin,0.179,-0.439,0.797
+"By Durations, talk change within 60 sec",3582,mins1k,lh_admin,0.829,0.078,1.581
+"By Durations, talk change within 60 sec",3582,mins1k,lf_clin,-0.316,-0.887,0.255
+"By Durations, talk change within 60 sec",3582,mins1k,lf_admin,-0.269,-1.012,0.474
+"By Durations, talk change within 60 sec",3582,u2,lh_clin,-0.536,-1.604,0.532
+"By Durations, talk change within 60 sec",3582,u2,lh_admin,0.964,-0.671,2.598
+"By Durations, talk change within 60 sec",3582,u2,lf_clin,0.457,-0.596,1.51
+"By Durations, talk change within 60 sec",3582,u2,lf_admin,-0.613,-2.228,1.003
+"By Durations, talk change within 60 sec",3582,ans,lh_clin,-0.344,-1.268,0.579
+"By Durations, talk change within 60 sec",3582,ans,lh_admin,0.603,-0.612,1.818
+"By Durations, talk change within 60 sec",3582,ans,lf_clin,0.278,-0.578,1.135
+"By Durations, talk change within 60 sec",3582,ans,lf_admin,-0.496,-1.68,0.689
+"By Durations, talk change within 60 sec",3582,aband,lh_clin,-0.021,-0.616,0.575
+"By Durations, talk change within 60 sec",3582,aband,lh_admin,-0.27,-1.08,0.54
+"By Durations, talk change within 60 sec",3582,aband,lf_clin,-0.074,-0.633,0.486
+"By Durations, talk change within 60 sec",3582,aband,lf_admin,0.333,-0.442,1.108
+"By Durations, talk change within 60 sec, low and steady OC",945,talk,lh_clin,-0.425,-2.428,1.578
+"By Durations, talk change within 60 sec, low and steady OC",945,talk,lh_admin,2.111,-0.905,5.127
+"By Durations, talk change within 60 sec, low and steady OC",945,talk,lf_clin,-0.763,-2.611,1.086
+"By Durations, talk change within 60 sec, low and steady OC",945,talk,lf_admin,-2.079,-5.369,1.211
+"By Durations, talk change within 60 sec, low and steady OC",945,over5,lh_clin,-0.139,-0.437,0.16
+"By Durations, talk change within 60 sec, low and steady OC",945,over5,lh_admin,0.2,-0.259,0.659
+"By Durations, talk change within 60 sec, low and steady OC",945,over5,lf_clin,0.003,-0.257,0.263
+"By Durations, talk change within 60 sec, low and steady OC",945,over5,lf_admin,-0.143,-0.652,0.367
+"By Durations, talk change within 60 sec, low and steady OC",945,mins1k,lh_clin,0.445,-0.471,1.36
+"By Durations, talk change within 60 sec, low and steady OC",945,mins1k,lh_admin,0.558,-0.742,1.859
+"By Durations, talk change within 60 sec, low and steady OC",945,mins1k,lf_clin,-0.585,-1.494,0.325
+"By Durations, talk change within 60 sec, low and steady OC",945,mins1k,lf_admin,0.059,-1.411,1.529
+"By Durations, talk change within 60 sec, low and steady OC",945,u2,lh_clin,-0.395,-1.994,1.203
+"By Durations, talk change within 60 sec, low and steady OC",945,u2,lh_admin,-0.69,-2.761,1.381
+"By Durations, talk change within 60 sec, low and steady OC",945,u2,lf_clin,1.14,-0.539,2.818
+"By Durations, talk change within 60 sec, low and steady OC",945,u2,lf_admin,1.651,-0.602,3.903
+"By Durations, talk change within 60 sec, low and steady OC",945,ans,lh_clin,-0.049,-1.355,1.258
+"By Durations, talk change within 60 sec, low and steady OC",945,ans,lh_admin,0.078,-1.52,1.676
+"By Durations, talk change within 60 sec, low and steady OC",945,ans,lf_clin,0.744,-0.47,1.957
+"By Durations, talk change within 60 sec, low and steady OC",945,ans,lf_admin,0.3,-1.322,1.922
+"By Durations, talk change within 60 sec, low and steady OC",945,aband,lh_clin,0.292,-0.601,1.185
+"By Durations, talk change within 60 sec, low and steady OC",945,aband,lh_admin,0.101,-1.075,1.276
+"By Durations, talk change within 60 sec, low and steady OC",945,aband,lf_clin,-0.645,-1.521,0.232
+"By Durations, talk change within 60 sec, low and steady OC",945,aband,lf_admin,-0.118,-1.301,1.066
+"By Durations, talk change within 60 sec, by group",2892,talk,lh_gp,-0.817,-2.339,0.706
+"By Durations, talk change within 60 sec, by group",2892,talk,lh_nurse,-0.322,-1.255,0.611
+"By Durations, talk change within 60 sec, by group",2892,talk,lh_dpc,0.449,-0.646,1.544
+"By Durations, talk change within 60 sec, by group",2892,talk,lh_admin,-0.005,-2.157,2.147
+"By Durations, talk change within 60 sec, by group",2892,over5,lh_gp,-0.124,-0.371,0.123
+"By Durations, talk change within 60 sec, by group",2892,over5,lh_nurse,-0.056,-0.242,0.13
+"By Durations, talk change within 60 sec, by group",2892,over5,lh_dpc,0.067,-0.119,0.254
+"By Durations, talk change within 60 sec, by group",2892,over5,lh_admin,0.078,-0.305,0.462
+"By Durations, talk change within 60 sec, by group",2892,mins1k,lh_gp,0.413,-0.191,1.017
+"By Durations, talk change within 60 sec, by group",2892,mins1k,lh_nurse,-0.011,-0.369,0.348
+"By Durations, talk change within 60 sec, by group",2892,mins1k,lh_dpc,0.029,-0.423,0.481
+"By Durations, talk change within 60 sec, by group",2892,mins1k,lh_admin,0.158,-0.695,1.01
+"By Durations, talk change within 60 sec, by group",2892,u2,lh_gp,-0.094,-1.094,0.905
+"By Durations, talk change within 60 sec, by group",2892,u2,lh_nurse,0.279,-0.502,1.06
+"By Durations, talk change within 60 sec, by group",2892,u2,lh_dpc,-0.285,-1.186,0.617
+"By Durations, talk change within 60 sec, by group",2892,u2,lh_admin,0.759,-1.088,2.605
+"By Durations, talk change within 60 sec, by group",2892,ans,lh_gp,0.173,-0.708,1.054
+"By Durations, talk change within 60 sec, by group",2892,ans,lh_nurse,0.065,-0.435,0.565
+"By Durations, talk change within 60 sec, by group",2892,ans,lh_dpc,-0.492,-1.223,0.24
+"By Durations, talk change within 60 sec, by group",2892,ans,lh_admin,0.753,-0.597,2.103
+"By Durations, talk change within 60 sec, by group",2892,aband,lh_gp,-0.014,-0.51,0.482
+"By Durations, talk change within 60 sec, by group",2892,aband,lh_nurse,-0.163,-0.558,0.233
+"By Durations, talk change within 60 sec, by group",2892,aband,lh_dpc,0.253,-0.192,0.698
+"By Durations, talk change within 60 sec, by group",2892,aband,lh_admin,-0.336,-1.203,0.531
+"BETWEEN practices, By Durations, Oct 2025",4016,talk,lh_clin,0.986,0.156,1.816
+"BETWEEN practices, By Durations, Oct 2025",4016,talk,lh_admin,1.25,0.263,2.237
+"BETWEEN practices, By Durations, Oct 2025",4016,talk,lf_clin,-1.248,-2.066,-0.43
+"BETWEEN practices, By Durations, Oct 2025",4016,talk,lf_admin,1.193,0.146,2.24
+"BETWEEN practices, By Durations, Oct 2025",4016,over5,lh_clin,0.162,0.019,0.305
+"BETWEEN practices, By Durations, Oct 2025",4016,over5,lh_admin,0.15,-0.028,0.327
+"BETWEEN practices, By Durations, Oct 2025",4016,over5,lf_clin,-0.233,-0.381,-0.085
+"BETWEEN practices, By Durations, Oct 2025",4016,over5,lf_admin,0.232,0.039,0.425
+"BETWEEN practices, By Durations, Oct 2025",4016,mins1k,lh_clin,0.109,-0.338,0.556
+"BETWEEN practices, By Durations, Oct 2025",4016,mins1k,lh_admin,0.14,-0.383,0.664
+"BETWEEN practices, By Durations, Oct 2025",4016,mins1k,lf_clin,0.015,-0.399,0.429
+"BETWEEN practices, By Durations, Oct 2025",4016,mins1k,lf_admin,0.588,0.028,1.148
+"BETWEEN practices, By Durations, Oct 2025",4016,u2,lh_clin,0.599,-0.043,1.241
+"BETWEEN practices, By Durations, Oct 2025",4016,u2,lh_admin,-1.238,-1.949,-0.526
+"BETWEEN practices, By Durations, Oct 2025",4016,u2,lf_clin,-0.061,-0.675,0.553
+"BETWEEN practices, By Durations, Oct 2025",4016,u2,lf_admin,1.032,0.28,1.785
+"BETWEEN practices, By Durations, Oct 2025",4016,ans,lh_clin,-0.247,-0.719,0.225
+"BETWEEN practices, By Durations, Oct 2025",4016,ans,lh_admin,-1.18,-1.743,-0.617
+"BETWEEN practices, By Durations, Oct 2025",4016,ans,lf_clin,0.629,0.182,1.075
+"BETWEEN practices, By Durations, Oct 2025",4016,ans,lf_admin,0.805,0.228,1.382
+"BETWEEN practices, By Durations, Oct 2025",4016,aband,lh_clin,-0.168,-0.53,0.193
+"BETWEEN practices, By Durations, Oct 2025",4016,aband,lh_admin,0.753,0.37,1.136
+"BETWEEN practices, By Durations, Oct 2025",4016,aband,lf_clin,-0.141,-0.478,0.195
+"BETWEEN practices, By Durations, Oct 2025",4016,aband,lf_admin,-0.527,-0.917,-0.138
+"BETWEEN practices, By Durations, Oct 2026",4595,talk,lh_clin,-0.001,-0.857,0.855
+"BETWEEN practices, By Durations, Oct 2026",4595,talk,lh_admin,1.562,0.634,2.491
+"BETWEEN practices, By Durations, Oct 2026",4595,talk,lf_clin,-0.374,-1.196,0.449
+"BETWEEN practices, By Durations, Oct 2026",4595,talk,lf_admin,1.069,0.134,2.004
+"BETWEEN practices, By Durations, Oct 2026",4595,over5,lh_clin,0.043,-0.119,0.204
+"BETWEEN practices, By Durations, Oct 2026",4595,over5,lh_admin,0.198,0.018,0.378
+"BETWEEN practices, By Durations, Oct 2026",4595,over5,lf_clin,-0.139,-0.291,0.013
+"BETWEEN practices, By Durations, Oct 2026",4595,over5,lf_admin,0.246,0.069,0.422
+"BETWEEN practices, By Durations, Oct 2026",4595,mins1k,lh_clin,0.179,-0.253,0.611
+"BETWEEN practices, By Durations, Oct 2026",4595,mins1k,lh_admin,-0.029,-0.528,0.471
+"BETWEEN practices, By Durations, Oct 2026",4595,mins1k,lf_clin,-0.039,-0.47,0.392
+"BETWEEN practices, By Durations, Oct 2026",4595,mins1k,lf_admin,0.951,0.382,1.521
+"BETWEEN practices, By Durations, Oct 2026",4595,u2,lh_clin,0.507,-0.085,1.099
+"BETWEEN practices, By Durations, Oct 2026",4595,u2,lh_admin,-0.739,-1.376,-0.102
+"BETWEEN practices, By Durations, Oct 2026",4595,u2,lf_clin,-0.054,-0.626,0.519
+"BETWEEN practices, By Durations, Oct 2026",4595,u2,lf_admin,0.74,0.05,1.429
+"BETWEEN practices, By Durations, Oct 2026",4595,ans,lh_clin,0.099,-0.339,0.537
+"BETWEEN practices, By Durations, Oct 2026",4595,ans,lh_admin,-1.056,-1.588,-0.525
+"BETWEEN practices, By Durations, Oct 2026",4595,ans,lf_clin,0.205,-0.213,0.622
+"BETWEEN practices, By Durations, Oct 2026",4595,ans,lf_admin,0.827,0.279,1.375
+"BETWEEN practices, By Durations, Oct 2026",4595,aband,lh_clin,-0.298,-0.591,-0.005
+"BETWEEN practices, By Durations, Oct 2026",4595,aband,lh_admin,0.497,0.189,0.805
+"BETWEEN practices, By Durations, Oct 2026",4595,aband,lf_clin,0.164,-0.109,0.437
+"BETWEEN practices, By Durations, Oct 2026",4595,aband,lf_admin,-0.461,-0.78,-0.142
