@@ -1,0 +1,20 @@
+spec,term,vif
+"headcount, FTE/patient, size",size,19.09
+"headcount, FTE/patient, size",f_admin,6.16
+"headcount, FTE/patient, size",f_clin,6.58
+"headcount, FTE/patient, size",h_admin,17.8
+"headcount, FTE/patient, size",h_clin,18.38
+"headcount/FTE ratio, FTE/patient, size",size,1.51
+"headcount/FTE ratio, FTE/patient, size",f_admin,1.55
+"headcount/FTE ratio, FTE/patient, size",f_clin,1.8
+"headcount/FTE ratio, FTE/patient, size",r_admin,1.32
+"headcount/FTE ratio, FTE/patient, size",r_clin,1.42
+"by group, ratio",size,1.57
+"by group, ratio",f_admin,1.56
+"by group, ratio",f_gp,1.26
+"by group, ratio",f_nurse,1.9
+"by group, ratio",f_dpc,1.84
+"by group, ratio",r_admin,1.32
+"by group, ratio",r_gp,1.17
+"by group, ratio",r_nurse,1.63
+"by group, ratio",r_dpc,1.67

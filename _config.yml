@@ -28,6 +28,7 @@ exclude:
   - "research/data/ncdes_practice_month.parquet"
   - "research/data/nhs_app_mi.csv"
   - "research/data/oc_hours_sep26/practice_groups.csv"
+  - "research/data/workforce_headcount_panel.parquet"
   - "research/data/panel/cbt_daytime_2024-10.parquet"
   - "research/data/panel/cbt_daytime_2024-11.parquet"
   - "research/data/panel/cbt_daytime_2024-12.parquet"

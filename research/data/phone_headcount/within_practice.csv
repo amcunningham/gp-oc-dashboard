@@ -1,0 +1,145 @@
+design,n,outcome,term,est,lo,hi
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,ans,lh_clin,-0.528,-1.402,0.345
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,ans,lh_admin,0.313,-0.727,1.352
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,ans,lf_clin,0.796,-0.049,1.64
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,ans,lf_admin,0.236,-0.845,1.317
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,aband,lh_clin,0.084,-0.538,0.706
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,aband,lh_admin,-0.042,-0.812,0.727
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,aband,lf_clin,-0.405,-1.026,0.215
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,aband,lf_admin,-0.303,-1.093,0.487
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,callback,lh_clin,0.444,-0.108,0.996
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,callback,lh_admin,-0.27,-0.956,0.416
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,callback,lf_clin,-0.39,-0.931,0.15
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,callback,lf_admin,0.067,-0.647,0.781
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,calls1k,lh_clin,0.325,-0.014,0.664
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,calls1k,lh_admin,0.15,-0.247,0.547
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,calls1k,lf_clin,-0.329,-0.663,0.004
+Oct 2024 to Oct 2025 (staff Sep to Sep),2299,calls1k,lf_admin,-0.072,-0.464,0.32
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,ans,lh_clin,0.339,-0.875,1.552
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,ans,lh_admin,1.294,-0.456,3.045
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,ans,lf_clin,0.018,-1.23,1.265
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,ans,lf_admin,-1.293,-3.183,0.596
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,aband,lh_clin,-0.21,-1.141,0.721
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,aband,lh_admin,-0.703,-2.033,0.626
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,aband,lf_clin,-0.104,-1.019,0.811
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,aband,lf_admin,0.267,-1.118,1.651
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,callback,lh_clin,-0.128,-0.723,0.466
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,callback,lh_admin,-0.591,-1.829,0.646
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,callback,lf_clin,0.086,-0.616,0.788
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,callback,lf_admin,1.026,-0.253,2.306
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,calls1k,lh_clin,-0.097,-0.681,0.487
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,calls1k,lh_admin,0.339,-0.355,1.033
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,calls1k,lf_clin,-0.173,-0.776,0.43
+"Oct 2024 to Oct 2025 (staff Sep to Sep), low and steady OC",439,calls1k,lf_admin,-0.074,-0.78,0.631
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,ans,lh_gp,-0.772,-1.604,0.06
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,ans,lh_nurse,-0.367,-0.941,0.206
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,ans,lh_dpc,0.326,-0.403,1.054
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,ans,lh_admin,0.543,-0.852,1.938
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,aband,lh_gp,0.365,-0.198,0.927
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,aband,lh_nurse,0.09,-0.339,0.52
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,aband,lh_dpc,-0.056,-0.584,0.472
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,aband,lh_admin,-0.102,-1.113,0.91
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,callback,lh_gp,0.407,-0.186,1.001
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,callback,lh_nurse,0.277,-0.138,0.691
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,callback,lh_dpc,-0.27,-0.753,0.214
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,callback,lh_admin,-0.441,-1.419,0.537
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,calls1k,lh_gp,0.165,-0.131,0.461
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,calls1k,lh_nurse,-0.223,-0.399,-0.047
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,calls1k,lh_dpc,0.104,-0.144,0.352
+"Oct 2024 to Oct 2025 (staff Sep to Sep), by group",1650,calls1k,lh_admin,0.113,-0.408,0.634
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,ans,lh_clin,-0.408,-1.33,0.514
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,ans,lh_admin,0.478,-0.759,1.715
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,ans,lf_clin,0.341,-0.516,1.198
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,ans,lf_admin,-0.394,-1.596,0.809
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,aband,lh_clin,-0.001,-0.595,0.593
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,aband,lh_admin,-0.2,-1.014,0.613
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,aband,lf_clin,-0.097,-0.656,0.461
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,aband,lf_admin,0.277,-0.504,1.059
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,callback,lh_clin,0.408,-0.286,1.102
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,callback,lh_admin,-0.277,-1.062,0.507
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,callback,lf_clin,-0.243,-0.843,0.356
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,callback,lf_admin,0.116,-0.668,0.9
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,calls1k,lh_clin,0.132,-0.154,0.418
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,calls1k,lh_admin,0.111,-0.257,0.478
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,calls1k,lf_clin,-0.09,-0.355,0.174
+Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026),3611,calls1k,lf_admin,0.149,-0.213,0.511
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,ans,lh_clin,-0.042,-1.345,1.262
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,ans,lh_admin,0.078,-1.517,1.672
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,ans,lf_clin,0.737,-0.476,1.95
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,ans,lf_admin,0.3,-1.318,1.917
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,aband,lh_clin,0.274,-0.618,1.166
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,aband,lh_admin,0.117,-1.054,1.288
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,aband,lf_clin,-0.635,-1.511,0.242
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,aband,lf_admin,-0.133,-1.311,1.045
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,callback,lh_clin,-0.233,-0.991,0.526
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,callback,lh_admin,-0.195,-1.208,0.819
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,callback,lf_clin,-0.102,-0.744,0.539
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,callback,lf_admin,-0.166,-1.238,0.905
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,calls1k,lh_clin,0.313,-0.235,0.861
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,calls1k,lh_admin,-0.127,-0.771,0.516
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,calls1k,lf_clin,-0.376,-0.917,0.164
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), low and steady OC",948,calls1k,lf_admin,0.473,-0.23,1.176
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,ans,lh_gp,0.124,-0.764,1.012
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,ans,lh_nurse,0.064,-0.437,0.565
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,ans,lh_dpc,-0.444,-1.181,0.293
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,ans,lh_admin,0.716,-0.637,2.07
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,aband,lh_gp,0.003,-0.497,0.504
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,aband,lh_nurse,-0.164,-0.56,0.231
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,aband,lh_dpc,0.232,-0.217,0.681
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,aband,lh_admin,-0.322,-1.19,0.545
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,callback,lh_gp,-0.127,-0.805,0.551
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,callback,lh_nurse,0.1,-0.252,0.452
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,callback,lh_dpc,0.212,-0.334,0.758
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,callback,lh_admin,-0.394,-1.328,0.54
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,calls1k,lh_gp,0.166,-0.075,0.407
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,calls1k,lh_nurse,0.048,-0.112,0.209
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,calls1k,lh_dpc,0.096,-0.106,0.298
+"Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026), by group",2911,calls1k,lh_admin,-0.12,-0.53,0.289
+"Quarterly panel, practice fixed effects",4040,ans,lh_clin,-0.139,-0.56,0.283
+"Quarterly panel, practice fixed effects",4040,ans,lh_admin,-0.206,-0.759,0.348
+"Quarterly panel, practice fixed effects",4040,ans,lf_clin,0.313,-0.071,0.696
+"Quarterly panel, practice fixed effects",4040,ans,lf_admin,0.351,-0.253,0.956
+"Quarterly panel, practice fixed effects",4040,aband,lh_clin,-0.095,-0.407,0.217
+"Quarterly panel, practice fixed effects",4040,aband,lh_admin,0.19,-0.21,0.591
+"Quarterly panel, practice fixed effects",4040,aband,lf_clin,-0.091,-0.381,0.2
+"Quarterly panel, practice fixed effects",4040,aband,lf_admin,-0.255,-0.677,0.167
+"Quarterly panel, practice fixed effects",4040,callback,lh_clin,0.234,-0.018,0.485
+"Quarterly panel, practice fixed effects",4040,callback,lh_admin,0.015,-0.353,0.384
+"Quarterly panel, practice fixed effects",4040,callback,lf_clin,-0.222,-0.446,0.002
+"Quarterly panel, practice fixed effects",4040,callback,lf_admin,-0.096,-0.498,0.305
+"Quarterly panel, practice fixed effects",4040,calls1k,lh_clin,0.156,0.009,0.302
+"Quarterly panel, practice fixed effects",4040,calls1k,lh_admin,0.195,-0.012,0.401
+"Quarterly panel, practice fixed effects",4040,calls1k,lf_clin,-0.175,-0.312,-0.038
+"Quarterly panel, practice fixed effects",4040,calls1k,lf_admin,-0.104,-0.322,0.114
+"Quarterly panel, practice fixed effects, low OC",1792,ans,lh_clin,0.012,-0.529,0.553
+"Quarterly panel, practice fixed effects, low OC",1792,ans,lh_admin,-0.119,-0.743,0.505
+"Quarterly panel, practice fixed effects, low OC",1792,ans,lf_clin,0.048,-0.441,0.537
+"Quarterly panel, practice fixed effects, low OC",1792,ans,lf_admin,0.278,-0.388,0.945
+"Quarterly panel, practice fixed effects, low OC",1792,aband,lh_clin,-0.091,-0.534,0.352
+"Quarterly panel, practice fixed effects, low OC",1792,aband,lh_admin,0.178,-0.261,0.616
+"Quarterly panel, practice fixed effects, low OC",1792,aband,lf_clin,-0.04,-0.431,0.351
+"Quarterly panel, practice fixed effects, low OC",1792,aband,lf_admin,-0.271,-0.72,0.179
+"Quarterly panel, practice fixed effects, low OC",1792,callback,lh_clin,0.079,-0.194,0.352
+"Quarterly panel, practice fixed effects, low OC",1792,callback,lh_admin,-0.058,-0.468,0.351
+"Quarterly panel, practice fixed effects, low OC",1792,callback,lf_clin,-0.008,-0.259,0.243
+"Quarterly panel, practice fixed effects, low OC",1792,callback,lf_admin,-0.008,-0.442,0.427
+"Quarterly panel, practice fixed effects, low OC",1792,calls1k,lh_clin,0.147,-0.059,0.353
+"Quarterly panel, practice fixed effects, low OC",1792,calls1k,lh_admin,0.128,-0.124,0.38
+"Quarterly panel, practice fixed effects, low OC",1792,calls1k,lf_clin,-0.15,-0.337,0.037
+"Quarterly panel, practice fixed effects, low OC",1792,calls1k,lf_admin,-0.06,-0.328,0.209
+"BETWEEN practices, Oct 2025, for comparison",4021,ans,lh_clin,-0.247,-0.719,0.225
+"BETWEEN practices, Oct 2025, for comparison",4021,ans,lh_admin,-1.181,-1.744,-0.619
+"BETWEEN practices, Oct 2025, for comparison",4021,ans,lf_clin,0.62,0.173,1.066
+"BETWEEN practices, Oct 2025, for comparison",4021,ans,lf_admin,0.793,0.217,1.369
+"BETWEEN practices, Oct 2025, for comparison",4021,aband,lh_clin,-0.165,-0.527,0.196
+"BETWEEN practices, Oct 2025, for comparison",4021,aband,lh_admin,0.746,0.364,1.129
+"BETWEEN practices, Oct 2025, for comparison",4021,aband,lf_clin,-0.141,-0.478,0.196
+"BETWEEN practices, Oct 2025, for comparison",4021,aband,lf_admin,-0.51,-0.899,-0.121
+"BETWEEN practices, Oct 2025, for comparison",4021,callback,lh_clin,0.412,0.133,0.691
+"BETWEEN practices, Oct 2025, for comparison",4021,callback,lh_admin,0.435,0.109,0.761
+"BETWEEN practices, Oct 2025, for comparison",4021,callback,lf_clin,-0.478,-0.752,-0.205
+"BETWEEN practices, Oct 2025, for comparison",4021,callback,lf_admin,-0.283,-0.623,0.057
+"BETWEEN practices, Oct 2025, for comparison",4021,calls1k,lh_clin,0.013,-0.252,0.278
+"BETWEEN practices, Oct 2025, for comparison",4021,calls1k,lh_admin,0.292,-0.224,0.807
+"BETWEEN practices, Oct 2025, for comparison",4021,calls1k,lf_clin,-0.003,-0.235,0.228
+"BETWEEN practices, Oct 2025, for comparison",4021,calls1k,lf_admin,-0.179,-0.683,0.325
