@@ -1,5 +1,5 @@
 """
-Practice-level headcount AND FTE by staff group, quarterly Sep 2024 - Mar 2026 (workforce_panel_rebuilt has FTE only).
+Practice-level headcount AND FTE by staff group, Sep 2024 - Mar 2026 quarterly, and Sep 2026 (workforce_panel_rebuilt has FTE only).
 
     python research/scripts/build_headcount_panel.py --src DIR     # DIR holds the GPWPracticeCSV.MMYYYY.zip files (gpw_sources.txt)
 
@@ -18,7 +18,7 @@ p = argparse.ArgumentParser(); p.add_argument("--src", required=True); a = p.par
 fr = []
 for z in sorted(glob.glob(os.path.join(a.src, "GPWPracticeCSV.*.zip"))):
     m = re.search(r"\.(\d{2})(\d{4})\.zip$", z)
-    if not m or not "202409" <= m.group(2) + m.group(1) <= "202603": continue
+    if not m or not "202409" <= m.group(2) + m.group(1) <= "202609": continue
     with zipfile.ZipFile(z) as f:
         n = next(x for x in f.namelist() if x.endswith("Detailed.csv"))
         ren = {f"{v}_{s}": f"{k}_{s.lower()}" for k, v in G.items() for s in ("HC", "FTE")}

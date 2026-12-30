@@ -1,31 +1,31 @@
 outcome,model,size,lo,hi,pct_of_FTE_model,pct_lo,pct_hi
-talk,covariates + OC,10.3,9.02,11.36,96.9,94.68,98.77
-talk,+ FTE,10.62,9.46,11.76,100.0,100.0,100.0
-talk,+ headcount per FTE (staff grow with list),11.15,9.94,12.43,104.99,101.48,109.47
-talk,+ headcount (same number of people),5.67,1.88,9.13,53.36,17.78,86.08
-talk,+ clinical headcount only,9.88,6.61,12.83,93.0,66.18,118.26
-talk,+ admin headcount only,5.38,2.02,8.65,50.67,18.79,80.68
-ans,covariates + OC,-7.54,-8.16,-6.96,98.6,97.26,99.8
-ans,+ FTE,-7.65,-8.29,-7.05,100.0,100.0,100.0
-ans,+ headcount per FTE (staff grow with list),-8.12,-8.82,-7.49,106.1,102.83,108.98
-ans,+ headcount (same number of people),-3.31,-5.46,-1.33,43.26,17.73,71.49
-ans,+ clinical headcount only,-6.82,-8.45,-5.51,89.15,73.48,110.8
-ans,+ admin headcount only,-3.23,-5.15,-1.47,42.19,19.53,66.69
-aband,covariates + OC,2.3,1.93,2.66,99.16,96.61,101.42
-aband,+ FTE,2.32,1.94,2.69,100.0,100.0,100.0
-aband,+ headcount per FTE (staff grow with list),2.44,2.02,2.87,105.21,98.44,111.51
-aband,+ headcount (same number of people),1.08,-0.19,2.35,46.5,-7.94,103.95
-aband,+ clinical headcount only,2.96,2.02,4.01,127.62,89.93,173.63
-aband,+ admin headcount only,0.23,-0.98,1.43,9.82,-43.53,59.98
-u2,covariates + OC,-8.38,-8.99,-7.69,98.59,96.98,100.01
-u2,+ FTE,-8.5,-9.14,-7.81,100.0,100.0,100.0
-u2,+ headcount per FTE (staff grow with list),-8.63,-9.31,-7.89,101.44,98.31,104.66
-u2,+ headcount (same number of people),-7.22,-9.74,-4.7,84.89,56.17,113.99
-u2,+ clinical headcount only,-9.25,-11.22,-7.43,108.79,89.03,132.3
-u2,+ admin headcount only,-6.26,-8.39,-3.99,73.62,48.06,97.9
-mins1k,covariates + OC,-4.45,-5.02,-3.9,100.28,98.13,102.71
-mins1k,+ FTE,-4.44,-4.98,-3.87,100.0,100.0,100.0
-mins1k,+ headcount per FTE (staff grow with list),-4.45,-5.04,-3.82,100.18,94.96,105.55
-mins1k,+ headcount (same number of people),-4.34,-6.31,-2.28,97.71,52.4,144.5
-mins1k,+ clinical headcount only,-4.63,-6.17,-3.14,104.44,71.93,136.31
-mins1k,+ admin headcount only,-4.13,-5.97,-2.37,93.07,53.66,128.88
+talk,covariates + OC,10.4,9.32,11.55,95.25,93.05,97.33
+talk,+ FTE,10.92,9.86,12.09,100.0,100.0,100.0
+talk,+ headcount per FTE (staff grow with list),11.57,10.42,12.83,105.94,102.0,110.27
+talk,+ headcount (same number of people),4.91,0.93,8.82,44.96,8.4,80.39
+talk,+ clinical headcount only,9.43,6.39,12.5,86.4,58.83,111.08
+talk,+ admin headcount only,5.18,1.92,8.14,47.43,17.96,74.78
+ans,covariates + OC,-7.51,-8.14,-6.9,98.14,96.9,99.46
+ans,+ FTE,-7.66,-8.3,-7.04,100.0,100.0,100.0
+ans,+ headcount per FTE (staff grow with list),-8.14,-8.83,-7.47,106.37,103.41,109.5
+ans,+ headcount (same number of people),-3.09,-5.18,-0.86,40.37,11.72,67.11
+ans,+ clinical headcount only,-6.98,-8.61,-5.54,91.18,73.36,111.26
+ans,+ admin headcount only,-2.86,-4.63,-0.98,37.42,13.08,58.23
+aband,covariates + OC,2.27,1.91,2.62,98.86,96.35,101.39
+aband,+ FTE,2.3,1.93,2.66,100.0,100.0,100.0
+aband,+ headcount per FTE (staff grow with list),2.43,2.03,2.82,105.83,99.44,112.29
+aband,+ headcount (same number of people),0.95,-0.31,2.33,41.18,-13.97,95.07
+aband,+ clinical headcount only,2.98,2.06,4.08,129.78,89.03,175.77
+aband,+ admin headcount only,0.04,-1.11,1.13,1.59,-52.42,47.03
+u2,covariates + OC,-8.34,-9.03,-7.67,98.61,96.97,100.08
+u2,+ FTE,-8.46,-9.19,-7.8,100.0,100.0,100.0
+u2,+ headcount per FTE (staff grow with list),-8.61,-9.37,-7.88,101.74,98.48,105.22
+u2,+ headcount (same number of people),-7.0,-9.56,-4.38,82.67,50.82,112.45
+u2,+ clinical headcount only,-9.17,-11.38,-7.18,108.41,86.79,131.39
+u2,+ admin headcount only,-6.04,-8.17,-3.81,71.37,46.88,95.61
+mins1k,covariates + OC,-4.43,-5.03,-3.86,101.94,99.34,104.34
+mins1k,+ FTE,-4.35,-4.93,-3.76,100.0,100.0,100.0
+mins1k,+ headcount per FTE (staff grow with list),-4.3,-4.9,-3.67,98.87,93.45,104.33
+mins1k,+ headcount (same number of people),-4.76,-6.86,-2.57,109.48,60.02,156.67
+mins1k,+ clinical headcount only,-4.86,-6.38,-3.35,111.73,76.16,145.7
+mins1k,+ admin headcount only,-4.35,-6.38,-2.45,100.12,58.73,140.41

@@ -1,847 +1,847 @@
 sample,n,outcome,model,term,per,est,lo,hi,sd,r2
-all,4567,talk,0 covariates + OC,size,doubling of list,10.295,9.187,11.403,27.995,0.309
-all,4567,over5,0 covariates + OC,size,doubling of list,1.586,1.355,1.817,5.135,0.229
-all,4567,under1,0 covariates + OC,size,doubling of list,-3.366,-3.686,-3.046,8.508,0.304
-all,4567,ans1k,0 covariates + OC,size,doubling of list,-3.127,-3.35,-2.905,6.993,0.491
-all,4567,mins1k,0 covariates + OC,size,doubling of list,-4.45,-5.027,-3.873,14.099,0.257
-all,4567,calls1k,0 covariates + OC,size,doubling of list,-1.911,-2.165,-1.656,8.534,0.476
-all,4567,ans,0 covariates + OC,size,doubling of list,-7.542,-8.154,-6.929,15.727,0.17
-all,4567,aband,0 covariates + OC,size,doubling of list,2.297,1.935,2.659,8.944,0.093
-all,4567,callback,0 covariates + OC,size,doubling of list,5.245,4.797,5.692,10.79,0.159
-all,4509,u2,0 covariates + OC,size,doubling of list,-8.382,-9.049,-7.715,18.41,0.16
-all,4567,talk,1 + FTE,size,doubling of list,10.625,9.519,11.73,27.995,0.326
-all,4567,talk,1 + FTE,f_admin,+20%,2.42,1.945,2.894,27.995,0.326
-all,4567,talk,1 + FTE,f_clin,+20%,-0.223,-0.612,0.165,27.995,0.326
-all,4567,over5,1 + FTE,size,doubling of list,1.654,1.419,1.888,5.135,0.242
-all,4567,over5,1 + FTE,f_admin,+20%,0.397,0.306,0.488,5.135,0.242
-all,4567,over5,1 + FTE,f_clin,+20%,-0.074,-0.15,0.002,5.135,0.242
-all,4567,under1,1 + FTE,size,doubling of list,-3.405,-3.721,-3.089,8.508,0.321
-all,4567,under1,1 + FTE,f_admin,+20%,-0.68,-0.832,-0.529,8.508,0.321
-all,4567,under1,1 + FTE,f_clin,+20%,-0.088,-0.21,0.035,8.508,0.321
-all,4567,ans1k,1 + FTE,size,doubling of list,-3.161,-3.387,-2.935,6.993,0.493
-all,4567,ans1k,1 + FTE,f_admin,+20%,0.097,-0.011,0.205,6.993,0.493
-all,4567,ans1k,1 + FTE,f_clin,+20%,0.122,0.043,0.201,6.993,0.493
-all,4567,mins1k,1 + FTE,size,doubling of list,-4.437,-5.02,-3.854,14.099,0.267
-all,4567,mins1k,1 + FTE,f_admin,+20%,0.836,0.566,1.105,14.099,0.267
-all,4567,mins1k,1 + FTE,f_clin,+20%,0.205,0.014,0.396,14.099,0.267
-all,4567,calls1k,1 + FTE,size,doubling of list,-1.929,-2.183,-1.674,8.534,0.477
-all,4567,calls1k,1 + FTE,f_admin,+20%,0.138,0.008,0.267,8.534,0.477
-all,4567,calls1k,1 + FTE,f_clin,+20%,0.091,-0.004,0.186,8.534,0.477
-all,4567,ans,1 + FTE,size,doubling of list,-7.649,-8.279,-7.019,15.727,0.171
-all,4567,ans,1 + FTE,f_admin,+20%,-0.139,-0.419,0.14,15.727,0.171
-all,4567,ans,1 + FTE,f_clin,+20%,0.258,0.022,0.494,15.727,0.171
-all,4567,aband,1 + FTE,size,doubling of list,2.317,1.948,2.685,8.944,0.093
-all,4567,aband,1 + FTE,f_admin,+20%,-0.029,-0.19,0.132,8.944,0.093
-all,4567,aband,1 + FTE,f_clin,+20%,-0.063,-0.203,0.077,8.944,0.093
-all,4567,callback,1 + FTE,size,doubling of list,5.332,4.874,5.79,10.79,0.16
-all,4567,callback,1 + FTE,f_admin,+20%,0.169,-0.037,0.374,10.79,0.16
-all,4567,callback,1 + FTE,f_clin,+20%,-0.195,-0.357,-0.033,10.79,0.16
-all,4509,u2,1 + FTE,size,doubling of list,-8.503,-9.186,-7.819,18.41,0.161
-all,4509,u2,1 + FTE,f_admin,+20%,0.157,-0.176,0.489,18.41,0.161
-all,4509,u2,1 + FTE,f_clin,+20%,0.37,0.082,0.659,18.41,0.161
-all,4567,talk,2a + admin headcount,size,doubling of list,5.384,2.254,8.513,27.995,0.328
-all,4567,talk,2a + admin headcount,h_admin,+20%,1.527,0.639,2.416,27.995,0.328
-all,4567,over5,2a + admin headcount,size,doubling of list,0.956,0.392,1.52,5.135,0.243
-all,4567,over5,2a + admin headcount,h_admin,+20%,0.203,0.035,0.372,5.135,0.243
-all,4567,under1,2a + admin headcount,size,doubling of list,-1.87,-2.903,-0.838,8.508,0.323
-all,4567,under1,2a + admin headcount,h_admin,+20%,-0.447,-0.726,-0.169,8.508,0.323
-all,4567,ans1k,2a + admin headcount,size,doubling of list,-2.423,-3.172,-1.675,6.993,0.493
-all,4567,ans1k,2a + admin headcount,h_admin,+20%,-0.215,-0.425,-0.005,6.993,0.493
-all,4567,mins1k,2a + admin headcount,size,doubling of list,-4.13,-5.878,-2.381,14.099,0.267
-all,4567,mins1k,2a + admin headcount,h_admin,+20%,-0.09,-0.583,0.404,14.099,0.267
-all,4567,calls1k,2a + admin headcount,size,doubling of list,-2.094,-3.06,-1.128,8.534,0.477
-all,4567,calls1k,2a + admin headcount,h_admin,+20%,0.048,-0.22,0.316,8.534,0.477
-all,4567,ans,2a + admin headcount,size,doubling of list,-3.227,-5.093,-1.361,15.727,0.175
-all,4567,ans,2a + admin headcount,h_admin,+20%,-1.288,-1.812,-0.765,15.727,0.175
-all,4567,aband,2a + admin headcount,size,doubling of list,0.227,-0.953,1.408,8.944,0.096
-all,4567,aband,2a + admin headcount,h_admin,+20%,0.609,0.283,0.935,8.944,0.096
-all,4567,callback,2a + admin headcount,size,doubling of list,2.999,1.733,4.266,10.79,0.162
-all,4567,callback,2a + admin headcount,h_admin,+20%,0.68,0.314,1.045,10.79,0.162
-all,4509,u2,2a + admin headcount,size,doubling of list,-6.259,-8.486,-4.033,18.41,0.162
-all,4509,u2,2a + admin headcount,h_admin,+20%,-0.654,-1.271,-0.036,18.41,0.162
-all,4567,talk,2b + clinical headcount,size,doubling of list,9.881,6.766,12.996,27.995,0.326
-all,4567,talk,2b + clinical headcount,h_clin,+20%,0.219,-0.627,1.065,27.995,0.326
-all,4567,over5,2b + clinical headcount,size,doubling of list,1.451,0.837,2.065,5.135,0.242
-all,4567,over5,2b + clinical headcount,h_clin,+20%,0.06,-0.101,0.22,5.135,0.242
-all,4567,under1,2b + clinical headcount,size,doubling of list,-3.495,-4.473,-2.517,8.508,0.321
-all,4567,under1,2b + clinical headcount,h_clin,+20%,0.027,-0.243,0.296,8.508,0.321
-all,4567,ans1k,2b + clinical headcount,size,doubling of list,-3.401,-4.008,-2.794,6.993,0.493
-all,4567,ans1k,2b + clinical headcount,h_clin,+20%,0.071,-0.105,0.246,6.993,0.493
-all,4567,mins1k,2b + clinical headcount,size,doubling of list,-4.634,-6.191,-3.077,14.099,0.267
-all,4567,mins1k,2b + clinical headcount,h_clin,+20%,0.058,-0.375,0.491,14.099,0.267
-all,4567,calls1k,2b + clinical headcount,size,doubling of list,-2.303,-3.087,-1.518,8.534,0.477
-all,4567,calls1k,2b + clinical headcount,h_clin,+20%,0.11,-0.113,0.333,8.534,0.477
-all,4567,ans,2b + clinical headcount,size,doubling of list,-6.819,-8.388,-5.249,15.727,0.171
-all,4567,ans,2b + clinical headcount,h_clin,+20%,-0.244,-0.68,0.192,15.727,0.171
-all,4567,aband,2b + clinical headcount,size,doubling of list,2.957,1.896,4.017,8.944,0.093
-all,4567,aband,2b + clinical headcount,h_clin,+20%,-0.188,-0.485,0.108,8.944,0.093
-all,4567,callback,2b + clinical headcount,size,doubling of list,3.862,2.842,4.882,10.79,0.161
-all,4567,callback,2b + clinical headcount,h_clin,+20%,0.433,0.147,0.719,10.79,0.161
-all,4509,u2,2b + clinical headcount,size,doubling of list,-9.25,-11.235,-7.264,18.41,0.162
-all,4509,u2,2b + clinical headcount,h_clin,+20%,0.22,-0.333,0.773,18.41,0.162
-all,4567,talk,2c + both,size,doubling of list,5.669,1.876,9.463,27.995,0.328
-all,4567,talk,2c + both,f_admin,+20%,0.982,0.052,1.912,27.995,0.328
-all,4567,talk,2c + both,f_clin,+20%,-0.08,-0.925,0.765,27.995,0.328
-all,4567,talk,2c + both,h_admin,+20%,1.556,0.629,2.483,27.995,0.328
-all,4567,talk,2c + both,h_clin,+20%,-0.113,-0.995,0.769,27.995,0.328
-all,4567,over5,2c + both,size,doubling of list,0.913,0.255,1.57,5.135,0.243
-all,4567,over5,2c + both,f_admin,+20%,0.211,0.034,0.389,5.135,0.243
-all,4567,over5,2c + both,f_clin,+20%,-0.082,-0.244,0.08,5.135,0.243
-all,4567,over5,2c + both,h_admin,+20%,0.199,0.016,0.382,5.135,0.243
-all,4567,over5,2c + both,h_clin,+20%,0.017,-0.157,0.191,5.135,0.243
-all,4567,under1,2c + both,size,doubling of list,-2.196,-3.49,-0.903,8.508,0.323
-all,4567,under1,2c + both,f_admin,+20%,-0.243,-0.541,0.055,8.508,0.323
-all,4567,under1,2c + both,f_clin,+20%,-0.21,-0.479,0.058,8.508,0.323
-all,4567,under1,2c + both,h_admin,+20%,-0.48,-0.76,-0.2,8.508,0.323
-all,4567,under1,2c + both,h_clin,+20%,0.129,-0.143,0.401,8.508,0.323
-all,4567,ans1k,2c + both,size,doubling of list,-2.734,-3.588,-1.88,6.993,0.493
-all,4567,ans1k,2c + both,f_admin,+20%,0.317,0.084,0.55,6.993,0.493
-all,4567,ans1k,2c + both,f_clin,+20%,0.012,-0.159,0.183,6.993,0.493
-all,4567,ans1k,2c + both,h_admin,+20%,-0.246,-0.462,-0.031,6.993,0.493
-all,4567,ans1k,2c + both,h_clin,+20%,0.123,-0.056,0.302,6.993,0.493
-all,4567,mins1k,2c + both,size,doubling of list,-4.335,-6.395,-2.276,14.099,0.267
-all,4567,mins1k,2c + both,f_admin,+20%,0.933,0.354,1.511,14.099,0.267
-all,4567,mins1k,2c + both,f_clin,+20%,0.134,-0.287,0.555,14.099,0.267
-all,4567,mins1k,2c + both,h_admin,+20%,-0.11,-0.618,0.398,14.099,0.267
-all,4567,mins1k,2c + both,h_clin,+20%,0.081,-0.363,0.526,14.099,0.267
-all,4567,calls1k,2c + both,size,doubling of list,-2.36,-3.476,-1.244,8.534,0.477
-all,4567,calls1k,2c + both,f_admin,+20%,0.111,-0.165,0.386,8.534,0.477
-all,4567,calls1k,2c + both,f_clin,+20%,0.004,-0.211,0.218,8.534,0.477
-all,4567,calls1k,2c + both,h_admin,+20%,0.021,-0.253,0.296,8.534,0.477
-all,4567,calls1k,2c + both,h_clin,+20%,0.105,-0.123,0.334,8.534,0.477
-all,4567,ans,2c + both,size,doubling of list,-3.309,-5.468,-1.15,15.727,0.175
-all,4567,ans,2c + both,f_admin,+20%,1.063,0.509,1.617,15.727,0.175
-all,4567,ans,2c + both,f_clin,+20%,0.19,-0.245,0.625,15.727,0.175
-all,4567,ans,2c + both,h_admin,+20%,-1.297,-1.833,-0.761,15.727,0.175
-all,4567,ans,2c + both,h_clin,+20%,0.032,-0.414,0.479,15.727,0.175
-all,4567,aband,2c + both,size,doubling of list,1.077,-0.29,2.444,8.944,0.097
-all,4567,aband,2c + both,f_admin,+20%,-0.652,-0.995,-0.308,8.944,0.097
-all,4567,aband,2c + both,f_clin,+20%,0.24,-0.052,0.532,8.944,0.097
-all,4567,aband,2c + both,h_admin,+20%,0.694,0.355,1.034,8.944,0.097
-all,4567,aband,2c + both,h_clin,+20%,-0.337,-0.649,-0.024,8.944,0.097
-all,4567,callback,2c + both,size,doubling of list,2.231,0.778,3.685,10.79,0.163
-all,4567,callback,2c + both,f_admin,+20%,-0.411,-0.781,-0.042,10.79,0.163
-all,4567,callback,2c + both,f_clin,+20%,-0.43,-0.713,-0.146,10.79,0.163
-all,4567,callback,2c + both,h_admin,+20%,0.602,0.232,0.973,10.79,0.163
-all,4567,callback,2c + both,h_clin,+20%,0.304,0.017,0.591,10.79,0.163
-all,4509,u2,2c + both,size,doubling of list,-7.218,-9.834,-4.601,18.41,0.163
-all,4509,u2,2c + both,f_admin,+20%,0.827,0.142,1.512,18.41,0.163
-all,4509,u2,2c + both,f_clin,+20%,0.031,-0.517,0.578,18.41,0.163
-all,4509,u2,2c + both,h_admin,+20%,-0.749,-1.386,-0.112,18.41,0.163
-all,4509,u2,2c + both,h_clin,+20%,0.379,-0.193,0.95,18.41,0.163
-all,4567,talk,"2c' both, as ratios",size,doubling of list,11.155,9.959,12.35,27.995,0.328
-all,4567,talk,"2c' both, as ratios",r_admin,+20%,1.556,0.629,2.483,27.995,0.328
-all,4567,talk,"2c' both, as ratios",r_clin,+20%,-0.113,-0.995,0.769,27.995,0.328
-all,4567,over5,"2c' both, as ratios",size,doubling of list,1.734,1.481,1.987,5.135,0.243
-all,4567,over5,"2c' both, as ratios",r_admin,+20%,0.199,0.016,0.382,5.135,0.243
-all,4567,over5,"2c' both, as ratios",r_clin,+20%,0.017,-0.157,0.191,5.135,0.243
-all,4567,under1,"2c' both, as ratios",size,doubling of list,-3.53,-3.866,-3.194,8.508,0.323
-all,4567,under1,"2c' both, as ratios",r_admin,+20%,-0.48,-0.76,-0.2,8.508,0.323
-all,4567,under1,"2c' both, as ratios",r_clin,+20%,0.129,-0.143,0.401,8.508,0.323
-all,4567,ans1k,"2c' both, as ratios",size,doubling of list,-3.202,-3.456,-2.948,6.993,0.493
-all,4567,ans1k,"2c' both, as ratios",r_admin,+20%,-0.246,-0.462,-0.031,6.993,0.493
-all,4567,ans1k,"2c' both, as ratios",r_clin,+20%,0.123,-0.056,0.302,6.993,0.493
-all,4567,mins1k,"2c' both, as ratios",size,doubling of list,-4.445,-5.088,-3.803,14.099,0.267
-all,4567,mins1k,"2c' both, as ratios",r_admin,+20%,-0.11,-0.618,0.398,14.099,0.267
-all,4567,mins1k,"2c' both, as ratios",r_clin,+20%,0.081,-0.363,0.526,14.099,0.267
-all,4567,calls1k,"2c' both, as ratios",size,doubling of list,-1.878,-2.161,-1.595,8.534,0.477
-all,4567,calls1k,"2c' both, as ratios",r_admin,+20%,0.021,-0.253,0.296,8.534,0.477
-all,4567,calls1k,"2c' both, as ratios",r_clin,+20%,0.105,-0.123,0.334,8.534,0.477
-all,4567,ans,"2c' both, as ratios",size,doubling of list,-8.115,-8.806,-7.425,15.727,0.175
-all,4567,ans,"2c' both, as ratios",r_admin,+20%,-1.297,-1.833,-0.761,15.727,0.175
-all,4567,ans,"2c' both, as ratios",r_clin,+20%,0.032,-0.414,0.479,15.727,0.175
-all,4567,aband,"2c' both, as ratios",size,doubling of list,2.437,2.036,2.838,8.944,0.097
-all,4567,aband,"2c' both, as ratios",r_admin,+20%,0.694,0.355,1.034,8.944,0.097
-all,4567,aband,"2c' both, as ratios",r_clin,+20%,-0.337,-0.649,-0.024,8.944,0.097
-all,4567,callback,"2c' both, as ratios",size,doubling of list,5.678,5.165,6.191,10.79,0.163
-all,4567,callback,"2c' both, as ratios",r_admin,+20%,0.602,0.232,0.973,10.79,0.163
-all,4567,callback,"2c' both, as ratios",r_clin,+20%,0.304,0.017,0.591,10.79,0.163
-all,4509,u2,"2c' both, as ratios",size,doubling of list,-8.625,-9.371,-7.879,18.41,0.163
-all,4509,u2,"2c' both, as ratios",r_admin,+20%,-0.749,-1.386,-0.112,18.41,0.163
-all,4509,u2,"2c' both, as ratios",r_clin,+20%,0.379,-0.193,0.95,18.41,0.163
-all,4567,talk,3 2c + calls per patient,h_admin,+20%,1.563,0.639,2.488,27.995,0.334
-all,4567,talk,3 2c + calls per patient,h_clin,+20%,-0.077,-0.96,0.807,27.995,0.334
-all,4567,over5,3 2c + calls per patient,h_admin,+20%,0.199,0.016,0.383,5.135,0.243
-all,4567,over5,3 2c + calls per patient,h_clin,+20%,0.019,-0.155,0.193,5.135,0.243
-all,4567,under1,3 2c + calls per patient,h_admin,+20%,-0.485,-0.76,-0.209,8.508,0.348
-all,4567,under1,3 2c + calls per patient,h_clin,+20%,0.106,-0.163,0.375,8.508,0.348
-all,4567,ans,3 2c + calls per patient,h_admin,+20%,-1.287,-1.817,-0.757,15.727,0.206
-all,4567,ans,3 2c + calls per patient,h_clin,+20%,0.08,-0.355,0.515,15.727,0.206
-all,4567,aband,3 2c + calls per patient,h_admin,+20%,0.686,0.367,1.006,8.944,0.162
-all,4567,aband,3 2c + calls per patient,h_clin,+20%,-0.376,-0.675,-0.076,8.944,0.162
-all,4567,callback,3 2c + calls per patient,h_admin,+20%,0.601,0.228,0.974,10.79,0.165
-all,4567,callback,3 2c + calls per patient,h_clin,+20%,0.296,0.009,0.582,10.79,0.165
-all,4509,u2,3 2c + calls per patient,h_admin,+20%,-0.746,-1.382,-0.11,18.41,0.163
-all,4509,u2,3 2c + calls per patient,h_clin,+20%,0.387,-0.183,0.958,18.41,0.163
-all,4567,ans,4 2c + talk time,h_admin,+20%,-1.048,-1.571,-0.524,15.727,0.23
-all,4567,ans,4 2c + talk time,h_clin,+20%,0.014,-0.415,0.444,15.727,0.23
-all,4567,aband,4 2c + talk time,h_admin,+20%,0.565,0.234,0.896,8.944,0.142
-all,4567,aband,4 2c + talk time,h_clin,+20%,-0.327,-0.63,-0.024,8.944,0.142
-all,4567,callback,4 2c + talk time,h_admin,+20%,0.482,0.112,0.852,10.79,0.19
-all,4567,callback,4 2c + talk time,h_clin,+20%,0.313,0.029,0.597,10.79,0.19
-all,4509,u2,4 2c + talk time,h_admin,+20%,-0.488,-1.121,0.145,18.41,0.207
-all,4509,u2,4 2c + talk time,h_clin,+20%,0.361,-0.198,0.921,18.41,0.207
-all,4139,talk,"5 by group, gp alone",h_gp,+20%,-0.322,-0.975,0.332,27.817,0.326
-all,4139,over5,"5 by group, gp alone",h_gp,+20%,-0.04,-0.165,0.086,5.106,0.248
-all,4139,under1,"5 by group, gp alone",h_gp,+20%,0.126,-0.081,0.333,8.346,0.311
-all,4139,ans1k,"5 by group, gp alone",h_gp,+20%,0.127,-0.011,0.266,6.953,0.495
-all,4139,mins1k,"5 by group, gp alone",h_gp,+20%,0.112,-0.213,0.437,13.933,0.285
-all,4139,calls1k,"5 by group, gp alone",h_gp,+20%,0.177,-0.003,0.358,8.519,0.483
-all,4139,ans,"5 by group, gp alone",h_gp,+20%,0.025,-0.326,0.376,15.908,0.17
-all,4139,aband,"5 by group, gp alone",h_gp,+20%,-0.239,-0.48,0.002,8.96,0.095
-all,4139,callback,"5 by group, gp alone",h_gp,+20%,0.214,-0.025,0.454,11.044,0.158
-all,4084,u2,"5 by group, gp alone",h_gp,+20%,0.269,-0.184,0.721,18.424,0.155
-all,4139,talk,"5 by group, nurse alone",h_nurse,+20%,-0.101,-0.587,0.385,27.817,0.326
-all,4139,over5,"5 by group, nurse alone",h_nurse,+20%,-0.005,-0.099,0.088,5.106,0.248
-all,4139,under1,"5 by group, nurse alone",h_nurse,+20%,0.055,-0.101,0.211,8.346,0.311
-all,4139,ans1k,"5 by group, nurse alone",h_nurse,+20%,0.021,-0.093,0.135,6.953,0.495
-all,4139,mins1k,"5 by group, nurse alone",h_nurse,+20%,-0.04,-0.314,0.234,13.933,0.284
-all,4139,calls1k,"5 by group, nurse alone",h_nurse,+20%,0.003,-0.16,0.165,8.519,0.483
-all,4139,ans,"5 by group, nurse alone",h_nurse,+20%,-0.059,-0.344,0.225,15.908,0.17
-all,4139,aband,"5 by group, nurse alone",h_nurse,+20%,-0.075,-0.247,0.097,8.96,0.094
-all,4139,callback,"5 by group, nurse alone",h_nurse,+20%,0.134,-0.061,0.33,11.044,0.158
-all,4084,u2,"5 by group, nurse alone",h_nurse,+20%,0.196,-0.138,0.531,18.424,0.155
-all,4139,talk,"5 by group, dpc alone",h_dpc,+20%,0.406,-0.042,0.855,27.817,0.327
-all,4139,over5,"5 by group, dpc alone",h_dpc,+20%,0.097,0.011,0.182,5.106,0.249
-all,4139,under1,"5 by group, dpc alone",h_dpc,+20%,-0.023,-0.157,0.111,8.346,0.311
-all,4139,ans1k,"5 by group, dpc alone",h_dpc,+20%,0.025,-0.063,0.112,6.953,0.495
-all,4139,mins1k,"5 by group, dpc alone",h_dpc,+20%,0.09,-0.129,0.309,13.933,0.285
-all,4139,calls1k,"5 by group, dpc alone",h_dpc,+20%,0.002,-0.118,0.122,8.519,0.483
-all,4139,ans,"5 by group, dpc alone",h_dpc,+20%,-0.084,-0.352,0.185,15.908,0.17
-all,4139,aband,"5 by group, dpc alone",h_dpc,+20%,0.046,-0.128,0.22,8.96,0.094
-all,4139,callback,"5 by group, dpc alone",h_dpc,+20%,0.038,-0.134,0.209,11.044,0.157
-all,4084,u2,"5 by group, dpc alone",h_dpc,+20%,-0.011,-0.341,0.319,18.424,0.154
-all,4139,talk,"5 by group, joint",h_admin,+20%,1.53,0.49,2.571,27.817,0.327
-all,4139,talk,"5 by group, joint",h_gp,+20%,-0.35,-1.003,0.302,27.817,0.327
-all,4139,talk,"5 by group, joint",h_nurse,+20%,-0.164,-0.657,0.329,27.817,0.327
-all,4139,talk,"5 by group, joint",h_dpc,+20%,0.449,-0.007,0.904,27.817,0.327
-all,4139,talk,"5 by group, joint",f_gp,+20%,0.077,-0.527,0.681,27.817,0.327
-all,4139,talk,"5 by group, joint",f_nurse,+20%,0.16,-0.266,0.586,27.817,0.327
-all,4139,talk,"5 by group, joint",f_dpc,+20%,-0.297,-0.703,0.11,27.817,0.327
-all,4139,over5,"5 by group, joint",h_admin,+20%,0.2,-0.002,0.402,5.106,0.249
-all,4139,over5,"5 by group, joint",h_gp,+20%,-0.048,-0.172,0.077,5.106,0.249
-all,4139,over5,"5 by group, joint",h_nurse,+20%,-0.021,-0.116,0.073,5.106,0.249
-all,4139,over5,"5 by group, joint",h_dpc,+20%,0.102,0.016,0.188,5.106,0.249
-all,4139,over5,"5 by group, joint",f_gp,+20%,-0.012,-0.123,0.098,5.106,0.249
-all,4139,over5,"5 by group, joint",f_nurse,+20%,0.014,-0.065,0.094,5.106,0.249
-all,4139,over5,"5 by group, joint",f_dpc,+20%,-0.074,-0.151,0.002,5.106,0.249
-all,4139,under1,"5 by group, joint",h_admin,+20%,-0.453,-0.77,-0.136,8.346,0.311
-all,4139,under1,"5 by group, joint",h_gp,+20%,0.125,-0.083,0.334,8.346,0.311
-all,4139,under1,"5 by group, joint",h_nurse,+20%,0.055,-0.103,0.214,8.346,0.311
-all,4139,under1,"5 by group, joint",h_dpc,+20%,-0.038,-0.175,0.1,8.346,0.311
-all,4139,under1,"5 by group, joint",f_gp,+20%,-0.113,-0.313,0.088,8.346,0.311
-all,4139,under1,"5 by group, joint",f_nurse,+20%,-0.08,-0.225,0.064,8.346,0.311
-all,4139,under1,"5 by group, joint",f_dpc,+20%,-0.004,-0.127,0.118,8.346,0.311
-all,4139,ans1k,"5 by group, joint",h_admin,+20%,-0.288,-0.524,-0.052,6.953,0.495
-all,4139,ans1k,"5 by group, joint",h_gp,+20%,0.125,-0.015,0.264,6.953,0.495
-all,4139,ans1k,"5 by group, joint",h_nurse,+20%,0.011,-0.105,0.128,6.953,0.495
-all,4139,ans1k,"5 by group, joint",h_dpc,+20%,0.017,-0.073,0.106,6.953,0.495
-all,4139,ans1k,"5 by group, joint",f_gp,+20%,-0.057,-0.186,0.072,6.953,0.495
-all,4139,ans1k,"5 by group, joint",f_nurse,+20%,0.044,-0.052,0.139,6.953,0.495
-all,4139,ans1k,"5 by group, joint",f_dpc,+20%,0.006,-0.075,0.087,6.953,0.495
-all,4139,mins1k,"5 by group, joint",h_admin,+20%,-0.229,-0.785,0.327,13.933,0.285
-all,4139,mins1k,"5 by group, joint",h_gp,+20%,0.108,-0.219,0.435,13.933,0.285
-all,4139,mins1k,"5 by group, joint",h_nurse,+20%,-0.062,-0.341,0.217,13.933,0.285
-all,4139,mins1k,"5 by group, joint",h_dpc,+20%,0.094,-0.129,0.317,13.933,0.285
-all,4139,mins1k,"5 by group, joint",f_gp,+20%,-0.019,-0.324,0.286,13.933,0.285
-all,4139,mins1k,"5 by group, joint",f_nurse,+20%,0.17,-0.047,0.386,13.933,0.285
-all,4139,mins1k,"5 by group, joint",f_dpc,+20%,-0.038,-0.239,0.162,13.933,0.285
-all,4139,calls1k,"5 by group, joint",h_admin,+20%,0.009,-0.293,0.311,8.519,0.483
-all,4139,calls1k,"5 by group, joint",h_gp,+20%,0.178,-0.002,0.359,8.519,0.483
-all,4139,calls1k,"5 by group, joint",h_nurse,+20%,-0.005,-0.174,0.163,8.519,0.483
-all,4139,calls1k,"5 by group, joint",h_dpc,+20%,-0.006,-0.133,0.122,8.519,0.483
-all,4139,calls1k,"5 by group, joint",f_gp,+20%,-0.15,-0.313,0.014,8.519,0.483
-all,4139,calls1k,"5 by group, joint",f_nurse,+20%,0.031,-0.114,0.176,8.519,0.483
-all,4139,calls1k,"5 by group, joint",f_dpc,+20%,0.036,-0.081,0.153,8.519,0.483
-all,4139,ans,"5 by group, joint",h_admin,+20%,-1.406,-2.005,-0.808,15.908,0.17
-all,4139,ans,"5 by group, joint",h_gp,+20%,0.036,-0.317,0.389,15.908,0.17
-all,4139,ans,"5 by group, joint",h_nurse,+20%,-0.047,-0.34,0.245,15.908,0.17
-all,4139,ans,"5 by group, joint",h_dpc,+20%,-0.078,-0.356,0.199,15.908,0.17
-all,4139,ans,"5 by group, joint",f_gp,+20%,0.246,-0.099,0.59,15.908,0.17
-all,4139,ans,"5 by group, joint",f_nurse,+20%,0.065,-0.182,0.311,15.908,0.17
-all,4139,ans,"5 by group, joint",f_dpc,+20%,0.015,-0.221,0.252,15.908,0.17
-all,4139,aband,"5 by group, joint",h_admin,+20%,0.674,0.3,1.047,8.96,0.095
-all,4139,aband,"5 by group, joint",h_gp,+20%,-0.239,-0.481,0.003,8.96,0.095
-all,4139,aband,"5 by group, joint",h_nurse,+20%,-0.075,-0.254,0.104,8.96,0.095
-all,4139,aband,"5 by group, joint",h_dpc,+20%,0.069,-0.112,0.25,8.96,0.095
-all,4139,aband,"5 by group, joint",f_gp,+20%,0.186,-0.039,0.412,8.96,0.095
-all,4139,aband,"5 by group, joint",f_nurse,+20%,0.005,-0.153,0.163,8.96,0.095
-all,4139,aband,"5 by group, joint",f_dpc,+20%,-0.065,-0.223,0.093,8.96,0.095
-all,4139,callback,"5 by group, joint",h_admin,+20%,0.732,0.319,1.146,11.044,0.158
-all,4139,callback,"5 by group, joint",h_gp,+20%,0.203,-0.037,0.444,11.044,0.158
-all,4139,callback,"5 by group, joint",h_nurse,+20%,0.122,-0.075,0.32,11.044,0.158
-all,4139,callback,"5 by group, joint",h_dpc,+20%,0.009,-0.166,0.184,11.044,0.158
-all,4139,callback,"5 by group, joint",f_gp,+20%,-0.432,-0.668,-0.197,11.044,0.158
-all,4139,callback,"5 by group, joint",f_nurse,+20%,-0.07,-0.234,0.095,11.044,0.158
-all,4139,callback,"5 by group, joint",f_dpc,+20%,0.05,-0.097,0.196,11.044,0.158
-all,4084,u2,"5 by group, joint",h_admin,+20%,-0.964,-1.666,-0.263,18.424,0.155
-all,4084,u2,"5 by group, joint",h_gp,+20%,0.258,-0.195,0.712,18.424,0.155
-all,4084,u2,"5 by group, joint",h_nurse,+20%,0.193,-0.149,0.535,18.424,0.155
-all,4084,u2,"5 by group, joint",h_dpc,+20%,-0.053,-0.391,0.284,18.424,0.155
-all,4084,u2,"5 by group, joint",f_gp,+20%,0.061,-0.377,0.498,18.424,0.155
-all,4084,u2,"5 by group, joint",f_nurse,+20%,0.006,-0.29,0.302,18.424,0.155
-all,4084,u2,"5 by group, joint",f_dpc,+20%,0.07,-0.233,0.373,18.424,0.155
-low OC (lowest third),1523,talk,0 covariates + OC,size,doubling of list,5.827,4.093,7.56,21.895,0.143
-low OC (lowest third),1523,over5,0 covariates + OC,size,doubling of list,0.701,0.398,1.005,3.186,0.077
-low OC (lowest third),1523,under1,0 covariates + OC,size,doubling of list,-2.763,-3.389,-2.138,9.118,0.2
-low OC (lowest third),1523,ans1k,0 covariates + OC,size,doubling of list,-2.933,-3.354,-2.513,6.493,0.329
-low OC (lowest third),1523,mins1k,0 covariates + OC,size,doubling of list,-4.004,-4.934,-3.073,13.134,0.197
-low OC (lowest third),1523,calls1k,0 covariates + OC,size,doubling of list,-1.408,-1.863,-0.953,7.748,0.291
-low OC (lowest third),1523,ans,0 covariates + OC,size,doubling of list,-6.49,-7.495,-5.486,14.737,0.166
-low OC (lowest third),1523,aband,0 covariates + OC,size,doubling of list,2.233,1.558,2.907,9.179,0.084
-low OC (lowest third),1523,callback,0 covariates + OC,size,doubling of list,4.257,3.601,4.914,9.341,0.171
-low OC (lowest third),1504,u2,0 covariates + OC,size,doubling of list,-7.255,-8.416,-6.093,18.029,0.134
-low OC (lowest third),1523,talk,1 + FTE,size,doubling of list,6.705,4.947,8.462,21.895,0.167
-low OC (lowest third),1523,talk,1 + FTE,f_admin,+20%,2.163,1.461,2.866,21.895,0.167
-low OC (lowest third),1523,talk,1 + FTE,f_clin,+20%,-0.369,-0.907,0.168,21.895,0.167
-low OC (lowest third),1523,over5,1 + FTE,size,doubling of list,0.812,0.497,1.127,3.186,0.093
-low OC (lowest third),1523,over5,1 + FTE,f_admin,+20%,0.264,0.164,0.363,3.186,0.093
-low OC (lowest third),1523,over5,1 + FTE,f_clin,+20%,-0.06,-0.143,0.022,3.186,0.093
-low OC (lowest third),1523,under1,1 + FTE,size,doubling of list,-3.102,-3.726,-2.477,9.118,0.224
-low OC (lowest third),1523,under1,1 + FTE,f_admin,+20%,-0.886,-1.186,-0.587,9.118,0.224
-low OC (lowest third),1523,under1,1 + FTE,f_clin,+20%,0.061,-0.157,0.278,9.118,0.224
-low OC (lowest third),1523,ans1k,1 + FTE,size,doubling of list,-2.958,-3.391,-2.526,6.493,0.335
-low OC (lowest third),1523,ans1k,1 + FTE,f_admin,+20%,0.083,-0.147,0.312,6.493,0.335
-low OC (lowest third),1523,ans1k,1 + FTE,f_clin,+20%,0.234,0.093,0.375,6.493,0.335
-low OC (lowest third),1523,mins1k,1 + FTE,size,doubling of list,-3.727,-4.693,-2.762,13.134,0.217
-low OC (lowest third),1523,mins1k,1 + FTE,f_admin,+20%,0.952,0.423,1.482,13.134,0.217
-low OC (lowest third),1523,mins1k,1 + FTE,f_clin,+20%,0.305,0.005,0.604,13.134,0.217
-low OC (lowest third),1523,calls1k,1 + FTE,size,doubling of list,-1.386,-1.855,-0.918,7.748,0.298
-low OC (lowest third),1523,calls1k,1 + FTE,f_admin,+20%,0.213,-0.034,0.46,7.748,0.298
-low OC (lowest third),1523,calls1k,1 + FTE,f_clin,+20%,0.238,0.079,0.396,7.748,0.298
-low OC (lowest third),1523,ans,1 + FTE,size,doubling of list,-6.618,-7.655,-5.581,14.737,0.167
-low OC (lowest third),1523,ans,1 + FTE,f_admin,+20%,-0.265,-0.659,0.129,14.737,0.167
-low OC (lowest third),1523,ans,1 + FTE,f_clin,+20%,0.132,-0.225,0.489,14.737,0.167
-low OC (lowest third),1523,aband,1 + FTE,size,doubling of list,2.298,1.594,3.002,9.179,0.084
-low OC (lowest third),1523,aband,1 + FTE,f_admin,+20%,0.109,-0.166,0.384,9.179,0.084
-low OC (lowest third),1523,aband,1 + FTE,f_clin,+20%,-0.109,-0.343,0.125,9.179,0.084
-low OC (lowest third),1523,callback,1 + FTE,size,doubling of list,4.32,3.642,4.998,9.341,0.171
-low OC (lowest third),1523,callback,1 + FTE,f_admin,+20%,0.156,-0.084,0.395,9.341,0.171
-low OC (lowest third),1523,callback,1 + FTE,f_clin,+20%,-0.023,-0.245,0.198,9.341,0.171
-low OC (lowest third),1504,u2,1 + FTE,size,doubling of list,-7.199,-8.399,-6.0,18.029,0.136
-low OC (lowest third),1504,u2,1 + FTE,f_admin,+20%,0.326,-0.228,0.88,18.029,0.136
-low OC (lowest third),1504,u2,1 + FTE,f_clin,+20%,0.268,-0.196,0.732,18.029,0.136
-low OC (lowest third),1523,talk,2a + admin headcount,size,doubling of list,1.059,-3.532,5.65,21.895,0.172
-low OC (lowest third),1523,talk,2a + admin headcount,h_admin,+20%,1.693,0.486,2.899,21.895,0.172
-low OC (lowest third),1523,over5,2a + admin headcount,size,doubling of list,0.091,-0.585,0.766,3.186,0.097
-low OC (lowest third),1523,over5,2a + admin headcount,h_admin,+20%,0.216,0.046,0.387,3.186,0.097
-low OC (lowest third),1523,under1,2a + admin headcount,size,doubling of list,-0.956,-2.83,0.918,9.118,0.228
-low OC (lowest third),1523,under1,2a + admin headcount,h_admin,+20%,-0.643,-1.143,-0.143,9.118,0.228
-low OC (lowest third),1523,ans1k,2a + admin headcount,size,doubling of list,-1.965,-3.154,-0.775,6.493,0.337
-low OC (lowest third),1523,ans1k,2a + admin headcount,h_admin,+20%,-0.298,-0.631,0.035,6.493,0.337
-low OC (lowest third),1523,mins1k,2a + admin headcount,size,doubling of list,-3.674,-6.447,-0.902,13.134,0.217
-low OC (lowest third),1523,mins1k,2a + admin headcount,h_admin,+20%,-0.016,-0.774,0.742,13.134,0.217
-low OC (lowest third),1523,calls1k,2a + admin headcount,size,doubling of list,-1.752,-3.432,-0.072,7.748,0.298
-low OC (lowest third),1523,calls1k,2a + admin headcount,h_admin,+20%,0.11,-0.376,0.595,7.748,0.298
-low OC (lowest third),1523,ans,2a + admin headcount,size,doubling of list,-2.505,-5.264,0.254,14.737,0.172
-low OC (lowest third),1523,ans,2a + admin headcount,h_admin,+20%,-1.233,-1.98,-0.486,14.737,0.172
-low OC (lowest third),1523,aband,2a + admin headcount,size,doubling of list,0.58,-1.397,2.557,9.179,0.087
-low OC (lowest third),1523,aband,2a + admin headcount,h_admin,+20%,0.515,-0.036,1.067,9.179,0.087
-low OC (lowest third),1523,callback,2a + admin headcount,size,doubling of list,1.925,0.131,3.72,9.341,0.176
-low OC (lowest third),1523,callback,2a + admin headcount,h_admin,+20%,0.718,0.216,1.22,9.341,0.176
-low OC (lowest third),1504,u2,2a + admin headcount,size,doubling of list,-3.621,-7.105,-0.137,18.029,0.139
-low OC (lowest third),1504,u2,2a + admin headcount,h_admin,+20%,-1.073,-2.026,-0.119,18.029,0.139
-low OC (lowest third),1523,talk,2b + clinical headcount,size,doubling of list,9.798,5.937,13.659,21.895,0.169
-low OC (lowest third),1523,talk,2b + clinical headcount,h_clin,+20%,-0.936,-2.031,0.159,21.895,0.169
-low OC (lowest third),1523,over5,2b + clinical headcount,size,doubling of list,1.218,0.645,1.791,3.186,0.095
-low OC (lowest third),1523,over5,2b + clinical headcount,h_clin,+20%,-0.123,-0.286,0.04,3.186,0.095
-low OC (lowest third),1523,under1,2b + clinical headcount,size,doubling of list,-4.127,-5.742,-2.511,9.118,0.225
-low OC (lowest third),1523,under1,2b + clinical headcount,h_clin,+20%,0.31,-0.136,0.756,9.118,0.225
-low OC (lowest third),1523,ans1k,2b + clinical headcount,size,doubling of list,-2.923,-3.942,-1.903,6.493,0.335
-low OC (lowest third),1523,ans1k,2b + clinical headcount,h_clin,+20%,-0.011,-0.303,0.281,6.493,0.335
-low OC (lowest third),1523,mins1k,2b + clinical headcount,size,doubling of list,-2.52,-4.857,-0.183,13.134,0.217
-low OC (lowest third),1523,mins1k,2b + clinical headcount,h_clin,+20%,-0.365,-1.042,0.311,13.134,0.217
-low OC (lowest third),1523,calls1k,2b + clinical headcount,size,doubling of list,-0.992,-2.299,0.316,7.748,0.298
-low OC (lowest third),1523,calls1k,2b + clinical headcount,h_clin,+20%,-0.119,-0.488,0.249,7.748,0.298
-low OC (lowest third),1523,ans,2b + clinical headcount,size,doubling of list,-8.168,-10.489,-5.846,14.737,0.168
-low OC (lowest third),1523,ans,2b + clinical headcount,h_clin,+20%,0.469,-0.19,1.128,14.737,0.168
-low OC (lowest third),1523,aband,2b + clinical headcount,size,doubling of list,4.276,2.574,5.977,9.179,0.088
-low OC (lowest third),1523,aband,2b + clinical headcount,h_clin,+20%,-0.598,-1.086,-0.111,9.179,0.088
-low OC (lowest third),1523,callback,2b + clinical headcount,size,doubling of list,3.892,2.58,5.204,9.341,0.172
-low OC (lowest third),1523,callback,2b + clinical headcount,h_clin,+20%,0.129,-0.247,0.506,9.341,0.172
-low OC (lowest third),1504,u2,2b + clinical headcount,size,doubling of list,-10.144,-13.158,-7.131,18.029,0.139
-low OC (lowest third),1504,u2,2b + clinical headcount,h_clin,+20%,0.891,0.044,1.739,18.029,0.139
-low OC (lowest third),1523,talk,2c + both,size,doubling of list,4.42,-0.996,9.836,21.895,0.175
-low OC (lowest third),1523,talk,2c + both,f_admin,+20%,0.408,-0.91,1.725,21.895,0.175
-low OC (lowest third),1523,talk,2c + both,f_clin,+20%,0.849,-0.227,1.925,21.895,0.175
-low OC (lowest third),1523,talk,2c + both,h_admin,+20%,2.071,0.88,3.262,21.895,0.175
-low OC (lowest third),1523,talk,2c + both,h_clin,+20%,-1.399,-2.474,-0.324,21.895,0.175
-low OC (lowest third),1523,over5,2c + both,size,doubling of list,0.529,-0.248,1.305,3.186,0.1
-low OC (lowest third),1523,over5,2c + both,f_admin,+20%,0.039,-0.148,0.226,3.186,0.1
-low OC (lowest third),1523,over5,2c + both,f_clin,+20%,0.098,-0.067,0.263,3.186,0.1
-low OC (lowest third),1523,over5,2c + both,h_admin,+20%,0.265,0.095,0.436,3.186,0.1
-low OC (lowest third),1523,over5,2c + both,h_clin,+20%,-0.182,-0.346,-0.019,3.186,0.1
-low OC (lowest third),1523,under1,2c + both,size,doubling of list,-2.117,-4.391,0.157,9.118,0.231
-low OC (lowest third),1523,under1,2c + both,f_admin,+20%,-0.228,-0.776,0.32,9.118,0.231
-low OC (lowest third),1523,under1,2c + both,f_clin,+20%,-0.361,-0.796,0.073,9.118,0.231
-low OC (lowest third),1523,under1,2c + both,h_admin,+20%,-0.774,-1.264,-0.284,9.118,0.231
-low OC (lowest third),1523,under1,2c + both,h_clin,+20%,0.483,0.05,0.916,9.118,0.231
-low OC (lowest third),1523,ans1k,2c + both,size,doubling of list,-2.107,-3.496,-0.718,6.493,0.337
-low OC (lowest third),1523,ans1k,2c + both,f_admin,+20%,0.358,-0.059,0.774,6.493,0.337
-low OC (lowest third),1523,ans1k,2c + both,f_clin,+20%,0.177,-0.106,0.46,6.493,0.337
-low OC (lowest third),1523,ans1k,2c + both,h_admin,+20%,-0.314,-0.653,0.025,6.493,0.337
-low OC (lowest third),1523,ans1k,2c + both,h_clin,+20%,0.059,-0.235,0.353,6.493,0.337
-low OC (lowest third),1523,mins1k,2c + both,size,doubling of list,-2.75,-6.047,0.548,13.134,0.217
-low OC (lowest third),1523,mins1k,2c + both,f_admin,+20%,0.896,-0.135,1.927,13.134,0.217
-low OC (lowest third),1523,mins1k,2c + both,f_clin,+20%,0.629,0.007,1.251,13.134,0.217
-low OC (lowest third),1523,mins1k,2c + both,h_admin,+20%,0.088,-0.666,0.842,13.134,0.217
-low OC (lowest third),1523,mins1k,2c + both,h_clin,+20%,-0.385,-1.06,0.29,13.134,0.217
-low OC (lowest third),1523,calls1k,2c + both,size,doubling of list,-1.384,-3.313,0.546,7.748,0.299
-low OC (lowest third),1523,calls1k,2c + both,f_admin,+20%,0.088,-0.406,0.582,7.748,0.299
-low OC (lowest third),1523,calls1k,2c + both,f_clin,+20%,0.369,0.02,0.718,7.748,0.299
-low OC (lowest third),1523,calls1k,2c + both,h_admin,+20%,0.151,-0.34,0.642,7.748,0.299
-low OC (lowest third),1523,calls1k,2c + both,h_clin,+20%,-0.153,-0.526,0.219,7.748,0.299
-low OC (lowest third),1523,ans,2c + both,size,doubling of list,-4.409,-7.45,-1.368,14.737,0.175
-low OC (lowest third),1523,ans,2c + both,f_admin,+20%,0.973,0.186,1.761,14.737,0.175
-low OC (lowest third),1523,ans,2c + both,f_clin,+20%,-0.564,-1.248,0.12,14.737,0.175
-low OC (lowest third),1523,ans,2c + both,h_admin,+20%,-1.447,-2.226,-0.669,14.737,0.175
-low OC (lowest third),1523,ans,2c + both,h_clin,+20%,0.792,0.1,1.484,14.737,0.175
-low OC (lowest third),1523,aband,2c + both,size,doubling of list,2.404,0.164,4.645,9.179,0.093
-low OC (lowest third),1523,aband,2c + both,f_admin,+20%,-0.486,-1.043,0.071,9.179,0.093
-low OC (lowest third),1523,aband,2c + both,f_clin,+20%,0.543,0.067,1.02,9.179,0.093
-low OC (lowest third),1523,aband,2c + both,h_admin,+20%,0.721,0.158,1.283,9.179,0.093
-low OC (lowest third),1523,aband,2c + both,h_clin,+20%,-0.759,-1.267,-0.252,9.179,0.093
-low OC (lowest third),1523,callback,2c + both,size,doubling of list,2.005,0.095,3.914,9.341,0.176
-low OC (lowest third),1523,callback,2c + both,f_admin,+20%,-0.487,-1.008,0.033,9.341,0.176
-low OC (lowest third),1523,callback,2c + both,f_clin,+20%,0.021,-0.383,0.424,9.341,0.176
-low OC (lowest third),1523,callback,2c + both,h_admin,+20%,0.727,0.207,1.247,9.341,0.176
-low OC (lowest third),1523,callback,2c + both,h_clin,+20%,-0.033,-0.421,0.355,9.341,0.176
-low OC (lowest third),1504,u2,2c + both,size,doubling of list,-6.512,-10.404,-2.621,18.029,0.143
-low OC (lowest third),1504,u2,2c + both,f_admin,+20%,1.493,0.45,2.536,18.029,0.143
-low OC (lowest third),1504,u2,2c + both,f_clin,+20%,-0.768,-1.642,0.106,18.029,0.143
-low OC (lowest third),1504,u2,2c + both,h_admin,+20%,-1.396,-2.386,-0.405,18.029,0.143
-low OC (lowest third),1504,u2,2c + both,h_clin,+20%,1.201,0.315,2.088,18.029,0.143
-low OC (lowest third),1523,talk,"2c' both, as ratios",size,doubling of list,6.975,5.084,8.866,21.895,0.175
-low OC (lowest third),1523,talk,"2c' both, as ratios",r_admin,+20%,2.071,0.88,3.262,21.895,0.175
-low OC (lowest third),1523,talk,"2c' both, as ratios",r_clin,+20%,-1.399,-2.474,-0.324,21.895,0.175
-low OC (lowest third),1523,over5,"2c' both, as ratios",size,doubling of list,0.845,0.508,1.183,3.186,0.1
-low OC (lowest third),1523,over5,"2c' both, as ratios",r_admin,+20%,0.265,0.095,0.436,3.186,0.1
-low OC (lowest third),1523,over5,"2c' both, as ratios",r_clin,+20%,-0.182,-0.346,-0.019,3.186,0.1
-low OC (lowest third),1523,under1,"2c' both, as ratios",size,doubling of list,-3.222,-3.884,-2.561,9.118,0.231
-low OC (lowest third),1523,under1,"2c' both, as ratios",r_admin,+20%,-0.774,-1.264,-0.284,9.118,0.231
-low OC (lowest third),1523,under1,"2c' both, as ratios",r_clin,+20%,0.483,0.05,0.916,9.118,0.231
-low OC (lowest third),1523,ans1k,"2c' both, as ratios",size,doubling of list,-3.075,-3.56,-2.59,6.493,0.337
-low OC (lowest third),1523,ans1k,"2c' both, as ratios",r_admin,+20%,-0.314,-0.653,0.025,6.493,0.337
-low OC (lowest third),1523,ans1k,"2c' both, as ratios",r_clin,+20%,0.059,-0.235,0.353,6.493,0.337
-low OC (lowest third),1523,mins1k,"2c' both, as ratios",size,doubling of list,-3.878,-4.953,-2.802,13.134,0.217
-low OC (lowest third),1523,mins1k,"2c' both, as ratios",r_admin,+20%,0.088,-0.666,0.842,13.134,0.217
-low OC (lowest third),1523,mins1k,"2c' both, as ratios",r_clin,+20%,-0.385,-1.06,0.29,13.134,0.217
-low OC (lowest third),1523,calls1k,"2c' both, as ratios",size,doubling of list,-1.392,-1.934,-0.85,7.748,0.299
-low OC (lowest third),1523,calls1k,"2c' both, as ratios",r_admin,+20%,0.151,-0.34,0.642,7.748,0.299
-low OC (lowest third),1523,calls1k,"2c' both, as ratios",r_clin,+20%,-0.153,-0.526,0.219,7.748,0.299
-low OC (lowest third),1523,ans,"2c' both, as ratios",size,doubling of list,-6.899,-8.022,-5.777,14.737,0.175
-low OC (lowest third),1523,ans,"2c' both, as ratios",r_admin,+20%,-1.447,-2.226,-0.669,14.737,0.175
-low OC (lowest third),1523,ans,"2c' both, as ratios",r_clin,+20%,0.792,0.1,1.484,14.737,0.175
-low OC (lowest third),1523,aband,"2c' both, as ratios",size,doubling of list,2.257,1.472,3.041,9.179,0.093
-low OC (lowest third),1523,aband,"2c' both, as ratios",r_admin,+20%,0.721,0.158,1.283,9.179,0.093
-low OC (lowest third),1523,aband,"2c' both, as ratios",r_clin,+20%,-0.759,-1.267,-0.252,9.179,0.093
-low OC (lowest third),1523,callback,"2c' both, as ratios",size,doubling of list,4.642,3.889,5.396,9.341,0.176
-low OC (lowest third),1523,callback,"2c' both, as ratios",r_admin,+20%,0.727,0.207,1.247,9.341,0.176
-low OC (lowest third),1523,callback,"2c' both, as ratios",r_clin,+20%,-0.033,-0.421,0.355,9.341,0.176
-low OC (lowest third),1504,u2,"2c' both, as ratios",size,doubling of list,-7.251,-8.54,-5.962,18.029,0.143
-low OC (lowest third),1504,u2,"2c' both, as ratios",r_admin,+20%,-1.396,-2.386,-0.405,18.029,0.143
-low OC (lowest third),1504,u2,"2c' both, as ratios",r_clin,+20%,1.201,0.315,2.088,18.029,0.143
-low OC (lowest third),1523,talk,3 2c + calls per patient,h_admin,+20%,2.134,0.94,3.327,21.895,0.19
-low OC (lowest third),1523,talk,3 2c + calls per patient,h_clin,+20%,-1.463,-2.552,-0.373,21.895,0.19
-low OC (lowest third),1523,over5,3 2c + calls per patient,h_admin,+20%,0.268,0.097,0.438,3.186,0.101
-low OC (lowest third),1523,over5,3 2c + calls per patient,h_clin,+20%,-0.184,-0.349,-0.02,3.186,0.101
-low OC (lowest third),1523,under1,3 2c + calls per patient,h_admin,+20%,-0.821,-1.304,-0.338,9.118,0.28
-low OC (lowest third),1523,under1,3 2c + calls per patient,h_clin,+20%,0.531,0.102,0.96,9.118,0.28
-low OC (lowest third),1523,ans,3 2c + calls per patient,h_admin,+20%,-1.369,-2.108,-0.629,14.737,0.227
-low OC (lowest third),1523,ans,3 2c + calls per patient,h_clin,+20%,0.713,0.06,1.365,14.737,0.227
-low OC (lowest third),1523,aband,3 2c + calls per patient,h_admin,+20%,0.644,0.172,1.116,9.179,0.222
-low OC (lowest third),1523,aband,3 2c + calls per patient,h_clin,+20%,-0.682,-1.153,-0.21,9.179,0.222
-low OC (lowest third),1523,callback,3 2c + calls per patient,h_admin,+20%,0.725,0.205,1.245,9.341,0.176
-low OC (lowest third),1523,callback,3 2c + calls per patient,h_clin,+20%,-0.031,-0.419,0.357,9.341,0.176
-low OC (lowest third),1504,u2,3 2c + calls per patient,h_admin,+20%,-1.378,-2.36,-0.396,18.029,0.144
-low OC (lowest third),1504,u2,3 2c + calls per patient,h_clin,+20%,1.19,0.31,2.07,18.029,0.144
-low OC (lowest third),1523,ans,4 2c + talk time,h_admin,+20%,-1.058,-1.835,-0.281,14.737,0.239
-low OC (lowest third),1523,ans,4 2c + talk time,h_clin,+20%,0.529,-0.132,1.191,14.737,0.239
-low OC (lowest third),1523,aband,4 2c + talk time,h_admin,+20%,0.463,-0.092,1.019,9.179,0.165
-low OC (lowest third),1523,aband,4 2c + talk time,h_clin,+20%,-0.586,-1.062,-0.109,9.179,0.165
-low OC (lowest third),1523,callback,4 2c + talk time,h_admin,+20%,0.595,0.066,1.123,9.341,0.195
-low OC (lowest third),1523,callback,4 2c + talk time,h_clin,+20%,0.056,-0.338,0.451,9.341,0.195
-low OC (lowest third),1504,u2,4 2c + talk time,h_admin,+20%,-0.872,-1.877,0.133,18.029,0.219
-low OC (lowest third),1504,u2,4 2c + talk time,h_clin,+20%,0.844,-0.014,1.703,18.029,0.219
-low OC (lowest third),1310,talk,"5 by group, gp alone",h_gp,+20%,-1.297,-2.082,-0.513,21.818,0.182
-low OC (lowest third),1310,over5,"5 by group, gp alone",h_gp,+20%,-0.144,-0.251,-0.036,3.201,0.11
-low OC (lowest third),1310,under1,"5 by group, gp alone",h_gp,+20%,0.574,0.236,0.911,8.985,0.229
-low OC (lowest third),1310,ans1k,"5 by group, gp alone",h_gp,+20%,0.095,-0.125,0.314,6.499,0.342
-low OC (lowest third),1310,mins1k,"5 by group, gp alone",h_gp,+20%,-0.234,-0.688,0.22,13.223,0.23
-low OC (lowest third),1310,calls1k,"5 by group, gp alone",h_gp,+20%,0.02,-0.257,0.296,7.835,0.29
-low OC (lowest third),1310,ans,"5 by group, gp alone",h_gp,+20%,0.586,0.022,1.15,14.99,0.176
-low OC (lowest third),1310,aband,"5 by group, gp alone",h_gp,+20%,-0.601,-0.982,-0.221,9.281,0.102
-low OC (lowest third),1310,callback,"5 by group, gp alone",h_gp,+20%,0.015,-0.326,0.356,9.617,0.168
-low OC (lowest third),1292,u2,"5 by group, gp alone",h_gp,+20%,0.971,0.239,1.704,18.294,0.144
-low OC (lowest third),1310,talk,"5 by group, nurse alone",h_nurse,+20%,-0.052,-0.689,0.586,21.818,0.176
-low OC (lowest third),1310,over5,"5 by group, nurse alone",h_nurse,+20%,0.009,-0.091,0.109,3.201,0.107
-low OC (lowest third),1310,under1,"5 by group, nurse alone",h_nurse,+20%,0.005,-0.261,0.272,8.985,0.223
-low OC (lowest third),1310,ans1k,"5 by group, nurse alone",h_nurse,+20%,-0.051,-0.246,0.144,6.499,0.342
-low OC (lowest third),1310,mins1k,"5 by group, nurse alone",h_nurse,+20%,-0.153,-0.644,0.338,13.223,0.23
-low OC (lowest third),1310,calls1k,"5 by group, nurse alone",h_nurse,+20%,-0.121,-0.394,0.153,7.835,0.291
-low OC (lowest third),1310,ans,"5 by group, nurse alone",h_nurse,+20%,0.22,-0.207,0.646,14.99,0.174
-low OC (lowest third),1310,aband,"5 by group, nurse alone",h_nurse,+20%,-0.251,-0.536,0.034,9.281,0.097
-low OC (lowest third),1310,callback,"5 by group, nurse alone",h_nurse,+20%,0.031,-0.241,0.304,9.617,0.168
-low OC (lowest third),1292,u2,"5 by group, nurse alone",h_nurse,+20%,0.463,-0.058,0.984,18.294,0.142
-low OC (lowest third),1310,talk,"5 by group, dpc alone",h_dpc,+20%,-0.004,-0.603,0.595,21.818,0.176
-low OC (lowest third),1310,over5,"5 by group, dpc alone",h_dpc,+20%,0.007,-0.089,0.103,3.201,0.107
-low OC (lowest third),1310,under1,"5 by group, dpc alone",h_dpc,+20%,-0.011,-0.242,0.22,8.985,0.223
-low OC (lowest third),1310,ans1k,"5 by group, dpc alone",h_dpc,+20%,0.034,-0.111,0.179,6.499,0.342
-low OC (lowest third),1310,mins1k,"5 by group, dpc alone",h_dpc,+20%,0.06,-0.257,0.378,13.223,0.23
-low OC (lowest third),1310,calls1k,"5 by group, dpc alone",h_dpc,+20%,-0.056,-0.296,0.183,7.835,0.291
-low OC (lowest third),1310,ans,"5 by group, dpc alone",h_dpc,+20%,0.183,-0.255,0.621,14.99,0.174
-low OC (lowest third),1310,aband,"5 by group, dpc alone",h_dpc,+20%,-0.085,-0.401,0.232,9.281,0.095
-low OC (lowest third),1310,callback,"5 by group, dpc alone",h_dpc,+20%,-0.098,-0.353,0.156,9.617,0.168
-low OC (lowest third),1292,u2,"5 by group, dpc alone",h_dpc,+20%,0.068,-0.491,0.626,18.294,0.14
-low OC (lowest third),1310,talk,"5 by group, joint",h_admin,+20%,1.768,0.431,3.105,21.818,0.182
-low OC (lowest third),1310,talk,"5 by group, joint",h_gp,+20%,-1.301,-2.089,-0.513,21.818,0.182
-low OC (lowest third),1310,talk,"5 by group, joint",h_nurse,+20%,0.026,-0.612,0.663,21.818,0.182
-low OC (lowest third),1310,talk,"5 by group, joint",h_dpc,+20%,0.015,-0.593,0.623,21.818,0.182
-low OC (lowest third),1310,talk,"5 by group, joint",f_gp,+20%,1.115,0.351,1.879,21.818,0.182
-low OC (lowest third),1310,talk,"5 by group, joint",f_nurse,+20%,-0.166,-0.707,0.376,21.818,0.182
-low OC (lowest third),1310,talk,"5 by group, joint",f_dpc,+20%,-0.207,-0.755,0.341,21.818,0.182
-low OC (lowest third),1310,over5,"5 by group, joint",h_admin,+20%,0.239,0.049,0.429,3.201,0.111
-low OC (lowest third),1310,over5,"5 by group, joint",h_gp,+20%,-0.146,-0.254,-0.038,3.201,0.111
-low OC (lowest third),1310,over5,"5 by group, joint",h_nurse,+20%,0.017,-0.084,0.117,3.201,0.111
-low OC (lowest third),1310,over5,"5 by group, joint",h_dpc,+20%,0.007,-0.09,0.105,3.201,0.111
-low OC (lowest third),1310,over5,"5 by group, joint",f_gp,+20%,0.128,0.019,0.238,3.201,0.111
-low OC (lowest third),1310,over5,"5 by group, joint",f_nurse,+20%,-0.032,-0.111,0.046,3.201,0.111
-low OC (lowest third),1310,over5,"5 by group, joint",f_dpc,+20%,-0.04,-0.13,0.049,3.201,0.111
-low OC (lowest third),1310,under1,"5 by group, joint",h_admin,+20%,-0.581,-1.13,-0.033,8.985,0.229
-low OC (lowest third),1310,under1,"5 by group, joint",h_gp,+20%,0.577,0.238,0.916,8.985,0.229
-low OC (lowest third),1310,under1,"5 by group, joint",h_nurse,+20%,-0.028,-0.295,0.24,8.985,0.229
-low OC (lowest third),1310,under1,"5 by group, joint",h_dpc,+20%,-0.017,-0.253,0.219,8.985,0.229
-low OC (lowest third),1310,under1,"5 by group, joint",f_gp,+20%,-0.504,-0.825,-0.182,8.985,0.229
-low OC (lowest third),1310,under1,"5 by group, joint",f_nurse,+20%,0.062,-0.169,0.293,8.985,0.229
-low OC (lowest third),1310,under1,"5 by group, joint",f_dpc,+20%,0.046,-0.153,0.245,8.985,0.229
-low OC (lowest third),1310,ans1k,"5 by group, joint",h_admin,+20%,-0.344,-0.712,0.025,6.499,0.343
-low OC (lowest third),1310,ans1k,"5 by group, joint",h_gp,+20%,0.1,-0.122,0.321,6.499,0.343
-low OC (lowest third),1310,ans1k,"5 by group, joint",h_nurse,+20%,-0.063,-0.262,0.136,6.499,0.343
-low OC (lowest third),1310,ans1k,"5 by group, joint",h_dpc,+20%,0.041,-0.108,0.19,6.499,0.343
-low OC (lowest third),1310,ans1k,"5 by group, joint",f_gp,+20%,-0.036,-0.24,0.168,6.499,0.343
-low OC (lowest third),1310,ans1k,"5 by group, joint",f_nurse,+20%,0.168,0.019,0.316,6.499,0.343
-low OC (lowest third),1310,ans1k,"5 by group, joint",f_dpc,+20%,0.032,-0.094,0.159,6.499,0.343
-low OC (lowest third),1310,mins1k,"5 by group, joint",h_admin,+20%,-0.155,-0.937,0.628,13.223,0.23
-low OC (lowest third),1310,mins1k,"5 by group, joint",h_gp,+20%,-0.221,-0.68,0.238,13.223,0.23
-low OC (lowest third),1310,mins1k,"5 by group, joint",h_nurse,+20%,-0.153,-0.652,0.347,13.223,0.23
-low OC (lowest third),1310,mins1k,"5 by group, joint",h_dpc,+20%,0.085,-0.239,0.408,13.223,0.23
-low OC (lowest third),1310,mins1k,"5 by group, joint",f_gp,+20%,0.281,-0.153,0.715,13.223,0.23
-low OC (lowest third),1310,mins1k,"5 by group, joint",f_nurse,+20%,0.284,-0.049,0.618,13.223,0.23
-low OC (lowest third),1310,mins1k,"5 by group, joint",f_dpc,+20%,0.005,-0.266,0.276,13.223,0.23
-low OC (lowest third),1310,calls1k,"5 by group, joint",h_admin,+20%,0.196,-0.363,0.754,7.835,0.291
-low OC (lowest third),1310,calls1k,"5 by group, joint",h_gp,+20%,0.033,-0.243,0.309,7.835,0.291
-low OC (lowest third),1310,calls1k,"5 by group, joint",h_nurse,+20%,-0.116,-0.405,0.173,7.835,0.291
-low OC (lowest third),1310,calls1k,"5 by group, joint",h_dpc,+20%,-0.041,-0.297,0.215,7.835,0.291
-low OC (lowest third),1310,calls1k,"5 by group, joint",f_gp,+20%,0.037,-0.214,0.289,7.835,0.291
-low OC (lowest third),1310,calls1k,"5 by group, joint",f_nurse,+20%,0.109,-0.158,0.376,7.835,0.291
-low OC (lowest third),1310,calls1k,"5 by group, joint",f_dpc,+20%,0.106,-0.12,0.332,7.835,0.291
-low OC (lowest third),1310,ans,"5 by group, joint",h_admin,+20%,-1.64,-2.51,-0.77,14.99,0.177
-low OC (lowest third),1310,ans,"5 by group, joint",h_gp,+20%,0.565,-0.005,1.134,14.99,0.177
-low OC (lowest third),1310,ans,"5 by group, joint",h_nurse,+20%,0.162,-0.276,0.599,14.99,0.177
-low OC (lowest third),1310,ans,"5 by group, joint",h_dpc,+20%,0.151,-0.29,0.593,14.99,0.177
-low OC (lowest third),1310,ans,"5 by group, joint",f_gp,+20%,-0.454,-0.975,0.068,14.99,0.177
-low OC (lowest third),1310,ans,"5 by group, joint",f_nurse,+20%,0.071,-0.284,0.426,14.99,0.177
-low OC (lowest third),1310,ans,"5 by group, joint",f_dpc,+20%,-0.092,-0.438,0.254,14.99,0.177
-low OC (lowest third),1310,aband,"5 by group, joint",h_admin,+20%,0.663,0.035,1.292,9.281,0.103
-low OC (lowest third),1310,aband,"5 by group, joint",h_gp,+20%,-0.578,-0.961,-0.195,9.281,0.103
-low OC (lowest third),1310,aband,"5 by group, joint",h_nurse,+20%,-0.208,-0.501,0.084,9.281,0.103
-low OC (lowest third),1310,aband,"5 by group, joint",h_dpc,+20%,-0.046,-0.364,0.271,9.281,0.103
-low OC (lowest third),1310,aband,"5 by group, joint",f_gp,+20%,0.525,0.183,0.867,9.281,0.103
-low OC (lowest third),1310,aband,"5 by group, joint",f_nurse,+20%,-0.032,-0.286,0.223,9.281,0.103
-low OC (lowest third),1310,aband,"5 by group, joint",f_dpc,+20%,-0.029,-0.282,0.225,9.281,0.103
-low OC (lowest third),1310,callback,"5 by group, joint",h_admin,+20%,0.976,0.382,1.571,9.617,0.168
-low OC (lowest third),1310,callback,"5 by group, joint",h_gp,+20%,0.014,-0.33,0.357,9.617,0.168
-low OC (lowest third),1310,callback,"5 by group, joint",h_nurse,+20%,0.047,-0.231,0.325,9.617,0.168
-low OC (lowest third),1310,callback,"5 by group, joint",h_dpc,+20%,-0.105,-0.365,0.155,9.617,0.168
-low OC (lowest third),1310,callback,"5 by group, joint",f_gp,+20%,-0.071,-0.407,0.264,9.617,0.168
-low OC (lowest third),1310,callback,"5 by group, joint",f_nurse,+20%,-0.04,-0.269,0.19,9.617,0.168
-low OC (lowest third),1310,callback,"5 by group, joint",f_dpc,+20%,0.121,-0.086,0.327,9.617,0.168
-low OC (lowest third),1292,u2,"5 by group, joint",h_admin,+20%,-1.524,-2.639,-0.409,18.294,0.146
-low OC (lowest third),1292,u2,"5 by group, joint",h_gp,+20%,0.93,0.194,1.665,18.294,0.146
-low OC (lowest third),1292,u2,"5 by group, joint",h_nurse,+20%,0.406,-0.126,0.938,18.294,0.146
-low OC (lowest third),1292,u2,"5 by group, joint",h_dpc,+20%,-0.003,-0.561,0.556,18.294,0.146
-low OC (lowest third),1292,u2,"5 by group, joint",f_gp,+20%,-0.587,-1.264,0.09,18.294,0.146
-low OC (lowest third),1292,u2,"5 by group, joint",f_nurse,+20%,-0.043,-0.48,0.394,18.294,0.146
-low OC (lowest third),1292,u2,"5 by group, joint",f_dpc,+20%,0.131,-0.346,0.609,18.294,0.146
-high OC (highest third),1522,talk,0 covariates + OC,size,doubling of list,11.578,9.415,13.741,26.958,0.198
-high OC (highest third),1522,over5,0 covariates + OC,size,doubling of list,1.907,1.397,2.417,5.485,0.126
-high OC (highest third),1522,under1,0 covariates + OC,size,doubling of list,-3.314,-3.787,-2.842,7.017,0.256
-high OC (highest third),1522,ans1k,0 covariates + OC,size,doubling of list,-2.894,-3.252,-2.535,5.348,0.34
-high OC (highest third),1522,mins1k,0 covariates + OC,size,doubling of list,-4.372,-5.464,-3.28,12.867,0.158
-high OC (highest third),1522,calls1k,0 covariates + OC,size,doubling of list,-2.247,-2.659,-1.836,6.175,0.349
-high OC (highest third),1522,ans,0 covariates + OC,size,doubling of list,-6.599,-7.682,-5.516,15.609,0.143
-high OC (highest third),1522,aband,0 covariates + OC,size,doubling of list,1.951,1.308,2.593,8.74,0.088
-high OC (highest third),1522,callback,0 covariates + OC,size,doubling of list,4.649,3.83,5.468,11.007,0.121
-high OC (highest third),1500,u2,0 covariates + OC,size,doubling of list,-8.375,-9.551,-7.2,18.197,0.145
-high OC (highest third),1522,talk,1 + FTE,size,doubling of list,11.76,9.607,13.912,26.958,0.215
-high OC (highest third),1522,talk,1 + FTE,f_admin,+20%,2.489,1.559,3.42,26.958,0.215
-high OC (highest third),1522,talk,1 + FTE,f_clin,+20%,-0.728,-1.44,-0.016,26.958,0.215
-high OC (highest third),1522,over5,1 + FTE,size,doubling of list,1.949,1.436,2.461,5.485,0.14
-high OC (highest third),1522,over5,1 + FTE,f_admin,+20%,0.449,0.257,0.641,5.485,0.14
-high OC (highest third),1522,over5,1 + FTE,f_clin,+20%,-0.153,-0.293,-0.014,5.485,0.14
-high OC (highest third),1522,under1,1 + FTE,size,doubling of list,-3.296,-3.758,-2.834,7.017,0.271
-high OC (highest third),1522,under1,1 + FTE,f_admin,+20%,-0.584,-0.807,-0.362,7.017,0.271
-high OC (highest third),1522,under1,1 + FTE,f_clin,+20%,0.025,-0.175,0.224,7.017,0.271
-high OC (highest third),1522,ans1k,1 + FTE,size,doubling of list,-2.958,-3.32,-2.595,5.348,0.348
-high OC (highest third),1522,ans1k,1 + FTE,f_admin,+20%,0.266,0.109,0.423,5.348,0.348
-high OC (highest third),1522,ans1k,1 + FTE,f_clin,+20%,0.123,-0.007,0.253,5.348,0.348
-high OC (highest third),1522,mins1k,1 + FTE,size,doubling of list,-4.492,-5.596,-3.388,12.867,0.178
-high OC (highest third),1522,mins1k,1 + FTE,f_admin,+20%,1.145,0.714,1.576,12.867,0.178
-high OC (highest third),1522,mins1k,1 + FTE,f_clin,+20%,0.156,-0.176,0.487,12.867,0.178
-high OC (highest third),1522,calls1k,1 + FTE,size,doubling of list,-2.267,-2.678,-1.855,6.175,0.356
-high OC (highest third),1522,calls1k,1 + FTE,f_admin,+20%,0.34,0.157,0.523,6.175,0.356
-high OC (highest third),1522,calls1k,1 + FTE,f_clin,+20%,0.006,-0.155,0.167,6.175,0.356
-high OC (highest third),1522,ans,1 + FTE,size,doubling of list,-6.834,-7.942,-5.726,15.609,0.146
-high OC (highest third),1522,ans,1 + FTE,f_admin,+20%,-0.041,-0.572,0.491,15.609,0.146
-high OC (highest third),1522,ans,1 + FTE,f_clin,+20%,0.569,0.112,1.027,15.609,0.146
-high OC (highest third),1522,aband,1 + FTE,size,doubling of list,1.99,1.348,2.633,8.74,0.089
-high OC (highest third),1522,aband,1 + FTE,f_admin,+20%,-0.094,-0.386,0.197,8.74,0.089
-high OC (highest third),1522,aband,1 + FTE,f_clin,+20%,-0.085,-0.353,0.183,8.74,0.089
-high OC (highest third),1522,callback,1 + FTE,size,doubling of list,4.844,4.004,5.683,11.007,0.127
-high OC (highest third),1522,callback,1 + FTE,f_admin,+20%,0.135,-0.306,0.576,11.007,0.127
-high OC (highest third),1522,callback,1 + FTE,f_clin,+20%,-0.485,-0.802,-0.168,11.007,0.127
-high OC (highest third),1500,u2,1 + FTE,size,doubling of list,-8.696,-9.885,-7.506,18.197,0.151
-high OC (highest third),1500,u2,1 + FTE,f_admin,+20%,0.281,-0.311,0.873,18.197,0.151
-high OC (highest third),1500,u2,1 + FTE,f_clin,+20%,0.727,0.194,1.259,18.197,0.151
-high OC (highest third),1522,talk,2a + admin headcount,size,doubling of list,4.892,-0.767,10.551,26.958,0.219
-high OC (highest third),1522,talk,2a + admin headcount,h_admin,+20%,1.995,0.259,3.731,26.958,0.219
-high OC (highest third),1522,over5,2a + admin headcount,size,doubling of list,0.934,-0.196,2.064,5.485,0.142
-high OC (highest third),1522,over5,2a + admin headcount,h_admin,+20%,0.295,-0.081,0.671,5.485,0.142
-high OC (highest third),1522,under1,2a + admin headcount,size,doubling of list,-1.859,-3.366,-0.352,7.017,0.273
-high OC (highest third),1522,under1,2a + admin headcount,h_admin,+20%,-0.417,-0.83,-0.005,7.017,0.273
-high OC (highest third),1522,ans1k,2a + admin headcount,size,doubling of list,-2.685,-3.873,-1.496,5.348,0.349
-high OC (highest third),1522,ans1k,2a + admin headcount,h_admin,+20%,-0.079,-0.402,0.244,5.348,0.349
-high OC (highest third),1522,mins1k,2a + admin headcount,size,doubling of list,-5.219,-8.039,-2.398,12.867,0.178
-high OC (highest third),1522,mins1k,2a + admin headcount,h_admin,+20%,0.211,-0.602,1.024,12.867,0.178
-high OC (highest third),1522,calls1k,2a + admin headcount,size,doubling of list,-2.847,-4.214,-1.479,6.175,0.356
-high OC (highest third),1522,calls1k,2a + admin headcount,h_admin,+20%,0.169,-0.201,0.538,6.175,0.356
-high OC (highest third),1522,ans,2a + admin headcount,size,doubling of list,-1.213,-4.705,2.28,15.609,0.153
-high OC (highest third),1522,ans,2a + admin headcount,h_admin,+20%,-1.633,-2.602,-0.665,15.609,0.153
-high OC (highest third),1522,aband,2a + admin headcount,size,doubling of list,-1.454,-3.518,0.61,8.74,0.096
-high OC (highest third),1522,aband,2a + admin headcount,h_admin,+20%,1.001,0.428,1.573,8.74,0.096
-high OC (highest third),1522,callback,2a + admin headcount,size,doubling of list,2.667,0.364,4.97,11.007,0.129
-high OC (highest third),1522,callback,2a + admin headcount,h_admin,+20%,0.632,-0.008,1.273,11.007,0.129
-high OC (highest third),1500,u2,2a + admin headcount,size,doubling of list,-6.833,-10.944,-2.721,18.197,0.151
-high OC (highest third),1500,u2,2a + admin headcount,h_admin,+20%,-0.541,-1.673,0.59,18.197,0.151
-high OC (highest third),1522,talk,2b + clinical headcount,size,doubling of list,4.992,-2.4,12.383,26.958,0.219
-high OC (highest third),1522,talk,2b + clinical headcount,h_clin,+20%,1.983,0.04,3.925,26.958,0.219
-high OC (highest third),1522,over5,2b + clinical headcount,size,doubling of list,0.397,-1.316,2.111,5.485,0.145
-high OC (highest third),1522,over5,2b + clinical headcount,h_clin,+20%,0.454,0.02,0.888,5.485,0.145
-high OC (highest third),1522,under1,2b + clinical headcount,size,doubling of list,-2.531,-4.358,-0.705,7.017,0.272
-high OC (highest third),1522,under1,2b + clinical headcount,h_clin,+20%,-0.224,-0.725,0.277,7.017,0.272
-high OC (highest third),1522,ans1k,2b + clinical headcount,size,doubling of list,-3.575,-4.652,-2.497,5.348,0.349
-high OC (highest third),1522,ans1k,2b + clinical headcount,h_clin,+20%,0.181,-0.123,0.485,5.348,0.349
-high OC (highest third),1522,mins1k,2b + clinical headcount,size,doubling of list,-7.024,-9.935,-4.112,12.867,0.18
-high OC (highest third),1522,mins1k,2b + clinical headcount,h_clin,+20%,0.741,-0.026,1.509,12.867,0.18
-high OC (highest third),1522,calls1k,2b + clinical headcount,size,doubling of list,-3.266,-4.541,-1.991,6.175,0.357
-high OC (highest third),1522,calls1k,2b + clinical headcount,h_clin,+20%,0.293,-0.068,0.654,6.175,0.357
-high OC (highest third),1522,ans,2b + clinical headcount,size,doubling of list,-4.504,-7.778,-1.231,15.609,0.148
-high OC (highest third),1522,ans,2b + clinical headcount,h_clin,+20%,-0.682,-1.575,0.21,15.609,0.148
-high OC (highest third),1522,aband,2b + clinical headcount,size,doubling of list,1.242,-0.813,3.298,8.74,0.089
-high OC (highest third),1522,aband,2b + clinical headcount,h_clin,+20%,0.219,-0.351,0.789,8.74,0.089
-high OC (highest third),1522,callback,2b + clinical headcount,size,doubling of list,3.262,1.096,5.428,11.007,0.128
-high OC (highest third),1522,callback,2b + clinical headcount,h_clin,+20%,0.463,-0.132,1.058,11.007,0.128
-high OC (highest third),1500,u2,2b + clinical headcount,size,doubling of list,-8.524,-12.513,-4.536,18.197,0.151
-high OC (highest third),1500,u2,2b + clinical headcount,h_clin,+20%,-0.05,-1.144,1.044,18.197,0.151
-high OC (highest third),1522,talk,2c + both,size,doubling of list,0.905,-6.119,7.928,26.958,0.22
-high OC (highest third),1522,talk,2c + both,f_admin,+20%,0.877,-1.069,2.823,26.958,0.22
-high OC (highest third),1522,talk,2c + both,f_clin,+20%,-1.963,-3.844,-0.081,26.958,0.22
-high OC (highest third),1522,talk,2c + both,h_admin,+20%,1.575,-0.399,3.549,26.958,0.22
-high OC (highest third),1522,talk,2c + both,h_clin,+20%,1.592,-0.581,3.765,26.958,0.22
-high OC (highest third),1522,over5,2c + both,size,doubling of list,-0.088,-1.415,1.238,5.485,0.145
-high OC (highest third),1522,over5,2c + both,f_admin,+20%,0.242,-0.191,0.675,5.485,0.145
-high OC (highest third),1522,over5,2c + both,f_clin,+20%,-0.477,-0.899,-0.055,5.485,0.145
-high OC (highest third),1522,over5,2c + both,h_admin,+20%,0.187,-0.269,0.643,5.485,0.145
-high OC (highest third),1522,over5,2c + both,h_clin,+20%,0.408,-0.099,0.915,5.485,0.145
-high OC (highest third),1522,under1,2c + both,size,doubling of list,-1.536,-3.648,0.575,7.017,0.273
-high OC (highest third),1522,under1,2c + both,f_admin,+20%,-0.21,-0.648,0.229,7.017,0.273
-high OC (highest third),1522,under1,2c + both,f_clin,+20%,0.116,-0.374,0.606,7.017,0.273
-high OC (highest third),1522,under1,2c + both,h_admin,+20%,-0.383,-0.804,0.037,7.017,0.273
-high OC (highest third),1522,under1,2c + both,h_clin,+20%,-0.129,-0.643,0.386,7.017,0.273
-high OC (highest third),1522,ans1k,2c + both,size,doubling of list,-3.222,-4.574,-1.87,5.348,0.349
-high OC (highest third),1522,ans1k,2c + both,f_admin,+20%,0.381,0.027,0.734,5.348,0.349
-high OC (highest third),1522,ans1k,2c + both,f_clin,+20%,-0.055,-0.359,0.248,5.348,0.349
-high OC (highest third),1522,ans1k,2c + both,h_admin,+20%,-0.136,-0.477,0.206,5.348,0.349
-high OC (highest third),1522,ans1k,2c + both,h_clin,+20%,0.214,-0.106,0.535,5.348,0.349
-high OC (highest third),1522,mins1k,2c + both,size,doubling of list,-7.066,-10.328,-3.803,12.867,0.18
-high OC (highest third),1522,mins1k,2c + both,f_admin,+20%,1.078,0.139,2.018,12.867,0.18
-high OC (highest third),1522,mins1k,2c + both,f_clin,+20%,-0.44,-1.245,0.364,12.867,0.18
-high OC (highest third),1522,mins1k,2c + both,h_admin,+20%,0.016,-0.863,0.895,12.867,0.18
-high OC (highest third),1522,mins1k,2c + both,h_clin,+20%,0.737,-0.096,1.571,12.867,0.18
-high OC (highest third),1522,calls1k,2c + both,size,doubling of list,-3.519,-5.098,-1.941,6.175,0.357
-high OC (highest third),1522,calls1k,2c + both,f_admin,+20%,0.228,-0.175,0.631,6.175,0.357
-high OC (highest third),1522,calls1k,2c + both,f_clin,+20%,-0.208,-0.568,0.153,6.175,0.357
-high OC (highest third),1522,calls1k,2c + both,h_admin,+20%,0.098,-0.296,0.491,6.175,0.357
-high OC (highest third),1522,calls1k,2c + both,h_clin,+20%,0.268,-0.117,0.654,6.175,0.357
-high OC (highest third),1522,ans,2c + both,size,doubling of list,-0.469,-4.814,3.875,15.609,0.153
-high OC (highest third),1522,ans,2c + both,f_admin,+20%,1.463,0.419,2.507,15.609,0.153
-high OC (highest third),1522,ans,2c + both,f_clin,+20%,0.757,-0.028,1.542,15.609,0.153
-high OC (highest third),1522,ans,2c + both,h_admin,+20%,-1.555,-2.525,-0.584,15.609,0.153
-high OC (highest third),1522,ans,2c + both,h_clin,+20%,-0.297,-1.179,0.586,15.609,0.153
-high OC (highest third),1522,aband,2c + both,size,doubling of list,-1.376,-3.994,1.243,8.74,0.096
-high OC (highest third),1522,aband,2c + both,f_admin,+20%,-1.054,-1.676,-0.433,8.74,0.096
-high OC (highest third),1522,aband,2c + both,f_clin,+20%,-0.026,-0.544,0.493,8.74,0.096
-high OC (highest third),1522,aband,2c + both,h_admin,+20%,1.009,0.431,1.587,8.74,0.096
-high OC (highest third),1522,aband,2c + both,h_clin,+20%,-0.031,-0.601,0.539,8.74,0.096
-high OC (highest third),1522,callback,2c + both,size,doubling of list,1.845,-0.984,4.674,11.007,0.129
-high OC (highest third),1522,callback,2c + both,f_admin,+20%,-0.408,-1.11,0.293,11.007,0.129
-high OC (highest third),1522,callback,2c + both,f_clin,+20%,-0.731,-1.268,-0.195,11.007,0.129
-high OC (highest third),1522,callback,2c + both,h_admin,+20%,0.546,-0.102,1.194,11.007,0.129
-high OC (highest third),1522,callback,2c + both,h_clin,+20%,0.328,-0.271,0.927,11.007,0.129
-high OC (highest third),1500,u2,2c + both,size,doubling of list,-7.055,-12.119,-1.991,18.197,0.151
-high OC (highest third),1500,u2,2c + both,f_admin,+20%,0.814,-0.435,2.062,18.197,0.151
-high OC (highest third),1500,u2,2c + both,f_clin,+20%,0.636,-0.388,1.66,18.197,0.151
-high OC (highest third),1500,u2,2c + both,h_admin,+20%,-0.564,-1.729,0.6,18.197,0.151
-high OC (highest third),1500,u2,2c + both,h_clin,+20%,0.088,-1.036,1.213,18.197,0.151
-high OC (highest third),1522,talk,"2c' both, as ratios",size,doubling of list,12.943,10.669,15.218,26.958,0.22
-high OC (highest third),1522,talk,"2c' both, as ratios",r_admin,+20%,1.575,-0.399,3.549,26.958,0.22
-high OC (highest third),1522,talk,"2c' both, as ratios",r_clin,+20%,1.592,-0.581,3.765,26.958,0.22
-high OC (highest third),1522,over5,"2c' both, as ratios",size,doubling of list,2.174,1.64,2.709,5.485,0.145
-high OC (highest third),1522,over5,"2c' both, as ratios",r_admin,+20%,0.187,-0.269,0.643,5.485,0.145
-high OC (highest third),1522,over5,"2c' both, as ratios",r_clin,+20%,0.408,-0.099,0.915,5.485,0.145
-high OC (highest third),1522,under1,"2c' both, as ratios",size,doubling of list,-3.484,-3.972,-2.995,7.017,0.273
-high OC (highest third),1522,under1,"2c' both, as ratios",r_admin,+20%,-0.383,-0.804,0.037,7.017,0.273
-high OC (highest third),1522,under1,"2c' both, as ratios",r_clin,+20%,-0.129,-0.643,0.386,7.017,0.273
-high OC (highest third),1522,ans1k,"2c' both, as ratios",size,doubling of list,-2.923,-3.312,-2.534,5.348,0.349
-high OC (highest third),1522,ans1k,"2c' both, as ratios",r_admin,+20%,-0.136,-0.477,0.206,5.348,0.349
-high OC (highest third),1522,ans1k,"2c' both, as ratios",r_clin,+20%,0.214,-0.106,0.535,5.348,0.349
-high OC (highest third),1522,mins1k,"2c' both, as ratios",size,doubling of list,-4.2,-5.371,-3.029,12.867,0.18
-high OC (highest third),1522,mins1k,"2c' both, as ratios",r_admin,+20%,0.016,-0.863,0.895,12.867,0.18
-high OC (highest third),1522,mins1k,"2c' both, as ratios",r_clin,+20%,0.737,-0.096,1.571,12.867,0.18
-high OC (highest third),1522,calls1k,"2c' both, as ratios",size,doubling of list,-2.127,-2.568,-1.686,6.175,0.357
-high OC (highest third),1522,calls1k,"2c' both, as ratios",r_admin,+20%,0.098,-0.296,0.491,6.175,0.357
-high OC (highest third),1522,calls1k,"2c' both, as ratios",r_clin,+20%,0.268,-0.117,0.654,6.175,0.357
-high OC (highest third),1522,ans,"2c' both, as ratios",size,doubling of list,-7.508,-8.702,-6.314,15.609,0.153
-high OC (highest third),1522,ans,"2c' both, as ratios",r_admin,+20%,-1.555,-2.525,-0.584,15.609,0.153
-high OC (highest third),1522,ans,"2c' both, as ratios",r_clin,+20%,-0.297,-1.179,0.586,15.609,0.153
-high OC (highest third),1522,aband,"2c' both, as ratios",size,doubling of list,2.341,1.639,3.043,8.74,0.096
-high OC (highest third),1522,aband,"2c' both, as ratios",r_admin,+20%,1.009,0.431,1.587,8.74,0.096
-high OC (highest third),1522,aband,"2c' both, as ratios",r_clin,+20%,-0.031,-0.601,0.539,8.74,0.096
-high OC (highest third),1522,callback,"2c' both, as ratios",size,doubling of list,5.167,4.258,6.076,11.007,0.129
-high OC (highest third),1522,callback,"2c' both, as ratios",r_admin,+20%,0.546,-0.102,1.194,11.007,0.129
-high OC (highest third),1522,callback,"2c' both, as ratios",r_clin,+20%,0.328,-0.271,0.927,11.007,0.129
-high OC (highest third),1500,u2,"2c' both, as ratios",size,doubling of list,-8.865,-10.139,-7.591,18.197,0.151
-high OC (highest third),1500,u2,"2c' both, as ratios",r_admin,+20%,-0.564,-1.729,0.6,18.197,0.151
-high OC (highest third),1500,u2,"2c' both, as ratios",r_clin,+20%,0.088,-1.036,1.213,18.197,0.151
-high OC (highest third),1522,talk,3 2c + calls per patient,h_admin,+20%,1.617,-0.345,3.58,26.958,0.227
-high OC (highest third),1522,talk,3 2c + calls per patient,h_clin,+20%,1.709,-0.452,3.869,26.958,0.227
-high OC (highest third),1522,over5,3 2c + calls per patient,h_admin,+20%,0.189,-0.267,0.645,5.485,0.146
-high OC (highest third),1522,over5,3 2c + calls per patient,h_clin,+20%,0.413,-0.093,0.92,5.485,0.146
-high OC (highest third),1522,under1,3 2c + calls per patient,h_admin,+20%,-0.407,-0.821,0.006,7.017,0.304
-high OC (highest third),1522,under1,3 2c + calls per patient,h_clin,+20%,-0.195,-0.697,0.307,7.017,0.304
-high OC (highest third),1522,ans,3 2c + calls per patient,h_admin,+20%,-1.513,-2.49,-0.535,15.609,0.171
-high OC (highest third),1522,ans,3 2c + calls per patient,h_clin,+20%,-0.181,-1.051,0.689,15.609,0.171
-high OC (highest third),1522,aband,3 2c + calls per patient,h_admin,+20%,0.984,0.406,1.563,8.74,0.117
-high OC (highest third),1522,aband,3 2c + calls per patient,h_clin,+20%,-0.099,-0.667,0.47,8.74,0.117
-high OC (highest third),1522,callback,3 2c + calls per patient,h_admin,+20%,0.528,-0.124,1.181,11.007,0.136
-high OC (highest third),1522,callback,3 2c + calls per patient,h_clin,+20%,0.28,-0.313,0.873,11.007,0.136
-high OC (highest third),1500,u2,3 2c + calls per patient,h_admin,+20%,-0.568,-1.734,0.598,18.197,0.151
-high OC (highest third),1500,u2,3 2c + calls per patient,h_clin,+20%,0.078,-1.051,1.206,18.197,0.151
-high OC (highest third),1522,ans,4 2c + talk time,h_admin,+20%,-1.343,-2.311,-0.374,15.609,0.195
-high OC (highest third),1522,ans,4 2c + talk time,h_clin,+20%,-0.082,-0.972,0.807,15.609,0.195
-high OC (highest third),1522,aband,4 2c + talk time,h_admin,+20%,0.926,0.347,1.504,8.74,0.117
-high OC (highest third),1522,aband,4 2c + talk time,h_clin,+20%,-0.115,-0.687,0.456,8.74,0.117
-high OC (highest third),1522,callback,4 2c + talk time,h_admin,+20%,0.417,-0.228,1.061,11.007,0.16
-high OC (highest third),1522,callback,4 2c + talk time,h_clin,+20%,0.197,-0.409,0.804,11.007,0.16
-high OC (highest third),1500,u2,4 2c + talk time,h_admin,+20%,-0.41,-1.597,0.777,18.197,0.169
-high OC (highest third),1500,u2,4 2c + talk time,h_clin,+20%,0.257,-0.881,1.396,18.197,0.169
-high OC (highest third),1422,talk,"5 by group, gp alone",h_gp,+20%,0.799,-0.596,2.194,26.544,0.223
-high OC (highest third),1422,over5,"5 by group, gp alone",h_gp,+20%,0.173,-0.144,0.489,5.359,0.158
-high OC (highest third),1422,under1,"5 by group, gp alone",h_gp,+20%,-0.164,-0.492,0.164,6.852,0.255
-high OC (highest third),1422,ans1k,"5 by group, gp alone",h_gp,+20%,0.226,-0.035,0.487,5.284,0.347
-high OC (highest third),1422,mins1k,"5 by group, gp alone",h_gp,+20%,0.628,0.003,1.252,12.732,0.188
-high OC (highest third),1422,calls1k,"5 by group, gp alone",h_gp,+20%,0.288,-0.026,0.601,6.09,0.363
-high OC (highest third),1422,ans,"5 by group, gp alone",h_gp,+20%,-0.104,-0.801,0.592,15.701,0.148
-high OC (highest third),1422,aband,"5 by group, gp alone",h_gp,+20%,0.076,-0.324,0.476,8.712,0.094
-high OC (highest third),1422,callback,"5 by group, gp alone",h_gp,+20%,0.028,-0.481,0.537,11.179,0.129
-high OC (highest third),1402,u2,"5 by group, gp alone",h_gp,+20%,-0.035,-0.884,0.814,18.163,0.142
-high OC (highest third),1422,talk,"5 by group, nurse alone",h_nurse,+20%,-0.195,-1.287,0.897,26.544,0.222
-high OC (highest third),1422,over5,"5 by group, nurse alone",h_nurse,+20%,-0.026,-0.262,0.21,5.359,0.156
-high OC (highest third),1422,under1,"5 by group, nurse alone",h_nurse,+20%,0.084,-0.186,0.354,6.852,0.255
-high OC (highest third),1422,ans1k,"5 by group, nurse alone",h_nurse,+20%,0.062,-0.166,0.291,5.284,0.345
-high OC (highest third),1422,mins1k,"5 by group, nurse alone",h_nurse,+20%,-0.023,-0.598,0.552,12.732,0.185
-high OC (highest third),1422,calls1k,"5 by group, nurse alone",h_nurse,+20%,0.054,-0.204,0.312,6.09,0.361
-high OC (highest third),1422,ans,"5 by group, nurse alone",h_nurse,+20%,-0.289,-0.914,0.336,15.701,0.149
-high OC (highest third),1422,aband,"5 by group, nurse alone",h_nurse,+20%,0.064,-0.299,0.426,8.712,0.094
-high OC (highest third),1422,callback,"5 by group, nurse alone",h_nurse,+20%,0.225,-0.197,0.647,11.179,0.13
-high OC (highest third),1402,u2,"5 by group, nurse alone",h_nurse,+20%,0.032,-0.703,0.766,18.163,0.142
-high OC (highest third),1422,talk,"5 by group, dpc alone",h_dpc,+20%,1.024,0.039,2.009,26.544,0.225
-high OC (highest third),1422,over5,"5 by group, dpc alone",h_dpc,+20%,0.225,0.02,0.43,5.359,0.16
-high OC (highest third),1422,under1,"5 by group, dpc alone",h_dpc,+20%,-0.111,-0.363,0.142,6.852,0.255
-high OC (highest third),1422,ans1k,"5 by group, dpc alone",h_dpc,+20%,-0.046,-0.196,0.103,5.284,0.345
-high OC (highest third),1422,mins1k,"5 by group, dpc alone",h_dpc,+20%,0.044,-0.36,0.449,12.732,0.185
-high OC (highest third),1422,calls1k,"5 by group, dpc alone",h_dpc,+20%,-0.021,-0.191,0.148,6.09,0.361
-high OC (highest third),1422,ans,"5 by group, dpc alone",h_dpc,+20%,-0.322,-0.814,0.17,15.701,0.149
-high OC (highest third),1422,aband,"5 by group, dpc alone",h_dpc,+20%,0.042,-0.27,0.353,8.712,0.094
-high OC (highest third),1422,callback,"5 by group, dpc alone",h_dpc,+20%,0.28,-0.058,0.618,11.179,0.13
-high OC (highest third),1402,u2,"5 by group, dpc alone",h_dpc,+20%,-0.101,-0.73,0.528,18.163,0.142
-high OC (highest third),1422,talk,"5 by group, joint",h_admin,+20%,2.261,0.181,4.341,26.544,0.226
-high OC (highest third),1422,talk,"5 by group, joint",h_gp,+20%,0.649,-0.709,2.007,26.544,0.226
-high OC (highest third),1422,talk,"5 by group, joint",h_nurse,+20%,-0.356,-1.426,0.714,26.544,0.226
-high OC (highest third),1422,talk,"5 by group, joint",h_dpc,+20%,1.0,0.051,1.949,26.544,0.226
-high OC (highest third),1422,talk,"5 by group, joint",f_gp,+20%,-1.368,-2.638,-0.098,26.544,0.226
-high OC (highest third),1422,talk,"5 by group, joint",f_nurse,+20%,0.132,-0.846,1.11,26.544,0.226
-high OC (highest third),1422,talk,"5 by group, joint",f_dpc,+20%,-0.656,-1.494,0.182,26.544,0.226
-high OC (highest third),1422,over5,"5 by group, joint",h_admin,+20%,0.321,-0.153,0.796,5.359,0.161
-high OC (highest third),1422,over5,"5 by group, joint",h_gp,+20%,0.139,-0.165,0.443,5.359,0.161
-high OC (highest third),1422,over5,"5 by group, joint",h_nurse,+20%,-0.061,-0.291,0.169,5.359,0.161
-high OC (highest third),1422,over5,"5 by group, joint",h_dpc,+20%,0.219,0.026,0.411,5.359,0.161
-high OC (highest third),1422,over5,"5 by group, joint",f_gp,+20%,-0.288,-0.563,-0.013,5.359,0.161
-high OC (highest third),1422,over5,"5 by group, joint",f_nurse,+20%,0.015,-0.197,0.227,5.359,0.161
-high OC (highest third),1422,over5,"5 by group, joint",f_dpc,+20%,-0.145,-0.315,0.025,5.359,0.161
-high OC (highest third),1422,under1,"5 by group, joint",h_admin,+20%,-0.559,-1.003,-0.114,6.852,0.256
-high OC (highest third),1422,under1,"5 by group, joint",h_gp,+20%,-0.152,-0.477,0.173,6.852,0.256
-high OC (highest third),1422,under1,"5 by group, joint",h_nurse,+20%,0.105,-0.161,0.371,6.852,0.256
-high OC (highest third),1422,under1,"5 by group, joint",h_dpc,+20%,-0.107,-0.355,0.14,6.852,0.256
-high OC (highest third),1422,under1,"5 by group, joint",f_gp,+20%,0.245,-0.07,0.559,6.852,0.256
-high OC (highest third),1422,under1,"5 by group, joint",f_nurse,+20%,-0.085,-0.33,0.159,6.852,0.256
-high OC (highest third),1422,under1,"5 by group, joint",f_dpc,+20%,0.038,-0.178,0.253,6.852,0.256
-high OC (highest third),1422,ans1k,"5 by group, joint",h_admin,+20%,-0.149,-0.517,0.22,5.284,0.347
-high OC (highest third),1422,ans1k,"5 by group, joint",h_gp,+20%,0.235,-0.03,0.501,5.284,0.347
-high OC (highest third),1422,ans1k,"5 by group, joint",h_nurse,+20%,0.063,-0.167,0.294,5.284,0.347
-high OC (highest third),1422,ans1k,"5 by group, joint",h_dpc,+20%,-0.076,-0.228,0.076,5.284,0.347
-high OC (highest third),1422,ans1k,"5 by group, joint",f_gp,+20%,-0.086,-0.324,0.152,5.284,0.347
-high OC (highest third),1422,ans1k,"5 by group, joint",f_nurse,+20%,0.003,-0.2,0.206,5.284,0.347
-high OC (highest third),1422,ans1k,"5 by group, joint",f_dpc,+20%,0.075,-0.069,0.219,5.284,0.347
-high OC (highest third),1422,mins1k,"5 by group, joint",h_admin,+20%,0.25,-0.723,1.224,12.732,0.188
-high OC (highest third),1422,mins1k,"5 by group, joint",h_gp,+20%,0.632,0.005,1.26,12.732,0.188
-high OC (highest third),1422,mins1k,"5 by group, joint",h_nurse,+20%,-0.048,-0.626,0.53,12.732,0.188
-high OC (highest third),1422,mins1k,"5 by group, joint",h_dpc,+20%,-0.012,-0.42,0.396,12.732,0.188
-high OC (highest third),1422,mins1k,"5 by group, joint",f_gp,+20%,-0.436,-1.034,0.161,12.732,0.188
-high OC (highest third),1422,mins1k,"5 by group, joint",f_nurse,+20%,0.153,-0.335,0.642,12.732,0.188
-high OC (highest third),1422,mins1k,"5 by group, joint",f_dpc,+20%,0.064,-0.317,0.445,12.732,0.188
-high OC (highest third),1422,calls1k,"5 by group, joint",h_admin,+20%,0.092,-0.314,0.499,6.09,0.363
-high OC (highest third),1422,calls1k,"5 by group, joint",h_gp,+20%,0.294,-0.022,0.611,6.09,0.363
-high OC (highest third),1422,calls1k,"5 by group, joint",h_nurse,+20%,0.05,-0.21,0.31,6.09,0.363
-high OC (highest third),1422,calls1k,"5 by group, joint",h_dpc,+20%,-0.056,-0.226,0.115,6.09,0.363
-high OC (highest third),1422,calls1k,"5 by group, joint",f_gp,+20%,-0.237,-0.512,0.038,6.09,0.363
-high OC (highest third),1422,calls1k,"5 by group, joint",f_nurse,+20%,0.045,-0.179,0.268,6.09,0.363
-high OC (highest third),1422,calls1k,"5 by group, joint",f_dpc,+20%,0.055,-0.102,0.212,6.09,0.363
-high OC (highest third),1422,ans,"5 by group, joint",h_admin,+20%,-1.605,-2.703,-0.507,15.701,0.149
-high OC (highest third),1422,ans,"5 by group, joint",h_gp,+20%,-0.04,-0.754,0.674,15.701,0.149
-high OC (highest third),1422,ans,"5 by group, joint",h_nurse,+20%,-0.248,-0.875,0.379,15.701,0.149
-high OC (highest third),1422,ans,"5 by group, joint",h_dpc,+20%,-0.291,-0.8,0.219,15.701,0.149
-high OC (highest third),1422,ans,"5 by group, joint",f_gp,+20%,0.619,-0.069,1.308,15.701,0.149
-high OC (highest third),1422,ans,"5 by group, joint",f_nurse,+20%,0.134,-0.431,0.699,15.701,0.149
-high OC (highest third),1422,ans,"5 by group, joint",f_dpc,+20%,0.203,-0.265,0.671,15.701,0.149
-high OC (highest third),1422,aband,"5 by group, joint",h_admin,+20%,1.091,0.455,1.727,8.712,0.094
-high OC (highest third),1422,aband,"5 by group, joint",h_gp,+20%,0.068,-0.341,0.478,8.712,0.094
-high OC (highest third),1422,aband,"5 by group, joint",h_nurse,+20%,0.057,-0.31,0.424,8.712,0.094
-high OC (highest third),1422,aband,"5 by group, joint",h_dpc,+20%,0.029,-0.292,0.35,8.712,0.094
-high OC (highest third),1422,aband,"5 by group, joint",f_gp,+20%,-0.145,-0.537,0.247,8.712,0.094
-high OC (highest third),1422,aband,"5 by group, joint",f_nurse,+20%,0.003,-0.331,0.337,8.712,0.094
-high OC (highest third),1422,aband,"5 by group, joint",f_dpc,+20%,-0.048,-0.331,0.236,8.712,0.094
-high OC (highest third),1422,callback,"5 by group, joint",h_admin,+20%,0.514,-0.22,1.248,11.179,0.131
-high OC (highest third),1422,callback,"5 by group, joint",h_gp,+20%,-0.028,-0.55,0.494,11.179,0.131
-high OC (highest third),1422,callback,"5 by group, joint",h_nurse,+20%,0.191,-0.229,0.611,11.179,0.131
-high OC (highest third),1422,callback,"5 by group, joint",h_dpc,+20%,0.262,-0.086,0.61,11.179,0.131
-high OC (highest third),1422,callback,"5 by group, joint",f_gp,+20%,-0.475,-0.968,0.019,11.179,0.131
-high OC (highest third),1422,callback,"5 by group, joint",f_nurse,+20%,-0.137,-0.514,0.241,11.179,0.131
-high OC (highest third),1422,callback,"5 by group, joint",f_dpc,+20%,-0.155,-0.476,0.165,11.179,0.131
-high OC (highest third),1402,u2,"5 by group, joint",h_admin,+20%,-0.755,-2.053,0.543,18.163,0.142
-high OC (highest third),1402,u2,"5 by group, joint",h_gp,+20%,-0.02,-0.874,0.835,18.163,0.142
-high OC (highest third),1402,u2,"5 by group, joint",h_nurse,+20%,0.047,-0.699,0.793,18.163,0.142
-high OC (highest third),1402,u2,"5 by group, joint",h_dpc,+20%,-0.104,-0.747,0.538,18.163,0.142
-high OC (highest third),1402,u2,"5 by group, joint",f_gp,+20%,0.611,-0.208,1.43,18.163,0.142
-high OC (highest third),1402,u2,"5 by group, joint",f_nurse,+20%,0.052,-0.637,0.74,18.163,0.142
-high OC (highest third),1402,u2,"5 by group, joint",f_dpc,+20%,0.124,-0.447,0.695,18.163,0.142
+all,4564,talk,0 covariates + OC,size,doubling of list,10.4,9.309,11.491,28.054,0.312
+all,4564,over5,0 covariates + OC,size,doubling of list,1.594,1.366,1.821,5.139,0.231
+all,4564,under1,0 covariates + OC,size,doubling of list,-3.416,-3.733,-3.099,8.545,0.307
+all,4564,ans1k,0 covariates + OC,size,doubling of list,-3.135,-3.358,-2.913,7.022,0.491
+all,4564,mins1k,0 covariates + OC,size,doubling of list,-4.434,-5.005,-3.863,14.154,0.255
+all,4564,calls1k,0 covariates + OC,size,doubling of list,-1.929,-2.186,-1.672,8.557,0.477
+all,4564,ans,0 covariates + OC,size,doubling of list,-7.513,-8.121,-6.905,15.739,0.171
+all,4564,aband,0 covariates + OC,size,doubling of list,2.271,1.91,2.631,8.946,0.093
+all,4564,callback,0 covariates + OC,size,doubling of list,5.243,4.801,5.684,10.784,0.16
+all,4502,u2,0 covariates + OC,size,doubling of list,-8.345,-9.017,-7.673,18.421,0.161
+all,4564,talk,1 + FTE,size,doubling of list,10.918,9.827,12.009,28.054,0.332
+all,4564,talk,1 + FTE,f_admin,+20%,2.663,2.178,3.148,28.054,0.332
+all,4564,talk,1 + FTE,f_clin,+20%,-0.461,-0.861,-0.061,28.054,0.332
+all,4564,over5,1 + FTE,size,doubling of list,1.69,1.458,1.921,5.139,0.247
+all,4564,over5,1 + FTE,f_admin,+20%,0.43,0.336,0.523,5.139,0.247
+all,4564,over5,1 + FTE,f_clin,+20%,-0.112,-0.189,-0.035,5.139,0.247
+all,4564,under1,1 + FTE,size,doubling of list,-3.511,-3.825,-3.197,8.545,0.326
+all,4564,under1,1 + FTE,f_admin,+20%,-0.743,-0.895,-0.591,8.545,0.326
+all,4564,under1,1 + FTE,f_clin,+20%,-0.022,-0.15,0.105,8.545,0.326
+all,4564,ans1k,1 + FTE,size,doubling of list,-3.157,-3.381,-2.934,7.022,0.493
+all,4564,ans1k,1 + FTE,f_admin,+20%,0.101,-0.019,0.22,7.022,0.493
+all,4564,ans1k,1 + FTE,f_clin,+20%,0.109,0.026,0.193,7.022,0.493
+all,4564,mins1k,1 + FTE,size,doubling of list,-4.349,-4.925,-3.774,14.154,0.266
+all,4564,mins1k,1 + FTE,f_admin,+20%,0.899,0.589,1.21,14.154,0.266
+all,4564,mins1k,1 + FTE,f_clin,+20%,0.119,-0.084,0.322,14.154,0.266
+all,4564,calls1k,1 + FTE,size,doubling of list,-1.927,-2.181,-1.673,8.557,0.478
+all,4564,calls1k,1 + FTE,f_admin,+20%,0.175,0.037,0.313,8.557,0.478
+all,4564,calls1k,1 + FTE,f_clin,+20%,0.066,-0.042,0.173,8.557,0.478
+all,4564,ans,1 + FTE,size,doubling of list,-7.656,-8.282,-7.029,15.739,0.173
+all,4564,ans,1 + FTE,f_admin,+20%,-0.248,-0.51,0.014,15.739,0.173
+all,4564,ans,1 + FTE,f_clin,+20%,0.328,0.089,0.566,15.739,0.173
+all,4564,aband,1 + FTE,size,doubling of list,2.297,1.93,2.663,8.946,0.093
+all,4564,aband,1 + FTE,f_admin,+20%,-0.032,-0.189,0.125,8.946,0.093
+all,4564,aband,1 + FTE,f_clin,+20%,-0.092,-0.231,0.046,8.946,0.093
+all,4564,callback,1 + FTE,size,doubling of list,5.359,4.906,5.812,10.784,0.163
+all,4564,callback,1 + FTE,f_admin,+20%,0.28,0.094,0.467,10.784,0.163
+all,4564,callback,1 + FTE,f_clin,+20%,-0.235,-0.401,-0.07,10.784,0.163
+all,4502,u2,1 + FTE,size,doubling of list,-8.463,-9.156,-7.769,18.421,0.163
+all,4502,u2,1 + FTE,f_admin,+20%,0.17,-0.162,0.503,18.421,0.163
+all,4502,u2,1 + FTE,f_clin,+20%,0.413,0.117,0.709,18.421,0.163
+all,4564,talk,2a + admin headcount,size,doubling of list,5.179,1.916,8.441,28.054,0.335
+all,4564,talk,2a + admin headcount,h_admin,+20%,1.672,0.779,2.564,28.054,0.335
+all,4564,over5,2a + admin headcount,size,doubling of list,0.828,0.182,1.474,5.139,0.248
+all,4564,over5,2a + admin headcount,h_admin,+20%,0.251,0.076,0.427,5.139,0.248
+all,4564,under1,2a + admin headcount,size,doubling of list,-2.029,-3.066,-0.992,8.545,0.327
+all,4564,under1,2a + admin headcount,h_admin,+20%,-0.432,-0.712,-0.151,8.545,0.327
+all,4564,ans1k,2a + admin headcount,size,doubling of list,-2.513,-3.281,-1.744,7.022,0.493
+all,4564,ans1k,2a + admin headcount,h_admin,+20%,-0.188,-0.4,0.024,7.022,0.493
+all,4564,mins1k,2a + admin headcount,size,doubling of list,-4.354,-6.186,-2.523,14.154,0.266
+all,4564,mins1k,2a + admin headcount,h_admin,+20%,0.001,-0.5,0.503,14.154,0.266
+all,4564,calls1k,2a + admin headcount,size,doubling of list,-2.34,-3.307,-1.372,8.557,0.478
+all,4564,calls1k,2a + admin headcount,h_admin,+20%,0.12,-0.143,0.384,8.557,0.478
+all,4564,ans,2a + admin headcount,size,doubling of list,-2.865,-4.69,-1.039,15.739,0.178
+all,4564,ans,2a + admin headcount,h_admin,+20%,-1.395,-1.906,-0.885,15.739,0.178
+all,4564,aband,2a + admin headcount,size,doubling of list,0.037,-1.074,1.147,8.946,0.097
+all,4564,aband,2a + admin headcount,h_admin,+20%,0.658,0.352,0.964,8.946,0.097
+all,4564,callback,2a + admin headcount,size,doubling of list,2.828,1.587,4.069,10.784,0.166
+all,4564,callback,2a + admin headcount,h_admin,+20%,0.737,0.382,1.093,10.784,0.166
+all,4502,u2,2a + admin headcount,size,doubling of list,-6.04,-8.237,-3.842,18.421,0.164
+all,4502,u2,2a + admin headcount,h_admin,+20%,-0.706,-1.316,-0.097,18.421,0.164
+all,4564,talk,2b + clinical headcount,size,doubling of list,9.433,6.375,12.49,28.054,0.333
+all,4564,talk,2b + clinical headcount,h_clin,+20%,0.436,-0.391,1.263,28.054,0.333
+all,4564,over5,2b + clinical headcount,size,doubling of list,1.406,0.8,2.012,5.139,0.247
+all,4564,over5,2b + clinical headcount,h_clin,+20%,0.083,-0.074,0.24,5.139,0.247
+all,4564,under1,2b + clinical headcount,size,doubling of list,-3.318,-4.286,-2.349,8.545,0.326
+all,4564,under1,2b + clinical headcount,h_clin,+20%,-0.057,-0.325,0.211,8.545,0.326
+all,4564,ans1k,2b + clinical headcount,size,doubling of list,-3.398,-4.012,-2.785,7.022,0.493
+all,4564,ans1k,2b + clinical headcount,h_clin,+20%,0.071,-0.103,0.244,7.022,0.493
+all,4564,mins1k,2b + clinical headcount,size,doubling of list,-4.86,-6.382,-3.337,14.154,0.266
+all,4564,mins1k,2b + clinical headcount,h_clin,+20%,0.15,-0.263,0.563,14.154,0.266
+all,4564,calls1k,2b + clinical headcount,size,doubling of list,-2.2,-2.981,-1.419,8.557,0.478
+all,4564,calls1k,2b + clinical headcount,h_clin,+20%,0.08,-0.138,0.298,8.557,0.478
+all,4564,ans,2b + clinical headcount,size,doubling of list,-6.98,-8.626,-5.335,15.739,0.173
+all,4564,ans,2b + clinical headcount,h_clin,+20%,-0.198,-0.653,0.256,15.739,0.173
+all,4564,aband,2b + clinical headcount,size,doubling of list,2.981,1.911,4.05,8.946,0.094
+all,4564,aband,2b + clinical headcount,h_clin,+20%,-0.201,-0.499,0.098,8.946,0.094
+all,4564,callback,2b + clinical headcount,size,doubling of list,4.0,2.93,5.07,10.784,0.164
+all,4564,callback,2b + clinical headcount,h_clin,+20%,0.399,0.099,0.699,10.784,0.164
+all,4502,u2,2b + clinical headcount,size,doubling of list,-9.174,-11.2,-7.149,18.421,0.163
+all,4502,u2,2b + clinical headcount,h_clin,+20%,0.209,-0.35,0.768,18.421,0.163
+all,4564,talk,2c + both,size,doubling of list,4.908,0.998,8.819,28.054,0.335
+all,4564,talk,2c + both,f_admin,+20%,1.101,0.174,2.029,28.054,0.335
+all,4564,talk,2c + both,f_clin,+20%,-0.502,-1.317,0.313,28.054,0.335
+all,4564,talk,2c + both,h_admin,+20%,1.647,0.727,2.567,28.054,0.335
+all,4564,talk,2c + both,h_clin,+20%,0.104,-0.743,0.951,28.054,0.335
+all,4564,over5,2c + both,size,doubling of list,0.739,-0.008,1.486,5.139,0.248
+all,4564,over5,2c + both,f_admin,+20%,0.198,0.018,0.377,5.139,0.248
+all,4564,over5,2c + both,f_clin,+20%,-0.134,-0.288,0.02,5.139,0.248
+all,4564,over5,2c + both,h_admin,+20%,0.243,0.059,0.427,5.139,0.248
+all,4564,over5,2c + both,h_clin,+20%,0.034,-0.131,0.199,5.139,0.248
+all,4564,under1,2c + both,size,doubling of list,-2.111,-3.404,-0.819,8.545,0.327
+all,4564,under1,2c + both,f_admin,+20%,-0.33,-0.631,-0.029,8.545,0.327
+all,4564,under1,2c + both,f_clin,+20%,-0.061,-0.329,0.207,8.545,0.327
+all,4564,under1,2c + both,h_admin,+20%,-0.439,-0.721,-0.157,8.545,0.327
+all,4564,under1,2c + both,h_clin,+20%,0.032,-0.237,0.301,8.545,0.327
+all,4564,ans1k,2c + both,size,doubling of list,-2.809,-3.702,-1.916,7.022,0.493
+all,4564,ans1k,2c + both,f_admin,+20%,0.296,0.047,0.544,7.022,0.493
+all,4564,ans1k,2c + both,f_clin,+20%,0.009,-0.159,0.177,7.022,0.493
+all,4564,ans1k,2c + both,h_admin,+20%,-0.215,-0.43,0.001,7.022,0.493
+all,4564,ans1k,2c + both,h_clin,+20%,0.114,-0.06,0.288,7.022,0.493
+all,4564,mins1k,2c + both,size,doubling of list,-4.762,-6.927,-2.597,14.154,0.266
+all,4564,mins1k,2c + both,f_admin,+20%,0.922,0.31,1.534,14.154,0.266
+all,4564,mins1k,2c + both,f_clin,+20%,-0.012,-0.42,0.396,14.154,0.266
+all,4564,mins1k,2c + both,h_admin,+20%,-0.036,-0.543,0.472,14.154,0.266
+all,4564,mins1k,2c + both,h_clin,+20%,0.157,-0.259,0.573,14.154,0.266
+all,4564,calls1k,2c + both,size,doubling of list,-2.492,-3.607,-1.377,8.557,0.478
+all,4564,calls1k,2c + both,f_admin,+20%,0.071,-0.212,0.353,8.557,0.478
+all,4564,calls1k,2c + both,f_clin,+20%,0.02,-0.199,0.24,8.557,0.478
+all,4564,calls1k,2c + both,h_admin,+20%,0.106,-0.164,0.376,8.557,0.478
+all,4564,calls1k,2c + both,h_clin,+20%,0.059,-0.165,0.283,8.557,0.478
+all,4564,ans,2c + both,size,doubling of list,-3.091,-5.294,-0.887,15.739,0.178
+all,4564,ans,2c + both,f_admin,+20%,1.082,0.536,1.628,15.739,0.178
+all,4564,ans,2c + both,f_clin,+20%,0.217,-0.226,0.659,15.739,0.178
+all,4564,ans,2c + both,h_admin,+20%,-1.416,-1.934,-0.898,15.739,0.178
+all,4564,ans,2c + both,h_clin,+20%,0.087,-0.37,0.544,15.739,0.178
+all,4564,aband,2c + both,size,doubling of list,0.946,-0.374,2.266,8.946,0.098
+all,4564,aband,2c + both,f_admin,+20%,-0.707,-1.041,-0.374,8.946,0.098
+all,4564,aband,2c + both,f_clin,+20%,0.218,-0.076,0.513,8.946,0.098
+all,4564,aband,2c + both,h_admin,+20%,0.741,0.421,1.061,8.946,0.098
+all,4564,aband,2c + both,h_clin,+20%,-0.35,-0.664,-0.037,8.946,0.098
+all,4564,callback,2c + both,size,doubling of list,2.145,0.644,3.646,10.784,0.166
+all,4564,callback,2c + both,f_admin,+20%,-0.375,-0.735,-0.016,10.784,0.166
+all,4564,callback,2c + both,f_clin,+20%,-0.435,-0.722,-0.148,10.784,0.166
+all,4564,callback,2c + both,h_admin,+20%,0.675,0.322,1.028,10.784,0.166
+all,4564,callback,2c + both,h_clin,+20%,0.263,-0.03,0.556,10.784,0.166
+all,4502,u2,2c + both,size,doubling of list,-6.996,-9.616,-4.376,18.421,0.164
+all,4502,u2,2c + both,f_admin,+20%,0.895,0.207,1.582,18.421,0.164
+all,4502,u2,2c + both,f_clin,+20%,0.085,-0.468,0.638,18.421,0.164
+all,4502,u2,2c + both,h_admin,+20%,-0.793,-1.421,-0.164,18.421,0.164
+all,4502,u2,2c + both,h_clin,+20%,0.368,-0.207,0.943,18.421,0.164
+all,4564,talk,"2c' both, as ratios",size,doubling of list,11.567,10.418,12.715,28.054,0.335
+all,4564,talk,"2c' both, as ratios",r_admin,+20%,1.647,0.727,2.567,28.054,0.335
+all,4564,talk,"2c' both, as ratios",r_clin,+20%,0.104,-0.743,0.951,28.054,0.335
+all,4564,over5,"2c' both, as ratios",size,doubling of list,1.793,1.555,2.03,5.139,0.248
+all,4564,over5,"2c' both, as ratios",r_admin,+20%,0.243,0.059,0.427,5.139,0.248
+all,4564,over5,"2c' both, as ratios",r_clin,+20%,0.034,-0.131,0.199,5.139,0.248
+all,4564,under1,"2c' both, as ratios",size,doubling of list,-3.66,-3.996,-3.325,8.545,0.327
+all,4564,under1,"2c' both, as ratios",r_admin,+20%,-0.439,-0.721,-0.157,8.545,0.327
+all,4564,under1,"2c' both, as ratios",r_clin,+20%,0.032,-0.237,0.301,8.545,0.327
+all,4564,ans1k,"2c' both, as ratios",size,doubling of list,-3.191,-3.437,-2.945,7.022,0.493
+all,4564,ans1k,"2c' both, as ratios",r_admin,+20%,-0.215,-0.43,0.001,7.022,0.493
+all,4564,ans1k,"2c' both, as ratios",r_clin,+20%,0.114,-0.06,0.288,7.022,0.493
+all,4564,mins1k,"2c' both, as ratios",size,doubling of list,-4.3,-4.915,-3.686,14.154,0.266
+all,4564,mins1k,"2c' both, as ratios",r_admin,+20%,-0.036,-0.543,0.472,14.154,0.266
+all,4564,mins1k,"2c' both, as ratios",r_clin,+20%,0.157,-0.259,0.573,14.154,0.266
+all,4564,calls1k,"2c' both, as ratios",size,doubling of list,-1.864,-2.138,-1.591,8.557,0.478
+all,4564,calls1k,"2c' both, as ratios",r_admin,+20%,0.106,-0.164,0.376,8.557,0.478
+all,4564,calls1k,"2c' both, as ratios",r_clin,+20%,0.059,-0.165,0.283,8.557,0.478
+all,4564,ans,"2c' both, as ratios",size,doubling of list,-8.143,-8.827,-7.459,15.739,0.178
+all,4564,ans,"2c' both, as ratios",r_admin,+20%,-1.416,-1.934,-0.898,15.739,0.178
+all,4564,ans,"2c' both, as ratios",r_clin,+20%,0.087,-0.37,0.544,15.739,0.178
+all,4564,aband,"2c' both, as ratios",size,doubling of list,2.431,2.034,2.827,8.946,0.098
+all,4564,aband,"2c' both, as ratios",r_admin,+20%,0.741,0.421,1.061,8.946,0.098
+all,4564,aband,"2c' both, as ratios",r_clin,+20%,-0.35,-0.664,-0.037,8.946,0.098
+all,4564,callback,"2c' both, as ratios",size,doubling of list,5.712,5.206,6.218,10.784,0.166
+all,4564,callback,"2c' both, as ratios",r_admin,+20%,0.675,0.322,1.028,10.784,0.166
+all,4564,callback,"2c' both, as ratios",r_clin,+20%,0.263,-0.03,0.556,10.784,0.166
+all,4502,u2,"2c' both, as ratios",size,doubling of list,-8.61,-9.362,-7.857,18.421,0.164
+all,4502,u2,"2c' both, as ratios",r_admin,+20%,-0.793,-1.421,-0.164,18.421,0.164
+all,4502,u2,"2c' both, as ratios",r_clin,+20%,0.368,-0.207,0.943,18.421,0.164
+all,4564,talk,3 2c + calls per patient,h_admin,+20%,1.685,0.775,2.595,28.054,0.341
+all,4564,talk,3 2c + calls per patient,h_clin,+20%,0.125,-0.721,0.971,28.054,0.341
+all,4564,over5,3 2c + calls per patient,h_admin,+20%,0.245,0.061,0.429,5.139,0.248
+all,4564,over5,3 2c + calls per patient,h_clin,+20%,0.035,-0.13,0.2,5.139,0.248
+all,4564,under1,3 2c + calls per patient,h_admin,+20%,-0.463,-0.736,-0.19,8.545,0.354
+all,4564,under1,3 2c + calls per patient,h_clin,+20%,0.019,-0.246,0.283,8.545,0.354
+all,4564,ans,3 2c + calls per patient,h_admin,+20%,-1.369,-1.886,-0.852,15.739,0.208
+all,4564,ans,3 2c + calls per patient,h_clin,+20%,0.113,-0.329,0.555,15.739,0.208
+all,4564,aband,3 2c + calls per patient,h_admin,+20%,0.701,0.389,1.013,8.946,0.163
+all,4564,aband,3 2c + calls per patient,h_clin,+20%,-0.372,-0.671,-0.073,8.946,0.163
+all,4564,callback,3 2c + calls per patient,h_admin,+20%,0.668,0.313,1.022,10.784,0.168
+all,4564,callback,3 2c + calls per patient,h_clin,+20%,0.259,-0.033,0.551,10.784,0.168
+all,4502,u2,3 2c + calls per patient,h_admin,+20%,-0.785,-1.415,-0.156,18.421,0.165
+all,4502,u2,3 2c + calls per patient,h_clin,+20%,0.373,-0.201,0.947,18.421,0.165
+all,4564,ans,4 2c + talk time,h_admin,+20%,-1.158,-1.666,-0.65,15.739,0.23
+all,4564,ans,4 2c + talk time,h_clin,+20%,0.103,-0.338,0.545,15.739,0.23
+all,4564,aband,4 2c + talk time,h_admin,+20%,0.606,0.289,0.924,8.946,0.142
+all,4564,aband,4 2c + talk time,h_clin,+20%,-0.359,-0.664,-0.054,8.946,0.142
+all,4564,callback,4 2c + talk time,h_admin,+20%,0.552,0.203,0.901,10.784,0.191
+all,4564,callback,4 2c + talk time,h_clin,+20%,0.255,-0.034,0.545,10.784,0.191
+all,4502,u2,4 2c + talk time,h_admin,+20%,-0.52,-1.146,0.106,18.421,0.208
+all,4502,u2,4 2c + talk time,h_clin,+20%,0.386,-0.173,0.944,18.421,0.208
+all,4148,talk,"5 by group, gp alone",h_gp,+20%,0.043,-0.597,0.682,27.911,0.335
+all,4148,over5,"5 by group, gp alone",h_gp,+20%,0.017,-0.104,0.138,5.11,0.255
+all,4148,under1,"5 by group, gp alone",h_gp,+20%,0.031,-0.176,0.239,8.404,0.32
+all,4148,ans1k,"5 by group, gp alone",h_gp,+20%,0.108,-0.036,0.252,6.996,0.493
+all,4148,mins1k,"5 by group, gp alone",h_gp,+20%,0.187,-0.141,0.514,14.154,0.274
+all,4148,calls1k,"5 by group, gp alone",h_gp,+20%,0.122,-0.064,0.307,8.594,0.479
+all,4148,ans,"5 by group, gp alone",h_gp,+20%,0.092,-0.266,0.45,15.911,0.173
+all,4148,aband,"5 by group, gp alone",h_gp,+20%,-0.208,-0.442,0.027,8.972,0.097
+all,4148,callback,"5 by group, gp alone",h_gp,+20%,0.116,-0.133,0.365,11.017,0.161
+all,4090,u2,"5 by group, gp alone",h_gp,+20%,0.315,-0.147,0.777,18.439,0.158
+all,4148,talk,"5 by group, nurse alone",h_nurse,+20%,-0.104,-0.588,0.381,27.911,0.336
+all,4148,over5,"5 by group, nurse alone",h_nurse,+20%,-0.005,-0.097,0.087,5.11,0.255
+all,4148,under1,"5 by group, nurse alone",h_nurse,+20%,0.053,-0.107,0.213,8.404,0.32
+all,4148,ans1k,"5 by group, nurse alone",h_nurse,+20%,-0.01,-0.123,0.103,6.996,0.492
+all,4148,mins1k,"5 by group, nurse alone",h_nurse,+20%,-0.11,-0.389,0.168,14.154,0.274
+all,4148,calls1k,"5 by group, nurse alone",h_nurse,+20%,-0.058,-0.201,0.085,8.594,0.479
+all,4148,ans,"5 by group, nurse alone",h_nurse,+20%,-0.054,-0.327,0.219,15.911,0.173
+all,4148,aband,"5 by group, nurse alone",h_nurse,+20%,-0.085,-0.256,0.086,8.972,0.097
+all,4148,callback,"5 by group, nurse alone",h_nurse,+20%,0.139,-0.047,0.325,11.017,0.162
+all,4090,u2,"5 by group, nurse alone",h_nurse,+20%,0.153,-0.173,0.478,18.439,0.158
+all,4148,talk,"5 by group, dpc alone",h_dpc,+20%,0.319,-0.126,0.764,27.911,0.336
+all,4148,over5,"5 by group, dpc alone",h_dpc,+20%,0.069,-0.015,0.152,5.11,0.255
+all,4148,under1,"5 by group, dpc alone",h_dpc,+20%,-0.033,-0.168,0.101,8.404,0.32
+all,4148,ans1k,"5 by group, dpc alone",h_dpc,+20%,0.053,-0.036,0.142,6.996,0.493
+all,4148,mins1k,"5 by group, dpc alone",h_dpc,+20%,0.122,-0.093,0.337,14.154,0.274
+all,4148,calls1k,"5 by group, dpc alone",h_dpc,+20%,0.001,-0.123,0.124,8.594,0.479
+all,4148,ans,"5 by group, dpc alone",h_dpc,+20%,0.005,-0.267,0.276,15.911,0.173
+all,4148,aband,"5 by group, dpc alone",h_dpc,+20%,-0.034,-0.208,0.14,8.972,0.097
+all,4148,callback,"5 by group, dpc alone",h_dpc,+20%,0.029,-0.149,0.207,11.017,0.161
+all,4090,u2,"5 by group, dpc alone",h_dpc,+20%,0.052,-0.278,0.381,18.439,0.158
+all,4148,talk,"5 by group, joint",h_admin,+20%,1.604,0.587,2.62,27.911,0.336
+all,4148,talk,"5 by group, joint",h_gp,+20%,0.025,-0.612,0.662,27.911,0.336
+all,4148,talk,"5 by group, joint",h_nurse,+20%,-0.168,-0.659,0.323,27.911,0.336
+all,4148,talk,"5 by group, joint",h_dpc,+20%,0.343,-0.106,0.793,27.911,0.336
+all,4148,talk,"5 by group, joint",f_gp,+20%,-0.428,-1.032,0.175,27.911,0.336
+all,4148,talk,"5 by group, joint",f_nurse,+20%,0.156,-0.278,0.589,27.911,0.336
+all,4148,talk,"5 by group, joint",f_dpc,+20%,-0.274,-0.674,0.126,27.911,0.336
+all,4148,over5,"5 by group, joint",h_admin,+20%,0.212,0.016,0.408,5.11,0.255
+all,4148,over5,"5 by group, joint",h_gp,+20%,0.012,-0.108,0.132,5.11,0.255
+all,4148,over5,"5 by group, joint",h_nurse,+20%,-0.019,-0.112,0.074,5.11,0.255
+all,4148,over5,"5 by group, joint",h_dpc,+20%,0.071,-0.013,0.155,5.11,0.255
+all,4148,over5,"5 by group, joint",f_gp,+20%,-0.093,-0.203,0.017,5.11,0.255
+all,4148,over5,"5 by group, joint",f_nurse,+20%,0.016,-0.063,0.095,5.11,0.255
+all,4148,over5,"5 by group, joint",f_dpc,+20%,-0.06,-0.133,0.014,5.11,0.255
+all,4148,under1,"5 by group, joint",h_admin,+20%,-0.459,-0.774,-0.144,8.404,0.32
+all,4148,under1,"5 by group, joint",h_gp,+20%,0.03,-0.178,0.239,8.404,0.32
+all,4148,under1,"5 by group, joint",h_nurse,+20%,0.059,-0.103,0.221,8.404,0.32
+all,4148,under1,"5 by group, joint",h_dpc,+20%,-0.044,-0.181,0.093,8.404,0.32
+all,4148,under1,"5 by group, joint",f_gp,+20%,0.013,-0.189,0.215,8.404,0.32
+all,4148,under1,"5 by group, joint",f_nurse,+20%,-0.076,-0.226,0.075,8.404,0.32
+all,4148,under1,"5 by group, joint",f_dpc,+20%,0.014,-0.11,0.138,8.404,0.32
+all,4148,ans1k,"5 by group, joint",h_admin,+20%,-0.296,-0.528,-0.065,6.996,0.493
+all,4148,ans1k,"5 by group, joint",h_gp,+20%,0.105,-0.039,0.25,6.996,0.493
+all,4148,ans1k,"5 by group, joint",h_nurse,+20%,-0.025,-0.139,0.09,6.996,0.493
+all,4148,ans1k,"5 by group, joint",h_dpc,+20%,0.052,-0.039,0.143,6.996,0.493
+all,4148,ans1k,"5 by group, joint",f_gp,+20%,-0.046,-0.178,0.086,6.996,0.493
+all,4148,ans1k,"5 by group, joint",f_nurse,+20%,0.054,-0.04,0.149,6.996,0.493
+all,4148,ans1k,"5 by group, joint",f_dpc,+20%,-0.008,-0.089,0.073,6.996,0.493
+all,4148,mins1k,"5 by group, joint",h_admin,+20%,-0.23,-0.769,0.308,14.154,0.275
+all,4148,mins1k,"5 by group, joint",h_gp,+20%,0.186,-0.143,0.515,14.154,0.275
+all,4148,mins1k,"5 by group, joint",h_nurse,+20%,-0.144,-0.428,0.14,14.154,0.275
+all,4148,mins1k,"5 by group, joint",h_dpc,+20%,0.136,-0.083,0.355,14.154,0.275
+all,4148,mins1k,"5 by group, joint",f_gp,+20%,-0.146,-0.463,0.171,14.154,0.275
+all,4148,mins1k,"5 by group, joint",f_nurse,+20%,0.201,-0.029,0.432,14.154,0.275
+all,4148,mins1k,"5 by group, joint",f_dpc,+20%,-0.054,-0.249,0.141,14.154,0.275
+all,4148,calls1k,"5 by group, joint",h_admin,+20%,0.078,-0.223,0.38,8.594,0.479
+all,4148,calls1k,"5 by group, joint",h_gp,+20%,0.126,-0.06,0.312,8.594,0.479
+all,4148,calls1k,"5 by group, joint",h_nurse,+20%,-0.065,-0.211,0.081,8.594,0.479
+all,4148,calls1k,"5 by group, joint",h_dpc,+20%,0.005,-0.121,0.131,8.594,0.479
+all,4148,calls1k,"5 by group, joint",f_gp,+20%,-0.108,-0.273,0.057,8.594,0.479
+all,4148,calls1k,"5 by group, joint",f_nurse,+20%,0.079,-0.041,0.199,8.594,0.479
+all,4148,calls1k,"5 by group, joint",f_dpc,+20%,0.036,-0.078,0.15,8.594,0.479
+all,4148,ans,"5 by group, joint",h_admin,+20%,-1.593,-2.171,-1.014,15.911,0.173
+all,4148,ans,"5 by group, joint",h_gp,+20%,0.096,-0.264,0.455,15.911,0.173
+all,4148,ans,"5 by group, joint",h_nurse,+20%,-0.06,-0.339,0.219,15.911,0.173
+all,4148,ans,"5 by group, joint",h_dpc,+20%,0.01,-0.268,0.287,15.911,0.173
+all,4148,ans,"5 by group, joint",f_gp,+20%,0.2,-0.141,0.541,15.911,0.173
+all,4148,ans,"5 by group, joint",f_nurse,+20%,0.027,-0.202,0.256,15.911,0.173
+all,4148,ans,"5 by group, joint",f_dpc,+20%,-0.023,-0.256,0.209,15.911,0.173
+all,4148,aband,"5 by group, joint",h_admin,+20%,0.788,0.433,1.142,8.972,0.097
+all,4148,aband,"5 by group, joint",h_gp,+20%,-0.201,-0.436,0.034,8.972,0.097
+all,4148,aband,"5 by group, joint",h_nurse,+20%,-0.073,-0.248,0.102,8.972,0.097
+all,4148,aband,"5 by group, joint",h_dpc,+20%,-0.013,-0.192,0.166,8.972,0.097
+all,4148,aband,"5 by group, joint",f_gp,+20%,0.135,-0.088,0.357,8.972,0.097
+all,4148,aband,"5 by group, joint",f_nurse,+20%,0.04,-0.112,0.192,8.972,0.097
+all,4148,aband,"5 by group, joint",f_dpc,+20%,-0.024,-0.18,0.131,8.972,0.097
+all,4148,callback,"5 by group, joint",h_admin,+20%,0.805,0.409,1.201,11.017,0.162
+all,4148,callback,"5 by group, joint",h_gp,+20%,0.105,-0.144,0.354,11.017,0.162
+all,4148,callback,"5 by group, joint",h_nurse,+20%,0.133,-0.055,0.321,11.017,0.162
+all,4148,callback,"5 by group, joint",h_dpc,+20%,0.003,-0.178,0.184,11.017,0.162
+all,4148,callback,"5 by group, joint",f_gp,+20%,-0.335,-0.569,-0.101,11.017,0.162
+all,4148,callback,"5 by group, joint",f_nurse,+20%,-0.067,-0.218,0.084,11.017,0.162
+all,4148,callback,"5 by group, joint",f_dpc,+20%,0.048,-0.103,0.198,11.017,0.162
+all,4090,u2,"5 by group, joint",h_admin,+20%,-1.022,-1.708,-0.336,18.439,0.158
+all,4090,u2,"5 by group, joint",h_gp,+20%,0.303,-0.161,0.767,18.439,0.158
+all,4090,u2,"5 by group, joint",h_nurse,+20%,0.135,-0.197,0.467,18.439,0.158
+all,4090,u2,"5 by group, joint",h_dpc,+20%,0.017,-0.321,0.354,18.439,0.158
+all,4090,u2,"5 by group, joint",f_gp,+20%,-0.014,-0.468,0.439,18.439,0.158
+all,4090,u2,"5 by group, joint",f_nurse,+20%,-0.009,-0.291,0.272,18.439,0.158
+all,4090,u2,"5 by group, joint",f_dpc,+20%,0.051,-0.251,0.354,18.439,0.158
+low OC (lowest third),1522,talk,0 covariates + OC,size,doubling of list,6.124,4.397,7.851,21.907,0.148
+low OC (lowest third),1522,over5,0 covariates + OC,size,doubling of list,0.735,0.435,1.036,3.176,0.08
+low OC (lowest third),1522,under1,0 covariates + OC,size,doubling of list,-2.886,-3.515,-2.257,9.175,0.205
+low OC (lowest third),1522,ans1k,0 covariates + OC,size,doubling of list,-2.971,-3.385,-2.556,6.501,0.331
+low OC (lowest third),1522,mins1k,0 covariates + OC,size,doubling of list,-3.966,-4.886,-3.046,13.149,0.195
+low OC (lowest third),1522,calls1k,0 covariates + OC,size,doubling of list,-1.472,-1.932,-1.011,7.77,0.289
+low OC (lowest third),1522,ans,0 covariates + OC,size,doubling of list,-6.412,-7.421,-5.404,14.714,0.163
+low OC (lowest third),1522,aband,0 covariates + OC,size,doubling of list,2.191,1.512,2.87,9.178,0.081
+low OC (lowest third),1522,callback,0 covariates + OC,size,doubling of list,4.221,3.561,4.881,9.324,0.171
+low OC (lowest third),1503,u2,0 covariates + OC,size,doubling of list,-7.296,-8.454,-6.137,18.031,0.133
+low OC (lowest third),1522,talk,1 + FTE,size,doubling of list,7.201,5.452,8.949,21.907,0.175
+low OC (lowest third),1522,talk,1 + FTE,f_admin,+20%,2.286,1.588,2.985,21.907,0.175
+low OC (lowest third),1522,talk,1 + FTE,f_clin,+20%,-0.626,-1.156,-0.097,21.907,0.175
+low OC (lowest third),1522,over5,1 + FTE,size,doubling of list,0.877,0.565,1.189,3.176,0.102
+low OC (lowest third),1522,over5,1 + FTE,f_admin,+20%,0.296,0.195,0.396,3.176,0.102
+low OC (lowest third),1522,over5,1 + FTE,f_clin,+20%,-0.092,-0.173,-0.011,3.176,0.102
+low OC (lowest third),1522,under1,1 + FTE,size,doubling of list,-3.282,-3.912,-2.653,9.175,0.228
+low OC (lowest third),1522,under1,1 + FTE,f_admin,+20%,-0.882,-1.173,-0.592,9.175,0.228
+low OC (lowest third),1522,under1,1 + FTE,f_clin,+20%,0.161,-0.057,0.38,9.175,0.228
+low OC (lowest third),1522,ans1k,1 + FTE,size,doubling of list,-2.98,-3.414,-2.546,6.501,0.338
+low OC (lowest third),1522,ans1k,1 + FTE,f_admin,+20%,0.116,-0.144,0.377,6.501,0.338
+low OC (lowest third),1522,ans1k,1 + FTE,f_clin,+20%,0.232,0.092,0.372,6.501,0.338
+low OC (lowest third),1522,mins1k,1 + FTE,size,doubling of list,-3.567,-4.544,-2.589,13.149,0.218
+low OC (lowest third),1522,mins1k,1 + FTE,f_admin,+20%,1.109,0.47,1.748,13.149,0.218
+low OC (lowest third),1522,mins1k,1 + FTE,f_clin,+20%,0.201,-0.092,0.493,13.149,0.218
+low OC (lowest third),1522,calls1k,1 + FTE,size,doubling of list,-1.415,-1.896,-0.934,7.77,0.296
+low OC (lowest third),1522,calls1k,1 + FTE,f_admin,+20%,0.264,-0.01,0.537,7.77,0.296
+low OC (lowest third),1522,calls1k,1 + FTE,f_clin,+20%,0.207,0.042,0.371,7.77,0.296
+low OC (lowest third),1522,ans,1 + FTE,size,doubling of list,-6.575,-7.622,-5.529,14.714,0.164
+low OC (lowest third),1522,ans,1 + FTE,f_admin,+20%,-0.27,-0.684,0.144,14.714,0.164
+low OC (lowest third),1522,ans,1 + FTE,f_clin,+20%,0.221,-0.144,0.587,14.714,0.164
+low OC (lowest third),1522,aband,1 + FTE,size,doubling of list,2.266,1.559,2.973,9.178,0.082
+low OC (lowest third),1522,aband,1 + FTE,f_admin,+20%,0.1,-0.173,0.373,9.178,0.082
+low OC (lowest third),1522,aband,1 + FTE,f_clin,+20%,-0.142,-0.374,0.09,9.178,0.082
+low OC (lowest third),1522,callback,1 + FTE,size,doubling of list,4.309,3.623,4.995,9.324,0.172
+low OC (lowest third),1522,callback,1 + FTE,f_admin,+20%,0.17,-0.078,0.418,9.324,0.172
+low OC (lowest third),1522,callback,1 + FTE,f_clin,+20%,-0.08,-0.31,0.15,9.324,0.172
+low OC (lowest third),1503,u2,1 + FTE,size,doubling of list,-7.26,-8.472,-6.049,18.031,0.136
+low OC (lowest third),1503,u2,1 + FTE,f_admin,+20%,0.324,-0.219,0.868,18.031,0.136
+low OC (lowest third),1503,u2,1 + FTE,f_clin,+20%,0.385,-0.09,0.86,18.031,0.136
+low OC (lowest third),1522,talk,2a + admin headcount,size,doubling of list,1.328,-3.376,6.031,21.907,0.18
+low OC (lowest third),1522,talk,2a + admin headcount,h_admin,+20%,1.754,0.503,3.005,21.907,0.18
+low OC (lowest third),1522,over5,2a + admin headcount,size,doubling of list,0.111,-0.603,0.825,3.176,0.106
+low OC (lowest third),1522,over5,2a + admin headcount,h_admin,+20%,0.229,0.044,0.414,3.176,0.106
+low OC (lowest third),1522,under1,2a + admin headcount,size,doubling of list,-1.234,-3.168,0.7,9.175,0.231
+low OC (lowest third),1522,under1,2a + admin headcount,h_admin,+20%,-0.612,-1.13,-0.094,9.175,0.231
+low OC (lowest third),1522,ans1k,2a + admin headcount,size,doubling of list,-2.192,-3.479,-0.905,6.501,0.339
+low OC (lowest third),1522,ans1k,2a + admin headcount,h_admin,+20%,-0.235,-0.585,0.114,6.501,0.339
+low OC (lowest third),1522,mins1k,2a + admin headcount,size,doubling of list,-3.861,-6.735,-0.987,13.149,0.218
+low OC (lowest third),1522,mins1k,2a + admin headcount,h_admin,+20%,0.088,-0.678,0.854,13.149,0.218
+low OC (lowest third),1522,calls1k,2a + admin headcount,size,doubling of list,-1.99,-3.677,-0.303,7.77,0.296
+low OC (lowest third),1522,calls1k,2a + admin headcount,h_admin,+20%,0.172,-0.301,0.645,7.77,0.296
+low OC (lowest third),1522,ans,2a + admin headcount,size,doubling of list,-2.656,-5.465,0.153,14.714,0.169
+low OC (lowest third),1522,ans,2a + admin headcount,h_admin,+20%,-1.171,-1.944,-0.397,14.714,0.169
+low OC (lowest third),1522,aband,2a + admin headcount,size,doubling of list,0.756,-0.99,2.503,9.178,0.084
+low OC (lowest third),1522,aband,2a + admin headcount,h_admin,+20%,0.451,-0.035,0.937,9.178,0.084
+low OC (lowest third),1522,callback,2a + admin headcount,size,doubling of list,1.9,-0.021,3.82,9.324,0.176
+low OC (lowest third),1522,callback,2a + admin headcount,h_admin,+20%,0.72,0.175,1.265,9.324,0.176
+low OC (lowest third),1503,u2,2a + admin headcount,size,doubling of list,-4.178,-7.726,-0.63,18.031,0.138
+low OC (lowest third),1503,u2,2a + admin headcount,h_admin,+20%,-0.92,-1.891,0.05,18.031,0.138
+low OC (lowest third),1522,talk,2b + clinical headcount,size,doubling of list,9.876,6.152,13.601,21.907,0.177
+low OC (lowest third),1522,talk,2b + clinical headcount,h_clin,+20%,-0.805,-1.865,0.256,21.907,0.177
+low OC (lowest third),1522,over5,2b + clinical headcount,size,doubling of list,1.304,0.748,1.86,3.176,0.104
+low OC (lowest third),1522,over5,2b + clinical headcount,h_clin,+20%,-0.128,-0.287,0.03,3.176,0.104
+low OC (lowest third),1522,under1,2b + clinical headcount,size,doubling of list,-3.999,-5.558,-2.44,9.175,0.229
+low OC (lowest third),1522,under1,2b + clinical headcount,h_clin,+20%,0.216,-0.218,0.649,9.175,0.229
+low OC (lowest third),1522,ans1k,2b + clinical headcount,size,doubling of list,-2.744,-3.742,-1.746,6.501,0.338
+low OC (lowest third),1522,ans1k,2b + clinical headcount,h_clin,+20%,-0.071,-0.354,0.212,6.501,0.338
+low OC (lowest third),1522,mins1k,2b + clinical headcount,size,doubling of list,-2.065,-4.37,0.239,13.149,0.219
+low OC (lowest third),1522,mins1k,2b + clinical headcount,h_clin,+20%,-0.451,-1.101,0.199,13.149,0.219
+low OC (lowest third),1522,calls1k,2b + clinical headcount,size,doubling of list,-0.876,-2.151,0.398,7.77,0.296
+low OC (lowest third),1522,calls1k,2b + clinical headcount,h_clin,+20%,-0.162,-0.518,0.194,7.77,0.296
+low OC (lowest third),1522,ans,2b + clinical headcount,size,doubling of list,-7.664,-10.031,-5.297,14.714,0.165
+low OC (lowest third),1522,ans,2b + clinical headcount,h_clin,+20%,0.327,-0.339,0.994,14.714,0.165
+low OC (lowest third),1522,aband,2b + clinical headcount,size,doubling of list,4.228,2.542,5.913,9.178,0.086
+low OC (lowest third),1522,aband,2b + clinical headcount,h_clin,+20%,-0.59,-1.066,-0.113,9.178,0.086
+low OC (lowest third),1522,callback,2b + clinical headcount,size,doubling of list,3.436,2.033,4.839,9.324,0.172
+low OC (lowest third),1522,callback,2b + clinical headcount,h_clin,+20%,0.262,-0.141,0.666,9.324,0.172
+low OC (lowest third),1503,u2,2b + clinical headcount,size,doubling of list,-9.69,-12.719,-6.66,18.031,0.138
+low OC (lowest third),1503,u2,2b + clinical headcount,h_clin,+20%,0.73,-0.107,1.568,18.031,0.138
+low OC (lowest third),1522,talk,2c + both,size,doubling of list,4.374,-1.114,9.863,21.907,0.183
+low OC (lowest third),1522,talk,2c + both,f_admin,+20%,0.476,-0.866,1.818,21.907,0.183
+low OC (lowest third),1522,talk,2c + both,f_clin,+20%,0.413,-0.602,1.429,21.907,0.183
+low OC (lowest third),1522,talk,2c + both,h_admin,+20%,2.057,0.813,3.301,21.907,0.183
+low OC (lowest third),1522,talk,2c + both,h_clin,+20%,-1.22,-2.251,-0.19,21.907,0.183
+low OC (lowest third),1522,over5,2c + both,size,doubling of list,0.57,-0.252,1.392,3.176,0.109
+low OC (lowest third),1522,over5,2c + both,f_admin,+20%,0.055,-0.139,0.249,3.176,0.109
+low OC (lowest third),1522,over5,2c + both,f_clin,+20%,0.064,-0.089,0.217,3.176,0.109
+low OC (lowest third),1522,over5,2c + both,h_admin,+20%,0.274,0.091,0.458,3.176,0.109
+low OC (lowest third),1522,over5,2c + both,h_clin,+20%,-0.184,-0.337,-0.031,3.176,0.109
+low OC (lowest third),1522,under1,2c + both,size,doubling of list,-2.126,-4.411,0.16,9.175,0.233
+low OC (lowest third),1522,under1,2c + both,f_admin,+20%,-0.263,-0.828,0.302,9.175,0.233
+low OC (lowest third),1522,under1,2c + both,f_clin,+20%,-0.145,-0.567,0.277,9.175,0.233
+low OC (lowest third),1522,under1,2c + both,h_admin,+20%,-0.7,-1.216,-0.185,9.175,0.233
+low OC (lowest third),1522,under1,2c + both,h_clin,+20%,0.357,-0.067,0.781,9.175,0.233
+low OC (lowest third),1522,ans1k,2c + both,size,doubling of list,-2.131,-3.578,-0.683,6.501,0.339
+low OC (lowest third),1522,ans1k,2c + both,f_admin,+20%,0.328,-0.155,0.81,6.501,0.339
+low OC (lowest third),1522,ans1k,2c + both,f_clin,+20%,0.247,-0.018,0.512,6.501,0.339
+low OC (lowest third),1522,ans1k,2c + both,h_admin,+20%,-0.229,-0.585,0.126,6.501,0.339
+low OC (lowest third),1522,ans1k,2c + both,h_clin,+20%,-0.024,-0.31,0.262,6.501,0.339
+low OC (lowest third),1522,mins1k,2c + both,size,doubling of list,-2.628,-5.983,0.727,13.149,0.219
+low OC (lowest third),1522,mins1k,2c + both,f_admin,+20%,0.946,-0.226,2.117,13.149,0.219
+low OC (lowest third),1522,mins1k,2c + both,f_clin,+20%,0.607,0.038,1.177,13.149,0.219
+low OC (lowest third),1522,mins1k,2c + both,h_admin,+20%,0.21,-0.551,0.971,13.149,0.219
+low OC (lowest third),1522,mins1k,2c + both,h_clin,+20%,-0.494,-1.144,0.156,13.149,0.219
+low OC (lowest third),1522,calls1k,2c + both,size,doubling of list,-1.473,-3.365,0.419,7.77,0.297
+low OC (lowest third),1522,calls1k,2c + both,f_admin,+20%,0.072,-0.465,0.608,7.77,0.297
+low OC (lowest third),1522,calls1k,2c + both,f_clin,+20%,0.38,0.039,0.721,7.77,0.297
+low OC (lowest third),1522,calls1k,2c + both,h_admin,+20%,0.223,-0.258,0.704,7.77,0.297
+low OC (lowest third),1522,calls1k,2c + both,h_clin,+20%,-0.207,-0.572,0.158,7.77,0.297
+low OC (lowest third),1522,ans,2c + both,size,doubling of list,-4.138,-7.287,-0.99,14.714,0.17
+low OC (lowest third),1522,ans,2c + both,f_admin,+20%,0.901,0.082,1.72,14.714,0.17
+low OC (lowest third),1522,ans,2c + both,f_clin,+20%,-0.292,-0.958,0.375,14.714,0.17
+low OC (lowest third),1522,ans,2c + both,h_admin,+20%,-1.318,-2.122,-0.514,14.714,0.17
+low OC (lowest third),1522,ans,2c + both,h_clin,+20%,0.594,-0.091,1.279,14.714,0.17
+low OC (lowest third),1522,aband,2c + both,size,doubling of list,2.546,0.485,4.606,9.178,0.089
+low OC (lowest third),1522,aband,2c + both,f_admin,+20%,-0.433,-0.944,0.078,9.178,0.089
+low OC (lowest third),1522,aband,2c + both,f_clin,+20%,0.456,-0.004,0.915,9.178,0.089
+low OC (lowest third),1522,aband,2c + both,h_admin,+20%,0.629,0.129,1.129,9.178,0.089
+low OC (lowest third),1522,aband,2c + both,h_clin,+20%,-0.717,-1.214,-0.22,9.178,0.089
+low OC (lowest third),1522,callback,2c + both,size,doubling of list,1.593,-0.536,3.722,9.324,0.176
+low OC (lowest third),1522,callback,2c + both,f_admin,+20%,-0.468,-1.022,0.086,9.324,0.176
+low OC (lowest third),1522,callback,2c + both,f_clin,+20%,-0.164,-0.566,0.237,9.324,0.176
+low OC (lowest third),1522,callback,2c + both,h_admin,+20%,0.689,0.139,1.24,9.324,0.176
+low OC (lowest third),1522,callback,2c + both,h_clin,+20%,0.123,-0.274,0.52,9.324,0.176
+low OC (lowest third),1503,u2,2c + both,size,doubling of list,-6.586,-10.544,-2.629,18.031,0.141
+low OC (lowest third),1503,u2,2c + both,f_admin,+20%,1.328,0.252,2.405,18.031,0.141
+low OC (lowest third),1503,u2,2c + both,f_clin,+20%,-0.426,-1.27,0.418,18.031,0.141
+low OC (lowest third),1503,u2,2c + both,h_admin,+20%,-1.16,-2.167,-0.154,18.031,0.141
+low OC (lowest third),1503,u2,2c + both,h_clin,+20%,0.966,0.093,1.838,18.031,0.141
+low OC (lowest third),1522,talk,"2c' both, as ratios",size,doubling of list,7.554,5.664,9.445,21.907,0.183
+low OC (lowest third),1522,talk,"2c' both, as ratios",r_admin,+20%,2.057,0.813,3.301,21.907,0.183
+low OC (lowest third),1522,talk,"2c' both, as ratios",r_clin,+20%,-1.22,-2.251,-0.19,21.907,0.183
+low OC (lowest third),1522,over5,"2c' both, as ratios",size,doubling of list,0.914,0.578,1.25,3.176,0.109
+low OC (lowest third),1522,over5,"2c' both, as ratios",r_admin,+20%,0.274,0.091,0.458,3.176,0.109
+low OC (lowest third),1522,over5,"2c' both, as ratios",r_clin,+20%,-0.184,-0.337,-0.031,3.176,0.109
+low OC (lowest third),1522,under1,"2c' both, as ratios",size,doubling of list,-3.43,-4.103,-2.758,9.175,0.233
+low OC (lowest third),1522,under1,"2c' both, as ratios",r_admin,+20%,-0.7,-1.216,-0.185,9.175,0.233
+low OC (lowest third),1522,under1,"2c' both, as ratios",r_clin,+20%,0.357,-0.067,0.781,9.175,0.233
+low OC (lowest third),1522,ans1k,"2c' both, as ratios",size,doubling of list,-3.096,-3.567,-2.624,6.501,0.339
+low OC (lowest third),1522,ans1k,"2c' both, as ratios",r_admin,+20%,-0.229,-0.585,0.126,6.501,0.339
+low OC (lowest third),1522,ans1k,"2c' both, as ratios",r_clin,+20%,-0.024,-0.31,0.262,6.501,0.339
+low OC (lowest third),1522,mins1k,"2c' both, as ratios",size,doubling of list,-3.706,-4.752,-2.66,13.149,0.219
+low OC (lowest third),1522,mins1k,"2c' both, as ratios",r_admin,+20%,0.21,-0.551,0.971,13.149,0.219
+low OC (lowest third),1522,mins1k,"2c' both, as ratios",r_clin,+20%,-0.494,-1.144,0.156,13.149,0.219
+low OC (lowest third),1522,calls1k,"2c' both, as ratios",size,doubling of list,-1.412,-1.942,-0.882,7.77,0.297
+low OC (lowest third),1522,calls1k,"2c' both, as ratios",r_admin,+20%,0.223,-0.258,0.704,7.77,0.297
+low OC (lowest third),1522,calls1k,"2c' both, as ratios",r_clin,+20%,-0.207,-0.572,0.158,7.77,0.297
+low OC (lowest third),1522,ans,"2c' both, as ratios",size,doubling of list,-6.891,-8.031,-5.751,14.714,0.17
+low OC (lowest third),1522,ans,"2c' both, as ratios",r_admin,+20%,-1.318,-2.122,-0.514,14.714,0.17
+low OC (lowest third),1522,ans,"2c' both, as ratios",r_clin,+20%,0.594,-0.091,1.279,14.714,0.17
+low OC (lowest third),1522,aband,"2c' both, as ratios",size,doubling of list,2.211,1.431,2.99,9.178,0.089
+low OC (lowest third),1522,aband,"2c' both, as ratios",r_admin,+20%,0.629,0.129,1.129,9.178,0.089
+low OC (lowest third),1522,aband,"2c' both, as ratios",r_clin,+20%,-0.717,-1.214,-0.22,9.178,0.089
+low OC (lowest third),1522,callback,"2c' both, as ratios",size,doubling of list,4.68,3.906,5.454,9.324,0.176
+low OC (lowest third),1522,callback,"2c' both, as ratios",r_admin,+20%,0.689,0.139,1.24,9.324,0.176
+low OC (lowest third),1522,callback,"2c' both, as ratios",r_clin,+20%,0.123,-0.274,0.52,9.324,0.176
+low OC (lowest third),1503,u2,"2c' both, as ratios",size,doubling of list,-7.326,-8.616,-6.035,18.031,0.141
+low OC (lowest third),1503,u2,"2c' both, as ratios",r_admin,+20%,-1.16,-2.167,-0.154,18.031,0.141
+low OC (lowest third),1503,u2,"2c' both, as ratios",r_clin,+20%,0.966,0.093,1.838,18.031,0.141
+low OC (lowest third),1522,talk,3 2c + calls per patient,h_admin,+20%,2.149,0.933,3.366,21.907,0.198
+low OC (lowest third),1522,talk,3 2c + calls per patient,h_clin,+20%,-1.306,-2.344,-0.268,21.907,0.198
+low OC (lowest third),1522,over5,3 2c + calls per patient,h_admin,+20%,0.277,0.093,0.461,3.176,0.11
+low OC (lowest third),1522,over5,3 2c + calls per patient,h_clin,+20%,-0.186,-0.341,-0.032,3.176,0.11
+low OC (lowest third),1522,under1,3 2c + calls per patient,h_admin,+20%,-0.771,-1.26,-0.281,9.175,0.283
+low OC (lowest third),1522,under1,3 2c + calls per patient,h_clin,+20%,0.422,0.006,0.839,9.175,0.283
+low OC (lowest third),1522,ans,3 2c + calls per patient,h_admin,+20%,-1.2,-1.992,-0.408,14.714,0.225
+low OC (lowest third),1522,ans,3 2c + calls per patient,h_clin,+20%,0.484,-0.159,1.127,14.714,0.225
+low OC (lowest third),1522,aband,3 2c + calls per patient,h_admin,+20%,0.515,0.054,0.976,9.178,0.22
+low OC (lowest third),1522,aband,3 2c + calls per patient,h_clin,+20%,-0.611,-1.074,-0.149,9.178,0.22
+low OC (lowest third),1522,callback,3 2c + calls per patient,h_admin,+20%,0.685,0.134,1.236,9.324,0.177
+low OC (lowest third),1522,callback,3 2c + calls per patient,h_clin,+20%,0.127,-0.269,0.523,9.324,0.177
+low OC (lowest third),1503,u2,3 2c + calls per patient,h_admin,+20%,-1.138,-2.142,-0.134,18.031,0.142
+low OC (lowest third),1503,u2,3 2c + calls per patient,h_clin,+20%,0.95,0.083,1.817,18.031,0.142
+low OC (lowest third),1522,ans,4 2c + talk time,h_admin,+20%,-0.934,-1.725,-0.143,14.714,0.234
+low OC (lowest third),1522,ans,4 2c + talk time,h_clin,+20%,0.366,-0.298,1.031,14.714,0.234
+low OC (lowest third),1522,aband,4 2c + talk time,h_admin,+20%,0.377,-0.128,0.881,9.178,0.159
+low OC (lowest third),1522,aband,4 2c + talk time,h_clin,+20%,-0.567,-1.036,-0.098,9.178,0.159
+low OC (lowest third),1522,callback,4 2c + talk time,h_admin,+20%,0.557,0.012,1.103,9.324,0.195
+low OC (lowest third),1522,callback,4 2c + talk time,h_clin,+20%,0.201,-0.205,0.607,9.324,0.195
+low OC (lowest third),1503,u2,4 2c + talk time,h_admin,+20%,-0.635,-1.642,0.372,18.031,0.217
+low OC (lowest third),1503,u2,4 2c + talk time,h_clin,+20%,0.653,-0.196,1.502,18.031,0.217
+low OC (lowest third),1314,talk,"5 by group, gp alone",h_gp,+20%,-0.729,-1.506,0.049,21.879,0.193
+low OC (lowest third),1314,over5,"5 by group, gp alone",h_gp,+20%,-0.087,-0.196,0.022,3.194,0.122
+low OC (lowest third),1314,under1,"5 by group, gp alone",h_gp,+20%,0.332,0.004,0.66,9.083,0.236
+low OC (lowest third),1314,ans1k,"5 by group, gp alone",h_gp,+20%,0.038,-0.197,0.273,6.525,0.345
+low OC (lowest third),1314,mins1k,"5 by group, gp alone",h_gp,+20%,-0.135,-0.63,0.361,13.234,0.23
+low OC (lowest third),1314,calls1k,"5 by group, gp alone",h_gp,+20%,0.039,-0.255,0.334,7.872,0.292
+low OC (lowest third),1314,ans,"5 by group, gp alone",h_gp,+20%,0.274,-0.3,0.849,14.944,0.17
+low OC (lowest third),1314,aband,"5 by group, gp alone",h_gp,+20%,-0.44,-0.81,-0.071,9.277,0.099
+low OC (lowest third),1314,callback,"5 by group, gp alone",h_gp,+20%,0.166,-0.19,0.522,9.585,0.169
+low OC (lowest third),1297,u2,"5 by group, gp alone",h_gp,+20%,0.71,-0.026,1.446,18.245,0.143
+low OC (lowest third),1314,talk,"5 by group, nurse alone",h_nurse,+20%,0.043,-0.624,0.71,21.879,0.191
+low OC (lowest third),1314,over5,"5 by group, nurse alone",h_nurse,+20%,0.018,-0.082,0.119,3.194,0.12
+low OC (lowest third),1314,under1,"5 by group, nurse alone",h_nurse,+20%,-0.055,-0.331,0.222,9.083,0.233
+low OC (lowest third),1314,ans1k,"5 by group, nurse alone",h_nurse,+20%,-0.096,-0.297,0.105,6.525,0.345
+low OC (lowest third),1314,mins1k,"5 by group, nurse alone",h_nurse,+20%,-0.195,-0.711,0.322,13.234,0.23
+low OC (lowest third),1314,calls1k,"5 by group, nurse alone",h_nurse,+20%,-0.217,-0.456,0.021,7.872,0.294
+low OC (lowest third),1314,ans,"5 by group, nurse alone",h_nurse,+20%,0.193,-0.226,0.612,14.944,0.17
+low OC (lowest third),1314,aband,"5 by group, nurse alone",h_nurse,+20%,-0.271,-0.542,-0.0,9.277,0.098
+low OC (lowest third),1314,callback,"5 by group, nurse alone",h_nurse,+20%,0.078,-0.19,0.346,9.585,0.168
+low OC (lowest third),1297,u2,"5 by group, nurse alone",h_nurse,+20%,0.424,-0.094,0.943,18.245,0.142
+low OC (lowest third),1314,talk,"5 by group, dpc alone",h_dpc,+20%,-0.094,-0.672,0.484,21.879,0.192
+low OC (lowest third),1314,over5,"5 by group, dpc alone",h_dpc,+20%,-0.025,-0.117,0.067,3.194,0.121
+low OC (lowest third),1314,under1,"5 by group, dpc alone",h_dpc,+20%,-0.033,-0.26,0.194,9.083,0.233
+low OC (lowest third),1314,ans1k,"5 by group, dpc alone",h_dpc,+20%,0.091,-0.062,0.243,6.525,0.345
+low OC (lowest third),1314,mins1k,"5 by group, dpc alone",h_dpc,+20%,0.115,-0.209,0.438,13.234,0.23
+low OC (lowest third),1314,calls1k,"5 by group, dpc alone",h_dpc,+20%,-0.002,-0.243,0.24,7.872,0.292
+low OC (lowest third),1314,ans,"5 by group, dpc alone",h_dpc,+20%,0.22,-0.219,0.659,14.944,0.17
+low OC (lowest third),1314,aband,"5 by group, dpc alone",h_dpc,+20%,-0.137,-0.451,0.177,9.277,0.096
+low OC (lowest third),1314,callback,"5 by group, dpc alone",h_dpc,+20%,-0.083,-0.337,0.171,9.585,0.168
+low OC (lowest third),1297,u2,"5 by group, dpc alone",h_dpc,+20%,0.069,-0.471,0.61,18.245,0.141
+low OC (lowest third),1314,talk,"5 by group, joint",h_admin,+20%,1.935,0.54,3.331,21.879,0.193
+low OC (lowest third),1314,talk,"5 by group, joint",h_gp,+20%,-0.736,-1.516,0.045,21.879,0.193
+low OC (lowest third),1314,talk,"5 by group, joint",h_nurse,+20%,0.099,-0.57,0.769,21.879,0.193
+low OC (lowest third),1314,talk,"5 by group, joint",h_dpc,+20%,-0.098,-0.681,0.485,21.879,0.193
+low OC (lowest third),1314,talk,"5 by group, joint",f_gp,+20%,0.41,-0.334,1.154,21.879,0.193
+low OC (lowest third),1314,talk,"5 by group, joint",f_nurse,+20%,-0.31,-0.888,0.267,21.879,0.193
+low OC (lowest third),1314,talk,"5 by group, joint",f_dpc,+20%,-0.114,-0.637,0.409,21.879,0.193
+low OC (lowest third),1314,over5,"5 by group, joint",h_admin,+20%,0.276,0.068,0.484,3.194,0.122
+low OC (lowest third),1314,over5,"5 by group, joint",h_gp,+20%,-0.089,-0.198,0.021,3.194,0.122
+low OC (lowest third),1314,over5,"5 by group, joint",h_nurse,+20%,0.027,-0.074,0.129,3.194,0.122
+low OC (lowest third),1314,over5,"5 by group, joint",h_dpc,+20%,-0.027,-0.121,0.066,3.194,0.122
+low OC (lowest third),1314,over5,"5 by group, joint",f_gp,+20%,0.054,-0.054,0.162,3.194,0.122
+low OC (lowest third),1314,over5,"5 by group, joint",f_nurse,+20%,-0.05,-0.134,0.033,3.194,0.122
+low OC (lowest third),1314,over5,"5 by group, joint",f_dpc,+20%,-0.012,-0.096,0.072,3.194,0.122
+low OC (lowest third),1314,under1,"5 by group, joint",h_admin,+20%,-0.564,-1.135,0.006,9.083,0.236
+low OC (lowest third),1314,under1,"5 by group, joint",h_gp,+20%,0.339,0.009,0.668,9.083,0.236
+low OC (lowest third),1314,under1,"5 by group, joint",h_nurse,+20%,-0.07,-0.348,0.209,9.083,0.236
+low OC (lowest third),1314,under1,"5 by group, joint",h_dpc,+20%,-0.028,-0.257,0.201,9.083,0.236
+low OC (lowest third),1314,under1,"5 by group, joint",f_gp,+20%,-0.216,-0.523,0.09,9.083,0.236
+low OC (lowest third),1314,under1,"5 by group, joint",f_nurse,+20%,0.125,-0.117,0.368,9.083,0.236
+low OC (lowest third),1314,under1,"5 by group, joint",f_dpc,+20%,0.052,-0.142,0.245,9.083,0.236
+low OC (lowest third),1314,ans1k,"5 by group, joint",h_admin,+20%,-0.332,-0.708,0.045,6.525,0.346
+low OC (lowest third),1314,ans1k,"5 by group, joint",h_gp,+20%,0.046,-0.189,0.281,6.525,0.346
+low OC (lowest third),1314,ans1k,"5 by group, joint",h_nurse,+20%,-0.114,-0.318,0.09,6.525,0.346
+low OC (lowest third),1314,ans1k,"5 by group, joint",h_dpc,+20%,0.104,-0.05,0.259,6.525,0.346
+low OC (lowest third),1314,ans1k,"5 by group, joint",f_gp,+20%,-0.007,-0.224,0.21,6.525,0.346
+low OC (lowest third),1314,ans1k,"5 by group, joint",f_nurse,+20%,0.168,0.012,0.323,6.525,0.346
+low OC (lowest third),1314,ans1k,"5 by group, joint",f_dpc,+20%,0.008,-0.118,0.135,6.525,0.346
+low OC (lowest third),1314,mins1k,"5 by group, joint",h_admin,+20%,-0.07,-0.846,0.706,13.234,0.231
+low OC (lowest third),1314,mins1k,"5 by group, joint",h_gp,+20%,-0.119,-0.619,0.382,13.234,0.231
+low OC (lowest third),1314,mins1k,"5 by group, joint",h_nurse,+20%,-0.209,-0.733,0.315,13.234,0.231
+low OC (lowest third),1314,mins1k,"5 by group, joint",h_dpc,+20%,0.142,-0.183,0.468,13.234,0.231
+low OC (lowest third),1314,mins1k,"5 by group, joint",f_gp,+20%,0.07,-0.436,0.576,13.234,0.231
+low OC (lowest third),1314,mins1k,"5 by group, joint",f_nurse,+20%,0.218,-0.152,0.589,13.234,0.231
+low OC (lowest third),1314,mins1k,"5 by group, joint",f_dpc,+20%,0.011,-0.257,0.278,13.234,0.231
+low OC (lowest third),1314,calls1k,"5 by group, joint",h_admin,+20%,0.226,-0.334,0.785,7.872,0.294
+low OC (lowest third),1314,calls1k,"5 by group, joint",h_gp,+20%,0.059,-0.234,0.353,7.872,0.294
+low OC (lowest third),1314,calls1k,"5 by group, joint",h_nurse,+20%,-0.224,-0.468,0.019,7.872,0.294
+low OC (lowest third),1314,calls1k,"5 by group, joint",h_dpc,+20%,0.026,-0.222,0.274,7.872,0.294
+low OC (lowest third),1314,calls1k,"5 by group, joint",f_gp,+20%,-0.013,-0.277,0.251,7.872,0.294
+low OC (lowest third),1314,calls1k,"5 by group, joint",f_nurse,+20%,0.171,-0.03,0.372,7.872,0.294
+low OC (lowest third),1314,calls1k,"5 by group, joint",f_dpc,+20%,0.064,-0.145,0.274,7.872,0.294
+low OC (lowest third),1314,ans,"5 by group, joint",h_admin,+20%,-1.588,-2.485,-0.691,14.944,0.171
+low OC (lowest third),1314,ans,"5 by group, joint",h_gp,+20%,0.256,-0.323,0.836,14.944,0.171
+low OC (lowest third),1314,ans,"5 by group, joint",h_nurse,+20%,0.149,-0.277,0.575,14.944,0.171
+low OC (lowest third),1314,ans,"5 by group, joint",h_dpc,+20%,0.199,-0.245,0.642,14.944,0.171
+low OC (lowest third),1314,ans,"5 by group, joint",f_gp,+20%,-0.162,-0.673,0.349,14.944,0.171
+low OC (lowest third),1314,ans,"5 by group, joint",f_nurse,+20%,0.059,-0.294,0.413,14.944,0.171
+low OC (lowest third),1314,ans,"5 by group, joint",f_dpc,+20%,-0.089,-0.436,0.258,14.944,0.171
+low OC (lowest third),1314,aband,"5 by group, joint",h_admin,+20%,0.618,0.056,1.18,9.277,0.101
+low OC (lowest third),1314,aband,"5 by group, joint",h_gp,+20%,-0.417,-0.79,-0.044,9.277,0.101
+low OC (lowest third),1314,aband,"5 by group, joint",h_nurse,+20%,-0.232,-0.508,0.044,9.277,0.101
+low OC (lowest third),1314,aband,"5 by group, joint",h_dpc,+20%,-0.103,-0.418,0.212,9.277,0.101
+low OC (lowest third),1314,aband,"5 by group, joint",f_gp,+20%,0.374,0.049,0.699,9.277,0.101
+low OC (lowest third),1314,aband,"5 by group, joint",f_nurse,+20%,-0.031,-0.269,0.206,9.277,0.101
+low OC (lowest third),1314,aband,"5 by group, joint",f_dpc,+20%,-0.035,-0.281,0.21,9.277,0.101
+low OC (lowest third),1314,callback,"5 by group, joint",h_admin,+20%,0.97,0.351,1.59,9.585,0.169
+low OC (lowest third),1314,callback,"5 by group, joint",h_gp,+20%,0.161,-0.196,0.517,9.585,0.169
+low OC (lowest third),1314,callback,"5 by group, joint",h_nurse,+20%,0.083,-0.186,0.353,9.585,0.169
+low OC (lowest third),1314,callback,"5 by group, joint",h_dpc,+20%,-0.095,-0.352,0.161,9.585,0.169
+low OC (lowest third),1314,callback,"5 by group, joint",f_gp,+20%,-0.212,-0.544,0.119,9.585,0.169
+low OC (lowest third),1314,callback,"5 by group, joint",f_nurse,+20%,-0.028,-0.245,0.19,9.585,0.169
+low OC (lowest third),1314,callback,"5 by group, joint",f_dpc,+20%,0.124,-0.076,0.325,9.585,0.169
+low OC (lowest third),1297,u2,"5 by group, joint",h_admin,+20%,-1.289,-2.389,-0.188,18.245,0.144
+low OC (lowest third),1297,u2,"5 by group, joint",h_gp,+20%,0.675,-0.063,1.413,18.245,0.144
+low OC (lowest third),1297,u2,"5 by group, joint",h_nurse,+20%,0.383,-0.145,0.912,18.245,0.144
+low OC (lowest third),1297,u2,"5 by group, joint",h_dpc,+20%,0.013,-0.531,0.558,18.245,0.144
+low OC (lowest third),1297,u2,"5 by group, joint",f_gp,+20%,-0.317,-0.979,0.345,18.245,0.144
+low OC (lowest third),1297,u2,"5 by group, joint",f_nurse,+20%,-0.007,-0.463,0.449,18.245,0.144
+low OC (lowest third),1297,u2,"5 by group, joint",f_dpc,+20%,0.16,-0.304,0.624,18.245,0.144
+high OC (highest third),1521,talk,0 covariates + OC,size,doubling of list,11.804,9.667,13.941,27.041,0.2
+high OC (highest third),1521,over5,0 covariates + OC,size,doubling of list,1.937,1.436,2.439,5.503,0.128
+high OC (highest third),1521,under1,0 covariates + OC,size,doubling of list,-3.372,-3.842,-2.902,7.027,0.258
+high OC (highest third),1521,ans1k,0 covariates + OC,size,doubling of list,-2.867,-3.219,-2.515,5.338,0.338
+high OC (highest third),1521,mins1k,0 covariates + OC,size,doubling of list,-4.294,-5.356,-3.233,12.851,0.157
+high OC (highest third),1521,calls1k,0 covariates + OC,size,doubling of list,-2.18,-2.579,-1.781,6.1,0.356
+high OC (highest third),1521,ans,0 covariates + OC,size,doubling of list,-6.735,-7.797,-5.674,15.647,0.148
+high OC (highest third),1521,aband,0 covariates + OC,size,doubling of list,2.004,1.374,2.634,8.728,0.092
+high OC (highest third),1521,callback,0 covariates + OC,size,doubling of list,4.731,3.939,5.524,11.013,0.126
+high OC (highest third),1495,u2,0 covariates + OC,size,doubling of list,-8.341,-9.526,-7.157,18.204,0.147
+high OC (highest third),1521,talk,1 + FTE,size,doubling of list,12.034,9.938,14.13,27.041,0.22
+high OC (highest third),1521,talk,1 + FTE,f_admin,+20%,2.607,1.734,3.48,27.041,0.22
+high OC (highest third),1521,talk,1 + FTE,f_clin,+20%,-0.805,-1.515,-0.096,27.041,0.22
+high OC (highest third),1521,over5,1 + FTE,size,doubling of list,1.994,1.494,2.493,5.503,0.142
+high OC (highest third),1521,over5,1 + FTE,f_admin,+20%,0.437,0.259,0.615,5.503,0.142
+high OC (highest third),1521,over5,1 + FTE,f_clin,+20%,-0.183,-0.324,-0.042,5.503,0.142
+high OC (highest third),1521,under1,1 + FTE,size,doubling of list,-3.358,-3.81,-2.905,7.027,0.279
+high OC (highest third),1521,under1,1 + FTE,f_admin,+20%,-0.661,-0.88,-0.441,7.027,0.279
+high OC (highest third),1521,under1,1 + FTE,f_clin,+20%,0.006,-0.201,0.214,7.027,0.279
+high OC (highest third),1521,ans1k,1 + FTE,size,doubling of list,-2.91,-3.264,-2.556,5.338,0.342
+high OC (highest third),1521,ans1k,1 + FTE,f_admin,+20%,0.179,0.028,0.331,5.338,0.342
+high OC (highest third),1521,ans1k,1 + FTE,f_clin,+20%,0.104,-0.03,0.237,5.338,0.342
+high OC (highest third),1521,mins1k,1 + FTE,size,doubling of list,-4.35,-5.421,-3.279,12.851,0.17
+high OC (highest third),1521,mins1k,1 + FTE,f_admin,+20%,0.931,0.517,1.346,12.851,0.17
+high OC (highest third),1521,mins1k,1 + FTE,f_clin,+20%,0.085,-0.253,0.424,12.851,0.17
+high OC (highest third),1521,calls1k,1 + FTE,size,doubling of list,-2.177,-2.576,-1.778,6.1,0.359
+high OC (highest third),1521,calls1k,1 + FTE,f_admin,+20%,0.234,0.066,0.403,6.1,0.359
+high OC (highest third),1521,calls1k,1 + FTE,f_clin,+20%,-0.025,-0.195,0.144,6.1,0.359
+high OC (highest third),1521,ans,1 + FTE,size,doubling of list,-6.979,-8.053,-5.906,15.647,0.153
+high OC (highest third),1521,ans,1 + FTE,f_admin,+20%,-0.112,-0.6,0.376,15.647,0.153
+high OC (highest third),1521,ans,1 + FTE,f_clin,+20%,0.671,0.224,1.118,15.647,0.153
+high OC (highest third),1521,aband,1 + FTE,size,doubling of list,2.071,1.442,2.699,8.728,0.094
+high OC (highest third),1521,aband,1 + FTE,f_admin,+20%,-0.085,-0.367,0.197,8.728,0.094
+high OC (highest third),1521,aband,1 + FTE,f_clin,+20%,-0.175,-0.432,0.082,8.728,0.094
+high OC (highest third),1521,callback,1 + FTE,size,doubling of list,4.909,4.103,5.714,11.013,0.132
+high OC (highest third),1521,callback,1 + FTE,f_admin,+20%,0.197,-0.18,0.575,11.013,0.132
+high OC (highest third),1521,callback,1 + FTE,f_clin,+20%,-0.496,-0.821,-0.171,11.013,0.132
+high OC (highest third),1495,u2,1 + FTE,size,doubling of list,-8.661,-9.849,-7.474,18.204,0.154
+high OC (highest third),1495,u2,1 + FTE,f_admin,+20%,0.253,-0.344,0.849,18.204,0.154
+high OC (highest third),1495,u2,1 + FTE,f_clin,+20%,0.821,0.291,1.35,18.204,0.154
+high OC (highest third),1521,talk,2a + admin headcount,size,doubling of list,2.809,-3.531,9.15,27.041,0.226
+high OC (highest third),1521,talk,2a + admin headcount,h_admin,+20%,2.688,0.94,4.436,27.041,0.226
+high OC (highest third),1521,over5,2a + admin headcount,size,doubling of list,0.294,-1.198,1.785,5.503,0.147
+high OC (highest third),1521,over5,2a + admin headcount,h_admin,+20%,0.495,0.096,0.895,5.503,0.147
+high OC (highest third),1521,under1,2a + admin headcount,size,doubling of list,-1.798,-3.263,-0.333,7.027,0.281
+high OC (highest third),1521,under1,2a + admin headcount,h_admin,+20%,-0.455,-0.859,-0.051,7.027,0.281
+high OC (highest third),1521,ans1k,2a + admin headcount,size,doubling of list,-2.771,-3.978,-1.564,5.338,0.342
+high OC (highest third),1521,ans1k,2a + admin headcount,h_admin,+20%,-0.04,-0.371,0.29,5.338,0.342
+high OC (highest third),1521,mins1k,2a + admin headcount,size,doubling of list,-6.181,-9.437,-2.926,12.851,0.171
+high OC (highest third),1521,mins1k,2a + admin headcount,h_admin,+20%,0.534,-0.345,1.412,12.851,0.171
+high OC (highest third),1521,calls1k,2a + admin headcount,size,doubling of list,-3.067,-4.446,-1.689,6.1,0.36
+high OC (highest third),1521,calls1k,2a + admin headcount,h_admin,+20%,0.259,-0.116,0.635,6.1,0.36
+high OC (highest third),1521,ans,2a + admin headcount,size,doubling of list,-0.929,-4.319,2.461,15.647,0.16
+high OC (highest third),1521,ans,2a + admin headcount,h_admin,+20%,-1.763,-2.707,-0.819,15.647,0.16
+high OC (highest third),1521,aband,2a + admin headcount,size,doubling of list,-1.451,-3.474,0.572,8.728,0.102
+high OC (highest third),1521,aband,2a + admin headcount,h_admin,+20%,1.026,0.463,1.59,8.728,0.102
+high OC (highest third),1521,callback,2a + admin headcount,size,doubling of list,2.38,0.151,4.609,11.013,0.134
+high OC (highest third),1521,callback,2a + admin headcount,h_admin,+20%,0.737,0.116,1.358,11.013,0.134
+high OC (highest third),1495,u2,2a + admin headcount,size,doubling of list,-5.921,-9.931,-1.911,18.204,0.155
+high OC (highest third),1495,u2,2a + admin headcount,h_admin,+20%,-0.8,-1.905,0.304,18.204,0.155
+high OC (highest third),1521,talk,2b + clinical headcount,size,doubling of list,3.426,-4.137,10.988,27.041,0.225
+high OC (highest third),1521,talk,2b + clinical headcount,h_clin,+20%,2.519,0.529,4.509,27.041,0.225
+high OC (highest third),1521,over5,2b + clinical headcount,size,doubling of list,0.141,-1.611,1.892,5.503,0.148
+high OC (highest third),1521,over5,2b + clinical headcount,h_clin,+20%,0.542,0.094,0.99,5.503,0.148
+high OC (highest third),1521,under1,2b + clinical headcount,size,doubling of list,-2.283,-4.152,-0.415,7.027,0.28
+high OC (highest third),1521,under1,2b + clinical headcount,h_clin,+20%,-0.314,-0.82,0.191,7.027,0.28
+high OC (highest third),1521,ans1k,2b + clinical headcount,size,doubling of list,-3.495,-4.653,-2.337,5.338,0.343
+high OC (highest third),1521,ans1k,2b + clinical headcount,h_clin,+20%,0.171,-0.158,0.501,5.338,0.343
+high OC (highest third),1521,mins1k,2b + clinical headcount,size,doubling of list,-7.221,-10.228,-4.214,12.851,0.172
+high OC (highest third),1521,mins1k,2b + clinical headcount,h_clin,+20%,0.84,0.028,1.652,12.851,0.172
+high OC (highest third),1521,calls1k,2b + clinical headcount,size,doubling of list,-3.122,-4.389,-1.855,6.1,0.361
+high OC (highest third),1521,calls1k,2b + clinical headcount,h_clin,+20%,0.277,-0.085,0.638,6.1,0.361
+high OC (highest third),1521,ans,2b + clinical headcount,size,doubling of list,-4.198,-7.86,-0.535,15.647,0.154
+high OC (highest third),1521,ans,2b + clinical headcount,h_clin,+20%,-0.814,-1.82,0.193,15.647,0.154
+high OC (highest third),1521,aband,2b + clinical headcount,size,doubling of list,0.977,-1.101,3.055,8.728,0.095
+high OC (highest third),1521,aband,2b + clinical headcount,h_clin,+20%,0.32,-0.252,0.892,8.728,0.095
+high OC (highest third),1521,callback,2b + clinical headcount,size,doubling of list,3.221,0.814,5.627,11.013,0.133
+high OC (highest third),1521,callback,2b + clinical headcount,h_clin,+20%,0.494,-0.178,1.166,11.013,0.133
+high OC (highest third),1495,u2,2b + clinical headcount,size,doubling of list,-7.192,-11.226,-3.157,18.204,0.154
+high OC (highest third),1495,u2,2b + clinical headcount,h_clin,+20%,-0.429,-1.533,0.674,18.204,0.154
+high OC (highest third),1521,talk,2c + both,size,doubling of list,-2.027,-9.897,5.844,27.041,0.229
+high OC (highest third),1521,talk,2c + both,f_admin,+20%,0.382,-1.467,2.231,27.041,0.229
+high OC (highest third),1521,talk,2c + both,f_clin,+20%,-2.35,-4.286,-0.414,27.041,0.229
+high OC (highest third),1521,talk,2c + both,h_admin,+20%,2.167,0.231,4.103,27.041,0.229
+high OC (highest third),1521,talk,2c + both,h_clin,+20%,1.938,-0.238,4.114,27.041,0.229
+high OC (highest third),1521,over5,2c + both,size,doubling of list,-0.807,-2.584,0.97,5.503,0.15
+high OC (highest third),1521,over5,2c + both,f_admin,+20%,0.043,-0.37,0.455,5.503,0.15
+high OC (highest third),1521,over5,2c + both,f_clin,+20%,-0.538,-0.964,-0.111,5.503,0.15
+high OC (highest third),1521,over5,2c + both,h_admin,+20%,0.377,-0.079,0.833,5.503,0.15
+high OC (highest third),1521,over5,2c + both,h_clin,+20%,0.441,-0.063,0.946,5.503,0.15
+high OC (highest third),1521,under1,2c + both,size,doubling of list,-1.28,-3.366,0.806,7.027,0.282
+high OC (highest third),1521,under1,2c + both,f_admin,+20%,-0.262,-0.685,0.161,7.027,0.282
+high OC (highest third),1521,under1,2c + both,f_clin,+20%,0.167,-0.345,0.679,7.027,0.282
+high OC (highest third),1521,under1,2c + both,h_admin,+20%,-0.399,-0.811,0.014,7.027,0.282
+high OC (highest third),1521,under1,2c + both,h_clin,+20%,-0.207,-0.724,0.309,7.027,0.282
+high OC (highest third),1521,ans1k,2c + both,size,doubling of list,-3.261,-4.685,-1.836,5.338,0.343
+high OC (highest third),1521,ans1k,2c + both,f_admin,+20%,0.255,-0.101,0.611,5.338,0.343
+high OC (highest third),1521,ans1k,2c + both,f_clin,+20%,-0.062,-0.383,0.26,5.338,0.343
+high OC (highest third),1521,ans1k,2c + both,h_admin,+20%,-0.093,-0.444,0.258,5.338,0.343
+high OC (highest third),1521,ans1k,2c + both,h_clin,+20%,0.196,-0.15,0.542,5.338,0.343
+high OC (highest third),1521,mins1k,2c + both,size,doubling of list,-8.056,-11.819,-4.293,12.851,0.173
+high OC (highest third),1521,mins1k,2c + both,f_admin,+20%,0.558,-0.363,1.48,12.851,0.173
+high OC (highest third),1521,mins1k,2c + both,f_clin,+20%,-0.528,-1.345,0.29,12.851,0.173
+high OC (highest third),1521,mins1k,2c + both,h_admin,+20%,0.332,-0.602,1.266,12.851,0.173
+high OC (highest third),1521,mins1k,2c + both,h_clin,+20%,0.751,-0.119,1.622,12.851,0.173
+high OC (highest third),1521,calls1k,2c + both,size,doubling of list,-3.624,-5.193,-2.055,6.1,0.361
+high OC (highest third),1521,calls1k,2c + both,f_admin,+20%,0.026,-0.372,0.424,6.1,0.361
+high OC (highest third),1521,calls1k,2c + both,f_clin,+20%,-0.205,-0.565,0.156,6.1,0.361
+high OC (highest third),1521,calls1k,2c + both,h_admin,+20%,0.2,-0.205,0.604,6.1,0.361
+high OC (highest third),1521,calls1k,2c + both,h_clin,+20%,0.223,-0.171,0.617,6.1,0.361
+high OC (highest third),1521,ans,2c + both,size,doubling of list,-0.011,-4.503,4.482,15.647,0.161
+high OC (highest third),1521,ans,2c + both,f_admin,+20%,1.516,0.52,2.513,15.647,0.161
+high OC (highest third),1521,ans,2c + both,f_clin,+20%,0.928,0.047,1.81,15.647,0.161
+high OC (highest third),1521,ans,2c + both,h_admin,+20%,-1.664,-2.601,-0.727,15.647,0.161
+high OC (highest third),1521,ans,2c + both,h_clin,+20%,-0.368,-1.352,0.616,15.647,0.161
+high OC (highest third),1521,aband,2c + both,size,doubling of list,-1.573,-4.147,1.002,8.728,0.102
+high OC (highest third),1521,aband,2c + both,f_admin,+20%,-1.064,-1.681,-0.448,8.728,0.102
+high OC (highest third),1521,aband,2c + both,f_clin,+20%,-0.187,-0.724,0.35,8.728,0.102
+high OC (highest third),1521,aband,2c + both,h_admin,+20%,1.013,0.44,1.587,8.728,0.102
+high OC (highest third),1521,aband,2c + both,h_clin,+20%,0.049,-0.528,0.625,8.728,0.102
+high OC (highest third),1521,callback,2c + both,size,doubling of list,1.583,-1.401,4.568,11.013,0.135
+high OC (highest third),1521,callback,2c + both,f_admin,+20%,-0.452,-1.096,0.192,11.013,0.135
+high OC (highest third),1521,callback,2c + both,f_clin,+20%,-0.742,-1.353,-0.131,11.013,0.135
+high OC (highest third),1521,callback,2c + both,h_admin,+20%,0.651,0.044,1.258,11.013,0.135
+high OC (highest third),1521,callback,2c + both,h_clin,+20%,0.319,-0.337,0.976,11.013,0.135
+high OC (highest third),1495,u2,2c + both,size,doubling of list,-5.337,-10.216,-0.458,18.204,0.155
+high OC (highest third),1495,u2,2c + both,f_admin,+20%,0.983,-0.251,2.217,18.204,0.155
+high OC (highest third),1495,u2,2c + both,f_clin,+20%,0.991,-0.103,2.084,18.204,0.155
+high OC (highest third),1495,u2,2c + both,h_admin,+20%,-0.738,-1.897,0.42,18.204,0.155
+high OC (highest third),1495,u2,2c + both,h_clin,+20%,-0.233,-1.385,0.92,18.204,0.155
+high OC (highest third),1521,talk,"2c' both, as ratios",size,doubling of list,13.581,11.518,15.643,27.041,0.229
+high OC (highest third),1521,talk,"2c' both, as ratios",r_admin,+20%,2.167,0.231,4.103,27.041,0.229
+high OC (highest third),1521,talk,"2c' both, as ratios",r_clin,+20%,1.938,-0.238,4.114,27.041,0.229
+high OC (highest third),1521,over5,"2c' both, as ratios",size,doubling of list,2.303,1.835,2.77,5.503,0.15
+high OC (highest third),1521,over5,"2c' both, as ratios",r_admin,+20%,0.377,-0.079,0.833,5.503,0.15
+high OC (highest third),1521,over5,"2c' both, as ratios",r_clin,+20%,0.441,-0.063,0.946,5.503,0.15
+high OC (highest third),1521,under1,"2c' both, as ratios",size,doubling of list,-3.585,-4.055,-3.115,7.027,0.282
+high OC (highest third),1521,under1,"2c' both, as ratios",r_admin,+20%,-0.399,-0.811,0.014,7.027,0.282
+high OC (highest third),1521,under1,"2c' both, as ratios",r_clin,+20%,-0.207,-0.724,0.309,7.027,0.282
+high OC (highest third),1521,ans1k,"2c' both, as ratios",size,doubling of list,-2.869,-3.254,-2.484,5.338,0.343
+high OC (highest third),1521,ans1k,"2c' both, as ratios",r_admin,+20%,-0.093,-0.444,0.258,5.338,0.343
+high OC (highest third),1521,ans1k,"2c' both, as ratios",r_clin,+20%,0.196,-0.15,0.542,5.338,0.343
+high OC (highest third),1521,mins1k,"2c' both, as ratios",size,doubling of list,-3.938,-5.046,-2.831,12.851,0.173
+high OC (highest third),1521,mins1k,"2c' both, as ratios",r_admin,+20%,0.332,-0.602,1.266,12.851,0.173
+high OC (highest third),1521,mins1k,"2c' both, as ratios",r_clin,+20%,0.751,-0.119,1.622,12.851,0.173
+high OC (highest third),1521,calls1k,"2c' both, as ratios",size,doubling of list,-2.017,-2.448,-1.587,6.1,0.361
+high OC (highest third),1521,calls1k,"2c' both, as ratios",r_admin,+20%,0.2,-0.205,0.604,6.1,0.361
+high OC (highest third),1521,calls1k,"2c' both, as ratios",r_clin,+20%,0.223,-0.171,0.617,6.1,0.361
+high OC (highest third),1521,ans,"2c' both, as ratios",size,doubling of list,-7.737,-8.902,-6.571,15.647,0.161
+high OC (highest third),1521,ans,"2c' both, as ratios",r_admin,+20%,-1.664,-2.601,-0.727,15.647,0.161
+high OC (highest third),1521,ans,"2c' both, as ratios",r_clin,+20%,-0.368,-1.352,0.616,15.647,0.161
+high OC (highest third),1521,aband,"2c' both, as ratios",size,doubling of list,2.465,1.781,3.149,8.728,0.102
+high OC (highest third),1521,aband,"2c' both, as ratios",r_admin,+20%,1.013,0.44,1.587,8.728,0.102
+high OC (highest third),1521,aband,"2c' both, as ratios",r_clin,+20%,0.049,-0.528,0.625,8.728,0.102
+high OC (highest third),1521,callback,"2c' both, as ratios",size,doubling of list,5.272,4.388,6.156,11.013,0.135
+high OC (highest third),1521,callback,"2c' both, as ratios",r_admin,+20%,0.651,0.044,1.258,11.013,0.135
+high OC (highest third),1521,callback,"2c' both, as ratios",r_clin,+20%,0.319,-0.337,0.976,11.013,0.135
+high OC (highest third),1495,u2,"2c' both, as ratios",size,doubling of list,-9.029,-10.294,-7.763,18.204,0.155
+high OC (highest third),1495,u2,"2c' both, as ratios",r_admin,+20%,-0.738,-1.897,0.42,18.204,0.155
+high OC (highest third),1495,u2,"2c' both, as ratios",r_clin,+20%,-0.233,-1.385,0.92,18.204,0.155
+high OC (highest third),1521,talk,3 2c + calls per patient,h_admin,+20%,2.256,0.333,4.179,27.041,0.235
+high OC (highest third),1521,talk,3 2c + calls per patient,h_clin,+20%,2.037,-0.129,4.203,27.041,0.235
+high OC (highest third),1521,over5,3 2c + calls per patient,h_admin,+20%,0.381,-0.074,0.836,5.503,0.15
+high OC (highest third),1521,over5,3 2c + calls per patient,h_clin,+20%,0.445,-0.059,0.95,5.503,0.15
+high OC (highest third),1521,under1,3 2c + calls per patient,h_admin,+20%,-0.45,-0.853,-0.047,7.027,0.314
+high OC (highest third),1521,under1,3 2c + calls per patient,h_clin,+20%,-0.265,-0.772,0.243,7.027,0.314
+high OC (highest third),1521,ans,3 2c + calls per patient,h_admin,+20%,-1.588,-2.53,-0.646,15.647,0.175
+high OC (highest third),1521,ans,3 2c + calls per patient,h_clin,+20%,-0.283,-1.268,0.702,15.647,0.175
+high OC (highest third),1521,aband,3 2c + calls per patient,h_admin,+20%,0.965,0.39,1.54,8.728,0.12
+high OC (highest third),1521,aband,3 2c + calls per patient,h_clin,+20%,-0.006,-0.581,0.569,8.728,0.12
+high OC (highest third),1521,callback,3 2c + calls per patient,h_admin,+20%,0.623,0.013,1.233,11.013,0.138
+high OC (highest third),1521,callback,3 2c + calls per patient,h_clin,+20%,0.289,-0.37,0.947,11.013,0.138
+high OC (highest third),1495,u2,3 2c + calls per patient,h_admin,+20%,-0.754,-1.914,0.405,18.204,0.156
+high OC (highest third),1495,u2,3 2c + calls per patient,h_clin,+20%,-0.253,-1.406,0.899,18.204,0.156
+high OC (highest third),1521,ans,4 2c + talk time,h_admin,+20%,-1.375,-2.32,-0.429,15.647,0.202
+high OC (highest third),1521,ans,4 2c + talk time,h_clin,+20%,-0.109,-1.094,0.876,15.647,0.202
+high OC (highest third),1521,aband,4 2c + talk time,h_admin,+20%,0.899,0.323,1.476,8.728,0.122
+high OC (highest third),1521,aband,4 2c + talk time,h_clin,+20%,-0.053,-0.632,0.526,8.728,0.122
+high OC (highest third),1521,callback,4 2c + talk time,h_admin,+20%,0.475,-0.135,1.086,11.013,0.165
+high OC (highest third),1521,callback,4 2c + talk time,h_clin,+20%,0.162,-0.496,0.82,11.013,0.165
+high OC (highest third),1495,u2,4 2c + talk time,h_admin,+20%,-0.523,-1.713,0.668,18.204,0.172
+high OC (highest third),1495,u2,4 2c + talk time,h_clin,+20%,-0.038,-1.198,1.123,18.204,0.172
+high OC (highest third),1425,talk,"5 by group, gp alone",h_gp,+20%,1.117,-0.291,2.525,26.589,0.234
+high OC (highest third),1425,over5,"5 by group, gp alone",h_gp,+20%,0.24,-0.085,0.565,5.364,0.165
+high OC (highest third),1425,under1,"5 by group, gp alone",h_gp,+20%,-0.181,-0.502,0.14,6.865,0.267
+high OC (highest third),1425,ans1k,"5 by group, gp alone",h_gp,+20%,0.231,-0.039,0.502,5.275,0.341
+high OC (highest third),1425,mins1k,"5 by group, gp alone",h_gp,+20%,0.708,0.085,1.33,12.713,0.182
+high OC (highest third),1425,calls1k,"5 by group, gp alone",h_gp,+20%,0.237,-0.06,0.534,6.012,0.368
+high OC (highest third),1425,ans,"5 by group, gp alone",h_gp,+20%,-0.015,-0.729,0.699,15.676,0.159
+high OC (highest third),1425,aband,"5 by group, gp alone",h_gp,+20%,0.168,-0.222,0.558,8.71,0.104
+high OC (highest third),1425,callback,"5 by group, gp alone",h_gp,+20%,-0.153,-0.686,0.38,11.126,0.135
+high OC (highest third),1401,u2,"5 by group, gp alone",h_gp,+20%,-0.104,-0.956,0.748,18.167,0.149
+high OC (highest third),1425,talk,"5 by group, nurse alone",h_nurse,+20%,-0.342,-1.441,0.757,26.589,0.233
+high OC (highest third),1425,over5,"5 by group, nurse alone",h_nurse,+20%,-0.045,-0.275,0.185,5.364,0.163
+high OC (highest third),1425,under1,"5 by group, nurse alone",h_nurse,+20%,0.144,-0.146,0.434,6.865,0.267
+high OC (highest third),1425,ans1k,"5 by group, nurse alone",h_nurse,+20%,0.038,-0.177,0.252,5.275,0.339
+high OC (highest third),1425,mins1k,"5 by group, nurse alone",h_nurse,+20%,-0.163,-0.704,0.378,12.713,0.179
+high OC (highest third),1425,calls1k,"5 by group, nurse alone",h_nurse,+20%,-0.006,-0.258,0.246,6.012,0.366
+high OC (highest third),1425,ans,"5 by group, nurse alone",h_nurse,+20%,-0.129,-0.68,0.423,15.676,0.159
+high OC (highest third),1425,aband,"5 by group, nurse alone",h_nurse,+20%,-0.091,-0.429,0.247,8.71,0.104
+high OC (highest third),1425,callback,"5 by group, nurse alone",h_nurse,+20%,0.22,-0.16,0.6,11.126,0.136
+high OC (highest third),1401,u2,"5 by group, nurse alone",h_nurse,+20%,0.096,-0.591,0.783,18.167,0.149
+high OC (highest third),1425,talk,"5 by group, dpc alone",h_dpc,+20%,1.014,0.045,1.983,26.589,0.235
+high OC (highest third),1425,over5,"5 by group, dpc alone",h_dpc,+20%,0.216,0.018,0.415,5.364,0.166
+high OC (highest third),1425,under1,"5 by group, dpc alone",h_dpc,+20%,-0.101,-0.352,0.149,6.865,0.267
+high OC (highest third),1425,ans1k,"5 by group, dpc alone",h_dpc,+20%,-0.023,-0.174,0.129,5.275,0.339
+high OC (highest third),1425,mins1k,"5 by group, dpc alone",h_dpc,+20%,0.08,-0.32,0.481,12.713,0.179
+high OC (highest third),1425,calls1k,"5 by group, dpc alone",h_dpc,+20%,-0.016,-0.186,0.153,6.012,0.366
+high OC (highest third),1425,ans,"5 by group, dpc alone",h_dpc,+20%,-0.21,-0.719,0.299,15.676,0.159
+high OC (highest third),1425,aband,"5 by group, dpc alone",h_dpc,+20%,-0.06,-0.361,0.242,8.71,0.104
+high OC (highest third),1425,callback,"5 by group, dpc alone",h_dpc,+20%,0.27,-0.096,0.635,11.126,0.136
+high OC (highest third),1401,u2,"5 by group, dpc alone",h_dpc,+20%,-0.069,-0.696,0.558,18.167,0.149
+high OC (highest third),1425,talk,"5 by group, joint",h_admin,+20%,2.504,0.623,4.384,26.589,0.237
+high OC (highest third),1425,talk,"5 by group, joint",h_gp,+20%,0.958,-0.413,2.329,26.589,0.237
+high OC (highest third),1425,talk,"5 by group, joint",h_nurse,+20%,-0.545,-1.622,0.532,26.589,0.237
+high OC (highest third),1425,talk,"5 by group, joint",h_dpc,+20%,0.987,0.048,1.927,26.589,0.237
+high OC (highest third),1425,talk,"5 by group, joint",f_gp,+20%,-1.957,-3.297,-0.617,26.589,0.237
+high OC (highest third),1425,talk,"5 by group, joint",f_nurse,+20%,0.445,-0.569,1.459,26.589,0.237
+high OC (highest third),1425,talk,"5 by group, joint",f_dpc,+20%,-0.717,-1.548,0.114,26.589,0.237
+high OC (highest third),1425,over5,"5 by group, joint",h_admin,+20%,0.362,-0.055,0.778,5.364,0.168
+high OC (highest third),1425,over5,"5 by group, joint",h_gp,+20%,0.205,-0.108,0.518,5.364,0.168
+high OC (highest third),1425,over5,"5 by group, joint",h_nurse,+20%,-0.088,-0.313,0.137,5.364,0.168
+high OC (highest third),1425,over5,"5 by group, joint",h_dpc,+20%,0.207,0.019,0.395,5.364,0.168
+high OC (highest third),1425,over5,"5 by group, joint",f_gp,+20%,-0.411,-0.707,-0.114,5.364,0.168
+high OC (highest third),1425,over5,"5 by group, joint",f_nurse,+20%,0.069,-0.148,0.287,5.364,0.168
+high OC (highest third),1425,over5,"5 by group, joint",f_dpc,+20%,-0.152,-0.316,0.013,5.364,0.168
+high OC (highest third),1425,under1,"5 by group, joint",h_admin,+20%,-0.634,-1.065,-0.203,6.865,0.269
+high OC (highest third),1425,under1,"5 by group, joint",h_gp,+20%,-0.17,-0.487,0.147,6.865,0.269
+high OC (highest third),1425,under1,"5 by group, joint",h_nurse,+20%,0.169,-0.116,0.453,6.865,0.269
+high OC (highest third),1425,under1,"5 by group, joint",h_dpc,+20%,-0.106,-0.352,0.139,6.865,0.269
+high OC (highest third),1425,under1,"5 by group, joint",f_gp,+20%,0.317,-0.005,0.639,6.865,0.269
+high OC (highest third),1425,under1,"5 by group, joint",f_nurse,+20%,-0.174,-0.442,0.093,6.865,0.269
+high OC (highest third),1425,under1,"5 by group, joint",f_dpc,+20%,0.046,-0.173,0.266,6.865,0.269
+high OC (highest third),1425,ans1k,"5 by group, joint",h_admin,+20%,-0.144,-0.524,0.235,5.275,0.341
+high OC (highest third),1425,ans1k,"5 by group, joint",h_gp,+20%,0.239,-0.036,0.514,5.275,0.341
+high OC (highest third),1425,ans1k,"5 by group, joint",h_nurse,+20%,0.037,-0.179,0.253,5.275,0.341
+high OC (highest third),1425,ans1k,"5 by group, joint",h_dpc,+20%,-0.052,-0.208,0.103,5.275,0.341
+high OC (highest third),1425,ans1k,"5 by group, joint",f_gp,+20%,-0.093,-0.341,0.156,5.275,0.341
+high OC (highest third),1425,ans1k,"5 by group, joint",f_nurse,+20%,0.001,-0.184,0.186,5.275,0.341
+high OC (highest third),1425,ans1k,"5 by group, joint",f_dpc,+20%,0.057,-0.085,0.2,5.275,0.341
+high OC (highest third),1425,mins1k,"5 by group, joint",h_admin,+20%,0.34,-0.632,1.311,12.713,0.182
+high OC (highest third),1425,mins1k,"5 by group, joint",h_gp,+20%,0.713,0.092,1.333,12.713,0.182
+high OC (highest third),1425,mins1k,"5 by group, joint",h_nurse,+20%,-0.196,-0.74,0.349,12.713,0.182
+high OC (highest third),1425,mins1k,"5 by group, joint",h_dpc,+20%,0.032,-0.371,0.436,12.713,0.182
+high OC (highest third),1425,mins1k,"5 by group, joint",f_gp,+20%,-0.6,-1.185,-0.015,12.713,0.182
+high OC (highest third),1425,mins1k,"5 by group, joint",f_nurse,+20%,0.265,-0.193,0.723,12.713,0.182
+high OC (highest third),1425,mins1k,"5 by group, joint",f_dpc,+20%,0.014,-0.35,0.378,12.713,0.182
+high OC (highest third),1425,calls1k,"5 by group, joint",h_admin,+20%,0.166,-0.256,0.589,6.012,0.368
+high OC (highest third),1425,calls1k,"5 by group, joint",h_gp,+20%,0.246,-0.052,0.544,6.012,0.368
+high OC (highest third),1425,calls1k,"5 by group, joint",h_nurse,+20%,-0.009,-0.265,0.248,6.012,0.368
+high OC (highest third),1425,calls1k,"5 by group, joint",h_dpc,+20%,-0.041,-0.214,0.133,6.012,0.368
+high OC (highest third),1425,calls1k,"5 by group, joint",f_gp,+20%,-0.207,-0.464,0.05,6.012,0.368
+high OC (highest third),1425,calls1k,"5 by group, joint",f_nurse,+20%,0.078,-0.142,0.297,6.012,0.368
+high OC (highest third),1425,calls1k,"5 by group, joint",f_dpc,+20%,0.039,-0.122,0.2,6.012,0.368
+high OC (highest third),1425,ans,"5 by group, joint",h_admin,+20%,-1.828,-2.885,-0.772,15.676,0.159
+high OC (highest third),1425,ans,"5 by group, joint",h_gp,+20%,0.029,-0.703,0.761,15.676,0.159
+high OC (highest third),1425,ans,"5 by group, joint",h_nurse,+20%,-0.096,-0.652,0.46,15.676,0.159
+high OC (highest third),1425,ans,"5 by group, joint",h_dpc,+20%,-0.2,-0.731,0.33,15.676,0.159
+high OC (highest third),1425,ans,"5 by group, joint",f_gp,+20%,0.607,-0.059,1.273,15.676,0.159
+high OC (highest third),1425,ans,"5 by group, joint",f_nurse,+20%,-0.047,-0.521,0.428,15.676,0.159
+high OC (highest third),1425,ans,"5 by group, joint",f_dpc,+20%,0.182,-0.281,0.646,15.676,0.159
+high OC (highest third),1425,aband,"5 by group, joint",h_admin,+20%,1.246,0.62,1.872,8.71,0.105
+high OC (highest third),1425,aband,"5 by group, joint",h_gp,+20%,0.186,-0.21,0.582,8.71,0.105
+high OC (highest third),1425,aband,"5 by group, joint",h_nurse,+20%,-0.087,-0.436,0.262,8.71,0.105
+high OC (highest third),1425,aband,"5 by group, joint",h_dpc,+20%,-0.067,-0.382,0.247,8.71,0.105
+high OC (highest third),1425,aband,"5 by group, joint",f_gp,+20%,-0.339,-0.726,0.047,8.71,0.105
+high OC (highest third),1425,aband,"5 by group, joint",f_nurse,+20%,0.188,-0.124,0.499,8.71,0.105
+high OC (highest third),1425,aband,"5 by group, joint",f_dpc,+20%,0.007,-0.272,0.286,8.71,0.105
+high OC (highest third),1425,callback,"5 by group, joint",h_admin,+20%,0.582,-0.112,1.276,11.126,0.137
+high OC (highest third),1425,callback,"5 by group, joint",h_gp,+20%,-0.215,-0.758,0.327,11.126,0.137
+high OC (highest third),1425,callback,"5 by group, joint",h_nurse,+20%,0.183,-0.196,0.563,11.126,0.137
+high OC (highest third),1425,callback,"5 by group, joint",h_dpc,+20%,0.268,-0.112,0.647,11.126,0.137
+high OC (highest third),1425,callback,"5 by group, joint",f_gp,+20%,-0.268,-0.759,0.223,11.126,0.137
+high OC (highest third),1425,callback,"5 by group, joint",f_nurse,+20%,-0.141,-0.464,0.181,11.126,0.137
+high OC (highest third),1425,callback,"5 by group, joint",f_dpc,+20%,-0.19,-0.521,0.142,11.126,0.137
+high OC (highest third),1401,u2,"5 by group, joint",h_admin,+20%,-1.172,-2.431,0.087,18.167,0.15
+high OC (highest third),1401,u2,"5 by group, joint",h_gp,+20%,-0.096,-0.959,0.767,18.167,0.15
+high OC (highest third),1401,u2,"5 by group, joint",h_nurse,+20%,0.112,-0.596,0.82,18.167,0.15
+high OC (highest third),1401,u2,"5 by group, joint",h_dpc,+20%,-0.074,-0.725,0.576,18.167,0.15
+high OC (highest third),1401,u2,"5 by group, joint",f_gp,+20%,0.703,-0.133,1.539,18.167,0.15
+high OC (highest third),1401,u2,"5 by group, joint",f_nurse,+20%,-0.033,-0.671,0.605,18.167,0.15
+high OC (highest third),1401,u2,"5 by group, joint",f_dpc,+20%,0.105,-0.478,0.688,18.167,0.15

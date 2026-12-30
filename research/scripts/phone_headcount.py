@@ -4,9 +4,9 @@ Is staff HEADCOUNT associated with phone performance, over and above staff FTE a
     python research/scripts/phone_headcount.py                      # everything the committed data allow
     python research/scripts/phone_headcount.py --before "<By Durations - October 2025.zip>" --after "<... October 2026.zip>"
                                                                     # adds within-practice change in talk time and 2-minute answering
-Cross-section: calls and OC September 2026, workforce March 2026 (latest with a known file link), list July 2026;
+Cross-section: calls and OC September 2026, workforce September 2026, list July 2026;
 % of answered calls answered within 2 minutes is June 2026.
-Within practice: quarterly Oct 2024 - Apr 2026 with practice and region-by-month effects, and October to October.
+Within practice: Oct 2024 - Apr 2026 quarterly plus Oct 2026, with practice and region-by-month effects, and October to October.
 
 All staffing, headcount and list terms are log2, so with FTE in the model
     log(headcount) = log(headcount / FTE) + log(FTE)
@@ -83,12 +83,12 @@ M["ans1k"] = n * k; M["mins1k"] = M.ans1k * M.talk / 60; M["calls1k"] = M.q * 10
 M["u2"] = 100 * pd.read_csv("research/data/cbt_jun26/cbt_waiting_jun26_practice.csv").drop_duplicates("gp_code").set_index("gp_code").pct_u2_total
 o = pd.read_parquet("research/data/panel/oc_daytime_2026-09.parquet").groupby("gp_code").TOTAL.sum(); M["oc"] = o / M["list"] * 1000
 z = pd.read_csv("research/data/oc_suppliers_2026-10.csv").drop_duplicates("GP_CODE").set_index("GP_CODE").SUPPLIER.fillna("").str.upper(); M["sup"] = z
-w = staff(W, 202603); M = M.join(XM).join(w); flow = [("practices with usable calls, Sep 2026", len(M))]
+w = staff(W, 202609); M = M.join(XM).join(w); flow = [("practices with usable calls, Sep 2026", len(M))]
 M = M[(M["list"] >= 1000) & M.oc.notna()].dropna(subset=["talk", "region"] + MIXV + ["clin_hc", "admin_hc"]); flow.append(("with list >=1,000, OC, covariates and workforce", len(M)))
 for c in ("est", "dpc_nodata", "allprov"): M[c] = M[c].astype(bool)
 M = M[~M.est]; flow.append(("staff figures not fully estimated by NHS England", len(M)))
 M = M[plausible(M)]; flow.append(("plausible FTE and headcount", len(M)))
-M = M[(M["list"] / M.patients - 1).abs() <= .1]; flow.append(("list within 10% of March 2026 (drops mergers)", len(M)))
+M = M[(M["list"] / M.patients - 1).abs() <= .1]; flow.append(("list within 10% of the workforce file's (drops mergers)", len(M)))
 M["pcn"] = M.pcn.fillna("X" + M.index.to_series()); print(pd.DataFrame(flow).to_string(header=False)); pd.DataFrame(flow, columns=["step", "practices"]).to_csv(f"{OUT}/sample_flow.csv", index=False)
 M["size"] = l2(M["list"]); M["oc100"] = M.oc.clip(upper=M.oc.quantile(.99)) / 100; M["oc100sq"] = M.oc100 ** 2
 for g in ["clin", "admin", "gp", "nurse", "dpc", "creg", "cnod", "front", "anoe", "all"]:
@@ -112,7 +112,7 @@ for nm, c in {"headcount, FTE/patient, size": F1 + ["h_admin", "h_clin"], "headc
 pd.DataFrame(vr).to_csv(f"{OUT}/vif.csv", index=False); print(pd.DataFrame(vr).to_string())
 def resid(v, S, c): D = X(S, c); A = np.column_stack([np.ones(len(D)), D]); return S[v] - A @ np.linalg.lstsq(A, S[v], rcond=None)[0]
 print("SD of log2 headcount left after FTE, size, covariates: clinical %.3f (raw %.3f), admin %.3f (raw %.3f)" % (resid("h_clin", M, F1 + ["h_admin"]).std(), M.h_clin.std(), resid("h_admin", M, F1 + ["h_clin"]).std(), M.h_admin.std()))
-w0 = staff(W, 202509).reindex(M.index); print("ratio Sep 25 vs Mar 26 correlation: clinical", round(l2(w0.clin_hc / w0.clin_fte).corr(M.r_clin), 2), "admin", round(l2(w0.admin_hc / w0.admin_fte).corr(M.r_admin), 2))
+w0 = staff(W, 202509).reindex(M.index); print("ratio Sep 25 vs Sep 26 correlation: clinical", round(l2(w0.clin_hc / w0.clin_fte).corr(M.r_clin), 2), "admin", round(l2(w0.admin_hc / w0.admin_fte).corr(M.r_admin), 2))
 
 # main models
 rows = []
@@ -175,7 +175,7 @@ SR = pd.DataFrame(sr).round(2); SR.to_csv(f"{OUT}/size_remaining.csv", index=Fal
 
 # sensitivity of the headcount terms
 M["f2c"] = M.f_clin ** 2; M["f2a"] = M.f_admin ** 2; M["s2"] = M["size"] ** 2; M["fcs"] = M.f_clin * M["size"]; M["fas"] = M.f_admin * M["size"]
-wd = staff(W, 202512).reindex(M.index)
+wd = staff(W, 202603).reindex(M.index)
 for g in ("clin", "admin"): M["d_f_" + g] = l2(wd[g + "_fte"] / M["list"] * 1e4); M["d_h_" + g] = l2(wd[g + "_hc"])
 M["partner"] = np.nan; M["trainshare"] = 100 * (M.train_hc / M.clin_hc).fillna(0); M["hastrain"] = (M.train_hc > 0).astype(float)
 B = F1 + ["h_admin", "h_clin"]; sv = M["sup"].fillna(""); single = ~sv.str.contains(",") & (sv != ""); tp = sv[single].value_counts(); single &= sv.isin(tp[tp >= 60].index)
@@ -183,7 +183,7 @@ OK = lambda c: M[c].notna().all(axis=1)
 SENS = [("main", M, B, ()), ("+ calls per patient", M, B + ["calls1k"], ()), ("sub-ICB fixed effects", M, B, (dum(M.sub_icb),)), ("PCN fixed effects", M[M.groupby("pcn").pcn.transform("size") > 1], B, ("PCN",)),
         ("+ OC supplier (single supplier)", M[single], B, (dum(sv[single]).reindex(M.index).fillna(0),)), ("+ GP trainees present", M, B + ["hastrain", "trainshare"], ()),
         ("curved FTE and size", M, B + ["f2c", "f2a", "s2", "fcs", "fas"], ()), ("staff data fully provided", M[M.allprov], B, ()), ("DPC data present", M[~M.dpc_nodata], B, ()),
-        ("workforce Dec 2025", M[OK(["d_f_clin", "d_h_clin", "d_f_admin", "d_h_admin"])], ["size", "d_f_admin", "d_f_clin", "d_h_admin", "d_h_clin"], ()),
+        ("workforce Mar 2026", M[OK(["d_f_clin", "d_h_clin", "d_f_admin", "d_h_admin"])], ["size", "d_f_admin", "d_f_clin", "d_h_admin", "d_h_clin"], ()),
         ("GPs without trainees or locums", M[OK(["h_creg", "f_creg"])], ["size", "f_admin", "f_creg", "h_admin", "h_creg"], ()), ("clinical without dispensers", M[OK(["h_cnod", "f_cnod"])], ["size", "f_admin", "f_cnod", "h_admin", "h_cnod"], ()),
         ("admin without cleaners/estates", M, ["size", "f_anoe", "f_clin", "h_anoe", "h_clin"], ()), ("reception + telephonists only", M[OK(["h_front", "f_front"])], ["size", "f_front", "f_clin", "h_front", "h_clin"], ()),
         ("lists 5,000-15,000", M[M["list"].between(5000, 15000)], B, ()), ("smaller half", M[M["list"] < M["list"].median()], B, ()), ("larger half", M[M["list"] >= M["list"].median()], B, ()),
@@ -224,9 +224,9 @@ def change(name, A, B_, outs):
         for v in outs: wadd(name + lab, len(i), J.loc[i, v + "1"] - J.loc[i, v + "0"], pd.concat([D.loc[i], dum(J.loc[i, "region0"])], axis=1), J.loc[i, "pcn1"].fillna("none"), ["lh_clin", "lh_admin", "lf_clin", "lf_admin"], v)
     G = pd.DataFrame({t: J[t + "1"] - J[t + "0"] for g in ("gp", "nurse", "dpc", "admin") for t in ("lh_" + g, "lf_" + g)}).assign(size=D["size"], oc=D.oc).dropna(); G = G[(G.abs() <= 1.5).all(axis=1)]
     for v in outs: wadd(name + ", by group", len(G), (J[v + "1"] - J[v + "0"])[G.index], pd.concat([G, dum(J.loc[G.index, "region0"])], axis=1), J.loc[G.index, "pcn1"].fillna("none"), ["lh_gp", "lh_nurse", "lh_dpc", "lh_admin"], v)
-O24, O25, O26 = wave("2024-10", 202409), wave("2025-10", 202509), wave("2026-10", 202603)
-change("Oct 2024 to Oct 2025 (staff Sep to Sep)", O24, O25, WV); change("Oct 2025 to Oct 2026 (staff Sep 2025 to Mar 2026)", O25, O26, WV)
-Q = pd.concat([wave(m, p) for m, p in [("2024-10", 202409), ("2025-01", 202412), ("2025-04", 202503), ("2025-07", 202506), ("2025-10", 202509), ("2026-01", 202512), ("2026-04", 202603)]]).reset_index(names="gp_code")
+O24, O25, O26 = wave("2024-10", 202409), wave("2025-10", 202509), wave("2026-10", 202609)
+change("Oct 2024 to Oct 2025 (staff Sep to Sep)", O24, O25, WV); change("Oct 2025 to Oct 2026 (staff Sep to Sep)", O25, O26, WV)
+Q = pd.concat([wave(m, p) for m, p in [("2024-10", 202409), ("2025-01", 202412), ("2025-04", 202503), ("2025-07", 202506), ("2025-10", 202509), ("2026-01", 202512), ("2026-04", 202603), ("2026-10", 202609)]]).reset_index(names="gp_code")
 for c in ("patients", "q"): r = Q[c] / Q.groupby("gp_code")[c].transform("median"); Q = Q[r.between(.9, 1.1) if c == "patients" else r.between(.5, 2)]
 Q = Q[Q.groupby("gp_code").month.transform("size") >= 3]; Q["oc"] = Q.oc.clip(upper=500) / 100; Q["rm"] = Q.region + Q.month
 def within(d, v):
@@ -235,13 +235,13 @@ def within(d, v):
     return x
 for lab, d in (("", Q), (", low OC", Q[Q.groupby("gp_code").oc.transform("max") <= .75])):
     T = ["lh_clin", "lh_admin", "lf_clin", "lf_admin"]; D = pd.DataFrame({t: within(d, t) for t in T + ["size", "oc"]}); print("quarterly panel", lab, "practices", d.gp_code.nunique(), "rows", len(d), "within SD", D.std().round(3).to_dict())
-    for v in WV: wadd("Quarterly panel, practice fixed effects" + lab, d.gp_code.nunique(), within(d, v), D, d.gp_code, T, v)
+    for v in WV: wadd("Panel of 8 months, practice fixed effects" + lab, d.gp_code.nunique(), within(d, v), D, d.gp_code, T, v)
 # same practices, one October, between practices
 d = O25; D = pd.concat([d[["lh_clin", "lh_admin", "lf_clin", "lf_admin", "size", "oc"]], dum(d.region), XM.loc[d.index, MIXV].fillna(0)], axis=1)
 for v in WV: wadd("BETWEEN practices, Oct 2025, for comparison", len(d), d[v], D, d.pcn.fillna("none"), ["lh_clin", "lh_admin", "lf_clin", "lf_admin"], v)
 if a.before and a.after:
     from phone_talk_change import load
-    D25, D26 = wave("2025-10", 202509, load(a.before)), wave("2026-10", 202603, load(a.after)); DV = ["talk", "over5", "mins1k", "u2", "ans", "aband"]
+    D25, D26 = wave("2025-10", 202509, load(a.before)), wave("2026-10", 202609, load(a.after)); DV = ["talk", "over5", "mins1k", "u2", "ans", "aband"]
     for d in (D25, D26): d["mins1k"] = d.q * d.ans / 100 * d.talk / 60 / d.patients * 1000
     change("By Durations, Oct 2025 to Oct 2026", D25, D26, DV)
     i = D25.index.intersection(D26.index); i = i[(D26.talk[i] - D25.talk[i]).abs() <= 60]; change("By Durations, talk change within 60 sec", D25.loc[i], D26.loc[i], DV)
