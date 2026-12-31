@@ -1,0 +1,43 @@
+design,n,outcome,term,pct,lo,hi
+"one more, Sep 2025 to Sep 2026",4707,gp,k_clin,0.018,-0.741,0.783
+"one more, Sep 2025 to Sep 2026",4707,gp,k_admin,0.398,-0.838,1.65
+"one more, Sep 2025 to Sep 2026",4707,gp,partners,-0.563,-1.422,0.304
+"one more, Sep 2025 to Sep 2026",4707,oth,k_clin,-0.374,-1.149,0.408
+"one more, Sep 2025 to Sep 2026",4707,oth,k_admin,0.727,-0.583,2.055
+"one more, Sep 2025 to Sep 2026",4707,oth,partners,0.142,-0.888,1.182
+"one more, Sep 2025 to Sep 2026",4707,total,k_clin,-0.147,-0.675,0.383
+"one more, Sep 2025 to Sep 2026",4707,total,k_admin,0.53,-0.301,1.367
+"one more, Sep 2025 to Sep 2026",4707,total,partners,-0.163,-0.86,0.539
+"size, FTE per patient fixed (appointments per patient, per doubling)",5445,gp,size,-4.408,-5.688,-3.111
+"+ people per FTE (appointments per patient, per doubling)",5445,gp,size,-3.478,-4.885,-2.05
+"+ roles and partners (appointments per patient, per doubling)",5445,gp,size,-4.074,-6.18,-1.921
+"size, FTE per patient fixed (appointments per patient, per doubling)",5445,gp_notri,size,-3.658,-5.05,-2.245
+"+ people per FTE (appointments per patient, per doubling)",5445,gp_notri,size,-2.53,-4.058,-0.977
+"+ roles and partners (appointments per patient, per doubling)",5445,gp_notri,size,-2.832,-5.191,-0.414
+"size, FTE per patient fixed (appointments per patient, per doubling)",5445,gp_f2f,size,-3.583,-5.136,-2.005
+"+ people per FTE (appointments per patient, per doubling)",5445,gp_f2f,size,-2.717,-4.385,-1.02
+"+ roles and partners (appointments per patient, per doubling)",5445,gp_f2f,size,-0.69,-3.386,2.081
+"size, FTE per patient fixed (appointments per patient, per doubling)",5445,other,size,3.001,1.299,4.73
+"+ people per FTE (appointments per patient, per doubling)",5445,other,size,2.861,1.106,4.646
+"+ roles and partners (appointments per patient, per doubling)",5445,other,size,0.75,-1.901,3.474
+"size, FTE per patient fixed (appointments per patient, per doubling)",5445,total,size,-1.21,-2.276,-0.133
+"+ people per FTE (appointments per patient, per doubling)",5445,total,size,-0.814,-1.974,0.361
+"+ roles and partners (appointments per patient, per doubling)",5445,total,size,-2.536,-4.302,-0.738
+GP appointments attended,5445,gp,h_gp,3.113,2.257,3.977
+GP appointments attended,5445,gp,h_ngp,0.414,-0.369,1.202
+GP appointments attended,5445,gp,h_admin,1.487,0.228,2.761
+GP appointments attended,5445,gp,k_clin,-1.297,-2.095,-0.493
+GP appointments attended,5445,gp,k_admin,-0.506,-1.825,0.83
+GP appointments attended,5445,gp,partners,1.443,0.883,2.005
+no outlier filter,5548,gp,h_gp,3.32,2.475,4.171
+no outlier filter,5548,gp,h_ngp,0.049,-0.717,0.82
+no outlier filter,5548,gp,h_admin,0.514,-0.723,1.765
+no outlier filter,5548,gp,k_clin,-1.097,-1.916,-0.271
+no outlier filter,5548,gp,k_admin,-0.396,-1.721,0.948
+no outlier filter,5548,gp,partners,1.407,0.857,1.961
+no outlier filter,5548,total,h_gp,0.855,0.267,1.446
+no outlier filter,5548,total,h_ngp,0.716,0.031,1.406
+no outlier filter,5548,total,h_admin,-0.937,-1.875,0.01
+no outlier filter,5548,total,k_clin,0.425,-0.173,1.027
+no outlier filter,5548,total,k_admin,0.627,-0.34,1.604
+no outlier filter,5548,total,partners,0.513,0.111,0.917

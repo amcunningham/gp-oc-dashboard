@@ -1,0 +1,127 @@
+design,n,outcome,term,pct,lo,hi
+2024-09 to 2025-09,4881,gp,f_gp,-0.066,-1.313,1.197
+2024-09 to 2025-09,4881,gp,f_ngp,-0.562,-1.528,0.412
+2024-09 to 2025-09,4881,gp,f_admin,-0.79,-2.603,1.056
+2024-09 to 2025-09,4881,gp,h_gp,2.15,0.996,3.318
+2024-09 to 2025-09,4881,gp,h_ngp,-0.506,-1.432,0.427
+2024-09 to 2025-09,4881,gp,h_admin,1.443,-0.363,3.282
+2024-09 to 2025-09,4881,oth,f_gp,-0.619,-1.774,0.551
+2024-09 to 2025-09,4881,oth,f_ngp,1.787,0.681,2.906
+2024-09 to 2025-09,4881,oth,f_admin,0.269,-1.656,2.231
+2024-09 to 2025-09,4881,oth,h_gp,0.524,-0.505,1.563
+2024-09 to 2025-09,4881,oth,h_ngp,-0.289,-1.35,0.783
+2024-09 to 2025-09,4881,oth,h_admin,0.231,-1.621,2.117
+2024-09 to 2025-09,4881,total,f_gp,-0.324,-1.143,0.502
+2024-09 to 2025-09,4881,total,f_ngp,0.658,-0.028,1.349
+2024-09 to 2025-09,4881,total,f_admin,-0.257,-1.563,1.066
+2024-09 to 2025-09,4881,total,h_gp,1.139,0.394,1.888
+2024-09 to 2025-09,4881,total,h_ngp,-0.335,-0.987,0.322
+2024-09 to 2025-09,4881,total,h_admin,0.715,-0.556,2.001
+"2024-09 to 2025-09, low OC",2896,gp,f_gp,-0.624,-2.081,0.855
+"2024-09 to 2025-09, low OC",2896,gp,f_ngp,-0.343,-1.413,0.738
+"2024-09 to 2025-09, low OC",2896,gp,f_admin,-1.21,-3.261,0.884
+"2024-09 to 2025-09, low OC",2896,gp,h_gp,2.336,0.991,3.699
+"2024-09 to 2025-09, low OC",2896,gp,h_ngp,-0.696,-1.72,0.34
+"2024-09 to 2025-09, low OC",2896,gp,h_admin,1.568,-0.499,3.678
+"2024-09 to 2025-09, low OC",2896,oth,f_gp,-0.639,-2.093,0.838
+"2024-09 to 2025-09, low OC",2896,oth,f_ngp,1.78,0.374,3.205
+"2024-09 to 2025-09, low OC",2896,oth,f_admin,0.24,-2.236,2.78
+"2024-09 to 2025-09, low OC",2896,oth,h_gp,0.664,-0.648,1.993
+"2024-09 to 2025-09, low OC",2896,oth,h_ngp,-0.444,-1.72,0.85
+"2024-09 to 2025-09, low OC",2896,oth,h_admin,0.291,-2.029,2.667
+"2024-09 to 2025-09, low OC",2896,total,f_gp,-0.555,-1.535,0.435
+"2024-09 to 2025-09, low OC",2896,total,f_ngp,0.75,-0.047,1.553
+"2024-09 to 2025-09, low OC",2896,total,f_admin,-0.399,-2.038,1.267
+"2024-09 to 2025-09, low OC",2896,total,h_gp,1.237,0.327,2.156
+"2024-09 to 2025-09, low OC",2896,total,h_ngp,-0.512,-1.278,0.26
+"2024-09 to 2025-09, low OC",2896,total,h_admin,0.702,-0.864,2.293
+2025-09 to 2026-09,4707,gp,f_gp,1.652,0.346,2.975
+2025-09 to 2026-09,4707,gp,f_ngp,-0.659,-1.605,0.295
+2025-09 to 2026-09,4707,gp,f_admin,-1.05,-2.655,0.581
+2025-09 to 2026-09,4707,gp,h_gp,1.155,-0.077,2.401
+2025-09 to 2026-09,4707,gp,h_ngp,0.698,-0.291,1.697
+2025-09 to 2026-09,4707,gp,h_admin,0.918,-0.679,2.54
+2025-09 to 2026-09,4707,oth,f_gp,0.654,-0.456,1.776
+2025-09 to 2026-09,4707,oth,f_ngp,1.419,0.251,2.6
+2025-09 to 2026-09,4707,oth,f_admin,0.391,-1.51,2.328
+2025-09 to 2026-09,4707,oth,h_gp,-0.9,-1.93,0.141
+2025-09 to 2026-09,4707,oth,h_ngp,0.292,-0.875,1.473
+2025-09 to 2026-09,4707,oth,h_admin,-0.194,-2.079,1.728
+2025-09 to 2026-09,4707,total,f_gp,1.022,0.23,1.82
+2025-09 to 2026-09,4707,total,f_ngp,0.402,-0.299,1.108
+2025-09 to 2026-09,4707,total,f_admin,-0.287,-1.495,0.935
+2025-09 to 2026-09,4707,total,h_gp,0.063,-0.712,0.845
+2025-09 to 2026-09,4707,total,h_ngp,0.445,-0.267,1.161
+2025-09 to 2026-09,4707,total,h_admin,0.379,-0.823,1.595
+"2025-09 to 2026-09, low OC",1987,gp,f_gp,2.017,-0.026,4.102
+"2025-09 to 2026-09, low OC",1987,gp,f_ngp,-0.91,-2.131,0.326
+"2025-09 to 2026-09, low OC",1987,gp,f_admin,-0.558,-2.764,1.698
+"2025-09 to 2026-09, low OC",1987,gp,h_gp,1.092,-0.8,3.019
+"2025-09 to 2026-09, low OC",1987,gp,h_ngp,1.259,0.0,2.534
+"2025-09 to 2026-09, low OC",1987,gp,h_admin,0.705,-1.524,2.985
+"2025-09 to 2026-09, low OC",1987,oth,f_gp,-0.231,-1.917,1.484
+"2025-09 to 2026-09, low OC",1987,oth,f_ngp,2.887,1.319,4.479
+"2025-09 to 2026-09, low OC",1987,oth,f_admin,0.889,-1.737,3.585
+"2025-09 to 2026-09, low OC",1987,oth,h_gp,-0.309,-1.827,1.232
+"2025-09 to 2026-09, low OC",1987,oth,h_ngp,-1.108,-2.59,0.397
+"2025-09 to 2026-09, low OC",1987,oth,h_admin,-0.073,-2.578,2.496
+"2025-09 to 2026-09, low OC",1987,total,f_gp,0.898,-0.253,2.063
+"2025-09 to 2026-09, low OC",1987,total,f_ngp,1.129,0.186,2.08
+"2025-09 to 2026-09, low OC",1987,total,f_admin,-0.112,-1.736,1.539
+"2025-09 to 2026-09, low OC",1987,total,h_gp,0.162,-0.954,1.291
+"2025-09 to 2026-09, low OC",1987,total,h_ngp,-0.078,-1.008,0.86
+"2025-09 to 2026-09, low OC",1987,total,h_admin,0.541,-1.069,2.178
+"8 census months, practice fixed effects",5673,gp,f_gp,1.089,0.439,1.744
+"8 census months, practice fixed effects",5673,gp,f_ngp,-0.28,-0.726,0.168
+"8 census months, practice fixed effects",5673,gp,f_admin,-0.455,-1.304,0.401
+"8 census months, practice fixed effects",5673,gp,h_gp,0.775,0.117,1.437
+"8 census months, practice fixed effects",5673,gp,h_ngp,-0.054,-0.532,0.425
+"8 census months, practice fixed effects",5673,gp,h_admin,0.46,-0.374,1.3
+"8 census months, practice fixed effects",5673,oth,f_gp,-0.486,-1.063,0.093
+"8 census months, practice fixed effects",5673,oth,f_ngp,1.044,0.563,1.527
+"8 census months, practice fixed effects",5673,oth,f_admin,0.515,-0.41,1.449
+"8 census months, practice fixed effects",5673,oth,h_gp,-0.082,-0.601,0.441
+"8 census months, practice fixed effects",5673,oth,h_ngp,0.323,-0.179,0.828
+"8 census months, practice fixed effects",5673,oth,h_admin,-0.369,-1.264,0.535
+"8 census months, practice fixed effects",5673,total,f_gp,0.188,-0.233,0.611
+"8 census months, practice fixed effects",5673,total,f_ngp,0.302,-0.017,0.623
+"8 census months, practice fixed effects",5673,total,f_admin,0.048,-0.539,0.638
+"8 census months, practice fixed effects",5673,total,h_gp,0.293,-0.121,0.709
+"8 census months, practice fixed effects",5673,total,h_ngp,0.248,-0.096,0.593
+"8 census months, practice fixed effects",5673,total,h_admin,-0.005,-0.585,0.579
+"8 census months, practice fixed effects, low OC",2375,gp,f_gp,1.089,0.359,1.824
+"8 census months, practice fixed effects, low OC",2375,gp,f_ngp,-0.007,-0.486,0.475
+"8 census months, practice fixed effects, low OC",2375,gp,f_admin,-0.153,-1.254,0.961
+"8 census months, practice fixed effects, low OC",2375,gp,h_gp,0.94,0.28,1.604
+"8 census months, practice fixed effects, low OC",2375,gp,h_ngp,-0.442,-0.974,0.093
+"8 census months, practice fixed effects, low OC",2375,gp,h_admin,0.154,-0.838,1.155
+"8 census months, practice fixed effects, low OC",2375,oth,f_gp,-0.48,-1.281,0.328
+"8 census months, practice fixed effects, low OC",2375,oth,f_ngp,1.203,0.482,1.929
+"8 census months, practice fixed effects, low OC",2375,oth,f_admin,0.463,-0.85,1.793
+"8 census months, practice fixed effects, low OC",2375,oth,h_gp,-0.533,-1.258,0.197
+"8 census months, practice fixed effects, low OC",2375,oth,h_ngp,0.138,-0.599,0.88
+"8 census months, practice fixed effects, low OC",2375,oth,h_admin,-0.028,-1.3,1.26
+"8 census months, practice fixed effects, low OC",2375,total,f_gp,0.181,-0.285,0.648
+"8 census months, practice fixed effects, low OC",2375,total,f_ngp,0.535,0.171,0.901
+"8 census months, practice fixed effects, low OC",2375,total,f_admin,0.133,-0.607,0.878
+"8 census months, practice fixed effects, low OC",2375,total,h_gp,0.128,-0.286,0.544
+"8 census months, practice fixed effects, low OC",2375,total,h_ngp,-0.059,-0.462,0.344
+"8 census months, practice fixed effects, low OC",2375,total,h_admin,0.015,-0.71,0.744
+"BETWEEN practices, Sep 2026, same variables",5453,gp,f_gp,3.473,2.526,4.428
+"BETWEEN practices, Sep 2026, same variables",5453,gp,f_ngp,-0.961,-1.637,-0.281
+"BETWEEN practices, Sep 2026, same variables",5453,gp,f_admin,-1.637,-2.921,-0.336
+"BETWEEN practices, Sep 2026, same variables",5453,gp,h_gp,3.148,2.326,3.976
+"BETWEEN practices, Sep 2026, same variables",5453,gp,h_ngp,-0.193,-0.916,0.536
+"BETWEEN practices, Sep 2026, same variables",5453,gp,h_admin,1.208,0.012,2.418
+"BETWEEN practices, Sep 2026, same variables",5453,oth,f_gp,-2.31,-3.335,-1.273
+"BETWEEN practices, Sep 2026, same variables",5453,oth,f_ngp,3.749,2.702,4.806
+"BETWEEN practices, Sep 2026, same variables",5453,oth,f_admin,3.323,1.757,4.913
+"BETWEEN practices, Sep 2026, same variables",5453,oth,h_gp,-0.247,-1.21,0.725
+"BETWEEN practices, Sep 2026, same variables",5453,oth,h_ngp,0.806,-0.262,1.885
+"BETWEEN practices, Sep 2026, same variables",5453,oth,h_admin,-2.197,-3.556,-0.818
+"BETWEEN practices, Sep 2026, same variables",5453,total,f_gp,0.446,-0.225,1.121
+"BETWEEN practices, Sep 2026, same variables",5453,total,f_ngp,1.327,0.768,1.889
+"BETWEEN practices, Sep 2026, same variables",5453,total,f_admin,0.989,0.009,1.979
+"BETWEEN practices, Sep 2026, same variables",5453,total,h_gp,0.986,0.375,1.602
+"BETWEEN practices, Sep 2026, same variables",5453,total,h_ngp,0.542,-0.075,1.162
+"BETWEEN practices, Sep 2026, same variables",5453,total,h_admin,-0.553,-1.457,0.36
