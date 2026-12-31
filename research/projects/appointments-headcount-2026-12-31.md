@@ -44,14 +44,22 @@ All headcounts, roles and partners in one model. % difference (95% CI):
 - **Nurses and DPC separately (4,975 practices):** 20% more nurses goes with 0.9% more other-staff appointments (0.1 to 1.8), and 20% more DPC staff with 1.1% more (0.3 to 1.8). Neither is clearly associated with GP appointments.
 - **Leaving out appointments recorded as clinical triage:** the GP result is slightly larger (+3.5%, 2.5 to 4.4).
 
-### Comparison with the 2009 US study
+### Comparison with a 2009 US study
 
-The study quoted in the discussion reported 2.9% more consultations per physician hour with 10% more staff per physician, and 2.8% fewer with 10% more staff types. I have not checked those figures against the paper. The nearest equivalent here, for GP appointments at the same GP FTE:
+Dobson, Pinker and Van Horn (2009) surveyed internal medicine and family physicians around Rochester, New York, about their practices in 2002. Checked against the paper (Table 5, Model 1; 61 usable responses; R² 0.10). The intervals are my calculation from the published coefficients and p-values.
 
-- 10% more other staff (FTE): −0.7% (−1.1 to −0.3)
-- 10% more staff types: −0.6% (−1.1 to −0.1)
+| 10% more | Dobson: visits per physician hour | Here: GP appointments at the same GP FTE |
+|---|---|---|
+| Staff FTE per physician | +2.8% (−0.3 to +6.0), p = 0.075 | −0.7% (−1.1 to −0.3), other staff FTE |
+| Staff types | −2.6% (−5.5 to +0.3), p = 0.074 | −0.6% (−1.1 to −0.1) |
 
-So the staff-types result is in the same direction but much smaller, and the result for more staff is in the opposite direction.
+The staff-types estimates are in the same direction. Ours is smaller, but well within the wide range of theirs. The staffing results point in opposite directions.
+
+The two are not close equivalents:
+- **They did not test headcount.** Their staffing measure is FTE, so the study says nothing about the same hours being spread across more people.
+- **Their staff types were very broad:** the physician plus up to three support types (nursing, secretarial, office management). Ours are job titles.
+- **They did not adjust for list size in the visits model**, and we did.
+- **They did not measure coordination.** The authors say they have "no direct evidence that the reduction in productivity is from coordination activities" and that they "conjecture" it is the cause.
 
 ## Why might more GPs at the same FTE go with more appointments?
 
@@ -124,3 +132,5 @@ GP headcount and GP appointments: +2.3% to +4.9% in every check, all excluding z
 - `gpad_practice_sep26.csv` and `roles_sep25.csv`/`roles_sep26.csv` are small practice-level extracts, so the analysis reruns in seconds without the original zips
 
 Sources: NHS England, Appointments in General Practice; General Practice Workforce; Submissions via Online Consultation Systems in General Practice.
+
+Reference: Dobson G, Pinker E, Van Horn RL. Division of Labor in Medical Office Practices. Manufacturing & Service Operations Management 2009;11(3):525–537. doi:10.1287/msom.1080.0236
