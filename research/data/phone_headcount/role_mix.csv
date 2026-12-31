@@ -1,0 +1,121 @@
+design,n,outcome,term,est,lo,hi
+"1 roles and partners, FTE and size only",4564,talk,k_clin,0.732,0.279,1.185
+"1 roles and partners, FTE and size only",4564,talk,k_admin,-0.746,-1.664,0.172
+"1 roles and partners, FTE and size only",4564,talk,partners,0.395,-0.011,0.801
+2 + headcounts,4564,talk,k_clin,0.71,0.243,1.177
+2 + headcounts,4564,talk,k_admin,-1.079,-2.009,-0.149
+2 + headcounts,4564,talk,partners,0.321,-0.082,0.724
+2 + headcounts,4564,talk,h_admin,1.759,0.832,2.685
+2 + headcounts,4564,talk,h_clin,-0.238,-1.112,0.636
+"2, DPC data present",4148,talk,k_clin,0.717,0.226,1.209
+"2, DPC data present",4148,talk,k_admin,-1.149,-2.131,-0.167
+"2, DPC data present",4148,talk,partners,0.296,-0.115,0.708
+"2, curved size, FTE and headcount",4564,talk,k_clin,0.291,-0.205,0.787
+"2, curved size, FTE and headcount",4564,talk,k_admin,-0.772,-1.703,0.159
+"2, curved size, FTE and headcount",4564,talk,partners,-0.124,-0.564,0.316
+"2, within sub-ICB",4564,talk,k_clin,0.76,0.285,1.236
+"2, within sub-ICB",4564,talk,k_admin,-1.122,-2.052,-0.192
+"2, within sub-ICB",4564,talk,partners,0.388,-0.025,0.801
+"1 roles and partners, FTE and size only",4564,over5,k_clin,0.128,0.042,0.215
+"1 roles and partners, FTE and size only",4564,over5,k_admin,-0.121,-0.307,0.064
+"1 roles and partners, FTE and size only",4564,over5,partners,0.112,0.028,0.196
+2 + headcounts,4564,over5,k_clin,0.124,0.034,0.214
+2 + headcounts,4564,over5,k_admin,-0.169,-0.358,0.019
+2 + headcounts,4564,over5,partners,0.101,0.018,0.184
+2 + headcounts,4564,over5,h_admin,0.251,0.065,0.436
+2 + headcounts,4564,over5,h_clin,-0.027,-0.198,0.145
+"2, DPC data present",4148,over5,k_clin,0.123,0.029,0.217
+"2, DPC data present",4148,over5,k_admin,-0.171,-0.373,0.03
+"2, DPC data present",4148,over5,partners,0.086,0.002,0.17
+"2, curved size, FTE and headcount",4564,over5,k_clin,0.015,-0.081,0.11
+"2, curved size, FTE and headcount",4564,over5,k_admin,-0.094,-0.282,0.095
+"2, curved size, FTE and headcount",4564,over5,partners,-0.019,-0.106,0.068
+"2, within sub-ICB",4564,over5,k_clin,0.153,0.061,0.245
+"2, within sub-ICB",4564,over5,k_admin,-0.157,-0.347,0.033
+"2, within sub-ICB",4564,over5,partners,0.101,0.015,0.186
+"1 roles and partners, FTE and size only",4564,mins1k,k_clin,-0.165,-0.397,0.066
+"1 roles and partners, FTE and size only",4564,mins1k,k_admin,-0.54,-1.054,-0.027
+"1 roles and partners, FTE and size only",4564,mins1k,partners,-0.189,-0.441,0.062
+2 + headcounts,4564,mins1k,k_clin,-0.206,-0.448,0.036
+2 + headcounts,4564,mins1k,k_admin,-0.559,-1.076,-0.043
+2 + headcounts,4564,mins1k,partners,-0.203,-0.452,0.046
+2 + headcounts,4564,mins1k,h_admin,0.091,-0.414,0.595
+2 + headcounts,4564,mins1k,h_clin,0.244,-0.191,0.679
+"2, DPC data present",4148,mins1k,k_clin,-0.254,-0.502,-0.006
+"2, DPC data present",4148,mins1k,k_admin,-0.491,-1.026,0.043
+"2, DPC data present",4148,mins1k,partners,-0.168,-0.42,0.085
+"2, curved size, FTE and headcount",4564,mins1k,k_clin,-0.209,-0.475,0.057
+"2, curved size, FTE and headcount",4564,mins1k,k_admin,-0.525,-1.042,-0.008
+"2, curved size, FTE and headcount",4564,mins1k,partners,-0.192,-0.438,0.055
+"2, within sub-ICB",4564,mins1k,k_clin,-0.258,-0.498,-0.017
+"2, within sub-ICB",4564,mins1k,k_admin,-0.583,-1.108,-0.059
+"2, within sub-ICB",4564,mins1k,partners,-0.237,-0.487,0.013
+"1 roles and partners, FTE and size only",4564,ans,k_clin,-0.447,-0.752,-0.141
+"1 roles and partners, FTE and size only",4564,ans,k_admin,-0.689,-1.288,-0.09
+"1 roles and partners, FTE and size only",4564,ans,partners,-0.156,-0.459,0.147
+2 + headcounts,4564,ans,k_clin,-0.445,-0.758,-0.133
+2 + headcounts,4564,ans,k_admin,-0.438,-1.038,0.163
+2 + headcounts,4564,ans,partners,-0.103,-0.407,0.2
+2 + headcounts,4564,ans,h_admin,-1.328,-1.852,-0.804
+2 + headcounts,4564,ans,h_clin,0.278,-0.19,0.746
+"2, DPC data present",4148,ans,k_clin,-0.458,-0.79,-0.126
+"2, DPC data present",4148,ans,k_admin,-0.384,-1.034,0.266
+"2, DPC data present",4148,ans,partners,-0.071,-0.387,0.246
+"2, curved size, FTE and headcount",4564,ans,k_clin,-0.341,-0.673,-0.009
+"2, curved size, FTE and headcount",4564,ans,k_admin,-0.505,-1.106,0.097
+"2, curved size, FTE and headcount",4564,ans,partners,-0.013,-0.331,0.305
+"2, within sub-ICB",4564,ans,k_clin,-0.449,-0.759,-0.139
+"2, within sub-ICB",4564,ans,k_admin,-0.57,-1.178,0.038
+"2, within sub-ICB",4564,ans,partners,-0.186,-0.483,0.11
+"1 roles and partners, FTE and size only",4564,aband,k_clin,0.039,-0.135,0.213
+"1 roles and partners, FTE and size only",4564,aband,k_admin,0.317,-0.014,0.648
+"1 roles and partners, FTE and size only",4564,aband,partners,0.187,0.028,0.346
+2 + headcounts,4564,aband,k_clin,0.075,-0.104,0.254
+2 + headcounts,4564,aband,k_admin,0.19,-0.146,0.526
+2 + headcounts,4564,aband,partners,0.169,0.01,0.328
+2 + headcounts,4564,aband,h_admin,0.679,0.352,1.006
+2 + headcounts,4564,aband,h_clin,-0.385,-0.706,-0.065
+"2, DPC data present",4148,aband,k_clin,0.053,-0.138,0.244
+"2, DPC data present",4148,aband,k_admin,0.13,-0.226,0.487
+"2, DPC data present",4148,aband,partners,0.147,-0.018,0.311
+"2, curved size, FTE and headcount",4564,aband,k_clin,0.064,-0.127,0.255
+"2, curved size, FTE and headcount",4564,aband,k_admin,0.19,-0.148,0.528
+"2, curved size, FTE and headcount",4564,aband,partners,0.194,0.035,0.353
+"2, within sub-ICB",4564,aband,k_clin,0.062,-0.117,0.241
+"2, within sub-ICB",4564,aband,k_admin,0.292,-0.054,0.637
+"2, within sub-ICB",4564,aband,partners,0.185,0.027,0.343
+"1 roles and partners, FTE and size only",4502,u2,k_clin,-0.202,-0.544,0.141
+"1 roles and partners, FTE and size only",4502,u2,k_admin,-0.672,-1.364,0.021
+"1 roles and partners, FTE and size only",4502,u2,partners,-0.148,-0.48,0.184
+2 + headcounts,4502,u2,k_clin,-0.252,-0.607,0.103
+2 + headcounts,4502,u2,k_admin,-0.545,-1.247,0.156
+2 + headcounts,4502,u2,partners,-0.133,-0.467,0.201
+2 + headcounts,4502,u2,h_admin,-0.683,-1.322,-0.044
+2 + headcounts,4502,u2,h_clin,0.474,-0.123,1.071
+"2, DPC data present",4090,u2,k_clin,-0.257,-0.637,0.122
+"2, DPC data present",4090,u2,k_admin,-0.499,-1.254,0.256
+"2, DPC data present",4090,u2,partners,-0.123,-0.469,0.223
+"2, curved size, FTE and headcount",4502,u2,k_clin,-0.408,-0.781,-0.035
+"2, curved size, FTE and headcount",4502,u2,k_admin,-0.461,-1.161,0.239
+"2, curved size, FTE and headcount",4502,u2,partners,-0.36,-0.696,-0.024
+"2, within sub-ICB",4502,u2,k_clin,-0.222,-0.581,0.138
+"2, within sub-ICB",4502,u2,k_admin,-0.591,-1.3,0.117
+"2, within sub-ICB",4502,u2,partners,-0.202,-0.543,0.138
+"Within practice, Oct 2025 to Oct 2026",3490,talk,k_clin,0.019,-0.724,0.762
+"Within practice, Oct 2025 to Oct 2026",3490,talk,k_admin,-0.537,-1.814,0.74
+"Within practice, Oct 2025 to Oct 2026",3490,talk,partners,-0.262,-1.156,0.632
+"Within practice, Oct 2025 to Oct 2026",3490,over5,k_clin,0.007,-0.153,0.167
+"Within practice, Oct 2025 to Oct 2026",3490,over5,k_admin,-0.051,-0.297,0.195
+"Within practice, Oct 2025 to Oct 2026",3490,over5,partners,-0.027,-0.215,0.161
+"Within practice, Oct 2025 to Oct 2026",3490,mins1k,k_clin,-0.022,-0.295,0.251
+"Within practice, Oct 2025 to Oct 2026",3490,mins1k,k_admin,-0.413,-0.927,0.101
+"Within practice, Oct 2025 to Oct 2026",3490,mins1k,partners,0.122,-0.223,0.467
+"Within practice, Oct 2025 to Oct 2026",3490,ans,k_clin,0.03,-0.427,0.488
+"Within practice, Oct 2025 to Oct 2026",3490,ans,k_admin,0.337,-0.436,1.109
+"Within practice, Oct 2025 to Oct 2026",3490,ans,partners,0.068,-0.552,0.688
+"Within practice, Oct 2025 to Oct 2026",3490,aband,k_clin,-0.135,-0.49,0.219
+"Within practice, Oct 2025 to Oct 2026",3490,aband,k_admin,-0.343,-0.833,0.147
+"Within practice, Oct 2025 to Oct 2026",3490,aband,partners,-0.05,-0.361,0.262
+"Within practice, Oct 2025 to Oct 2026",3490,u2,k_clin,-0.054,-0.627,0.519
+"Within practice, Oct 2025 to Oct 2026",3490,u2,k_admin,0.873,-0.141,1.887
+"Within practice, Oct 2025 to Oct 2026",3490,u2,partners,0.36,-0.328,1.047

@@ -128,6 +128,21 @@ The admin pattern is the same as in all practices. More clinical people goes wit
 | Clinical: talk time, seconds | +1.0 (+0.2 to +1.8) | +0.2 (−0.6 to +1.0) |
 | Clinical: calls answered, points | −0.3 (−0.7 to +0.2) | +0.2 (−0.3 to +0.6) |
 
+## Number of staff roles and GP partners (added 31 December 2026)
+
+Roles are job titles in the workforce file with at least one person in post. GPs count as one role; trainee and apprentice titles are left out. The median practice has 5 clinical roles, 4 admin roles and 3 partners. Headcount and FTE are held constant.
+
+| One more | Talk time, seconds | Calls answered, points | Within practices, calls answered |
+|---|---|---|---|
+| Clinical role | +0.7 (+0.2 to +1.2) | −0.5 (−0.8 to −0.1) | 0.0 (−0.4 to +0.5) |
+| Admin role | −1.1 (−2.0 to −0.2) | −0.4 (−1.0 to +0.2) | +0.3 (−0.4 to +1.1) |
+| GP partner | +0.3 (−0.1 to +0.7) | −0.1 (−0.4 to +0.2) | +0.1 (−0.6 to +0.7) |
+
+- **More clinical roles goes with slightly longer calls and slightly fewer answered**, at the same number of clinical people and hours. This fits a cost of dividing work between more roles, but it is weak evidence: with curved terms for size, FTE and headcount the talk-time association is no longer clear (+0.3, −0.2 to +0.8) and the answering one is borderline (−0.3, −0.7 to 0.0). It does not appear within practices, though only a third changed their number of clinical roles.
+- **The admin headcount result is unchanged** when roles and partners are added (−1.3 points answered, −1.9 to −0.8).
+- **Size:** adding roles and partners reduces the answering gap per doubling of list size from 8.1 to 7.0 points, so most of it remains.
+- PCN-employed staff are not counted, so the real number of roles is understated.
+
 ## Alternative explanations checked
 
 The admin association with answering stayed between −0.8 and −1.9 points, with intervals excluding zero, in every check. No check gave a clinical interval that excluded zero for answering or talk time, though the larger half of practices was imprecise (answering −0.4, −1.6 to +0.7).
@@ -163,6 +178,7 @@ Admin FTE itself is barely associated with answering before headcount is added (
 
 - `research/scripts/build_headcount_panel.py` makes `research/data/workforce_headcount_panel.parquet` (eight censuses, September 2024 to September 2026; FTE matches the existing rebuilt panel exactly where they overlap)
 - `research/scripts/phone_headcount.py` makes `research/data/phone_headcount/*.csv`. The "By Durations" zips are not committed; pass them with `--before` and `--after`
+- `research/scripts/phone_role_mix.py` makes `role_mix.csv` (roles and partners)
 - `research/scripts/phone_talk_change.py` is copied unchanged from `claude/vibrant-galileo-riufak`, for its file loader
 
 Sources: NHS England, General Practice Workforce; Cloud Based Telephony Data in General Practice; Submissions via Online Consultation Systems in General Practice.
